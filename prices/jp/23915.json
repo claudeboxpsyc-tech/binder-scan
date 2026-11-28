@@ -1,5 +1,5 @@
 {
-"001/060":[{"i":603200,"n":"Weedle","p":{"1st Edition":2,"Unlimited":1.75}}],
+"001/060":[{"i":603200,"n":"Weedle","p":{"1st Edition":3.5,"Unlimited":1.75}}],
 "002/060":[{"i":603174,"n":"Kakuna","p":{"Unlimited":0.75,"1st Edition":1.83}}],
 "003/060":[{"i":603145,"n":"Beedrill","p":{"1st Edition":1,"Unlimited":3}}],
 "004/060":[{"i":603177,"n":"Ledyba","p":{"Unlimited":0.99,"1st Edition":1.49}}],
@@ -51,7 +51,7 @@
 "050/060":[{"i":603147,"n":"Bidoof","p":{"1st Edition":5,"Unlimited":1.63}}],
 "051/060":[{"i":603146,"n":"Bibarel","p":{"Unlimited":2,"1st Edition":4}}],
 "052/060":[{"i":603166,"n":"Fletchling","p":{"1st Edition":1.99,"Unlimited":2}}],
-"053/060":[{"i":603167,"n":"Furfrou","p":{"Unlimited Holofoil":5.76,"1st Edition Holofoil":4.49}}],
+"053/060":[{"i":603167,"n":"Furfrou","p":{"Unlimited Holofoil":4.75,"1st Edition Holofoil":4.49}}],
 "054/060":[{"i":603195,"n":"Super Potion","p":{"1st Edition":0.75,"Unlimited":2.95}}],
 "055/060":[{"i":603181,"n":"Professor's Letter","p":{"1st Edition":2.99}}],
 "056/060":[{"i":603184,"n":"Red Card","p":{"1st Edition":1.5,"Unlimited":1.75}}],

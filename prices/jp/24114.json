@@ -1,7 +1,6 @@
 {
 "001/082":[{"i":612344,"n":"Zubat","p":{"Unlimited":8,"1st Edition":1.13}}],
 "002/082":[{"i":612283,"n":"Golbat","p":{"1st Edition":3.95,"Unlimited":5}}],
-"003/082":[{"i":612289,"n":"Koffing","p":{"Unlimited":3}}],
 "004/082":[{"i":612339,"n":"Weezing","p":{"Unlimited":1.25}}],
 "006/082":[{"i":612342,"n":"Wurmple","p":{"Unlimited":2.5,"1st Edition":4.16}}],
 "007/082":[{"i":612324,"n":"Silcoon","p":{"Unlimited":1.75,"1st Edition":2}}],
@@ -35,7 +34,7 @@
 "039/082":[{"i":612329,"n":"Solrock","p":{"Unlimited":1.95,"1st Edition":1}}],
 "040/082":[{"i":612281,"n":"Duskull","p":{"1st Edition":3.99,"Unlimited":1.25}}],
 "041/082":[{"i":612280,"n":"Dusclops","p":{"1st Edition Holofoil":9}}],
-"042/082":[{"i":612268,"n":"Beldum","p":{"Unlimited":2,"1st Edition":2.95}}],
+"042/082":[{"i":612268,"n":"Beldum","p":{"Unlimited":2,"1st Edition":25.7}}],
 "043/082":[{"i":612302,"n":"Metang","p":{"1st Edition":1}}],
 "044/082":[{"i":612301,"n":"Metagross","p":{"1st Edition Holofoil":28.97,"Unlimited Holofoil":6.99}}],
 "045/082":[{"i":612278,"n":"Deoxys ex - 045/082","p":{"Unlimited Holofoil":59.99}}],

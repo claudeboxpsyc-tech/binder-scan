@@ -30,7 +30,7 @@
 "030/092":[{"i":608154,"n":"Gastly","p":{"Unlimited":11.5}}],
 "031/092":[{"i":608163,"n":"Haunter","p":{"1st Edition":10.33}}],
 "033/092":[{"i":608192,"n":"Misdreavus","p":{"Unlimited":2.25,"1st Edition":4}}],
-"034/092":[{"i":608194,"n":"Mismagius","p":{"1st Edition Holofoil":10.68,"Unlimited Holofoil":9.17}}],
+"034/092":[{"i":608194,"n":"Mismagius","p":{"1st Edition Holofoil":11.57,"Unlimited Holofoil":9.17}}],
 "035/092":[{"i":608116,"n":"Budew","p":{"1st Edition":10,"Unlimited":7.17}}],
 "036/092":[{"i":608209,"n":"Roselia","p":{"1st Edition":1,"Unlimited":2}}],
 "037/092":[{"i":608210,"n":"Roserade","p":{"Unlimited":6.99,"1st Edition":3.25}}],
@@ -84,7 +84,7 @@
 "086/092":[{"i":608150,"n":"Energy Link","p":{"1st Edition":7,"Unlimited":1}}],
 "087/092":[{"i":608190,"n":"Marley's Request","p":{"1st Edition":2,"Unlimited":5.99}}],
 "088/092":[{"i":608127,"n":"Cyclone Energy","p":{"Unlimited":2,"1st Edition":2.75}}],
-"089/092":[{"i":608235,"n":"Warp Energy","p":{"Unlimited":2.95,"1st Edition":4}}],
+"089/092":[{"i":608235,"n":"Warp Energy","p":{"Unlimited":2.95,"1st Edition":5}}],
 "090/092":[{"i":608119,"n":"Charmander","p":{"1st Edition Holofoil":40}}],
 "091/092":[{"i":608120,"n":"Charmeleon","p":{"Unlimited Holofoil":85}}],
 "092/092":[{"i":608118,"n":"Charizard","p":{"1st Edition Holofoil":300}}]

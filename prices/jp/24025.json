@@ -10,6 +10,7 @@
 "009/070":[{"i":608011,"n":"Sunkern","p":{"1st Edition":5.66}}],
 "011/070":[{"i":608013,"n":"Shuckle","p":{"1st Edition Holofoil":14.78}}],
 "012/070":[{"i":608014,"n":"Heracross","p":{"1st Edition":2.24}}],
+"013/070":[{"i":608015,"n":"Growlithe","p":{"1st Edition":3.83}}],
 "014/070":[{"i":608016,"n":"Arcanine","p":{"1st Edition Holofoil":48.97}}],
 "015/070":[{"i":608017,"n":"Ho-Oh Legend - 015/070","p":{"1st Edition Holofoil":73.49}},{"i":608088,"n":"Ho-Oh Legend (Mirror Holofoil) - 015/070","p":{"1st Edition Holofoil":49.99}}],
 "016/070":[{"i":608018,"n":"Ho-Oh Legend - 016/070","p":{"1st Edition Holofoil":89.99}}],
@@ -49,7 +50,7 @@
 "051/070":[{"i":608053,"n":"Clefable","p":{"1st Edition Holofoil":19.95}}],
 "052/070":[{"i":608054,"n":"Chansey","p":{"1st Edition":9.94}},{"i":608153,"n":"Chansey (Mirror Holofoil)","p":{"1st Edition Holofoil":4}}],
 "053/070":[{"i":608055,"n":"Blissey - 053/070","p":{"1st Edition":1.25}},{"i":608155,"n":"Blissey (Mirror Holofoil) - 053/070","p":{"1st Edition Holofoil":4.99}}],
-"054/070":[{"i":608056,"n":"Blissey - 054/070","p":{"1st Edition Holofoil":20.81}},{"i":608157,"n":"Blissey (Mirror Holofoil) - 054/070","p":{"1st Edition Holofoil":50}}],
+"054/070":[{"i":608056,"n":"Blissey - 054/070","p":{"1st Edition Holofoil":20.81}},{"i":608157,"n":"Blissey (Mirror Holofoil) - 054/070","p":{"1st Edition Holofoil":50.14}}],
 "055/070":[{"i":608057,"n":"Tauros","p":{"1st Edition":4.6}},{"i":608159,"n":"Tauros (Mirror Holofoil)","p":{"1st Edition Holofoil":7.99}}],
 "056/070":[{"i":608058,"n":"Sentret","p":{"1st Edition":1.4}},{"i":608162,"n":"Sentret (Mirror Holofoil)","p":{"1st Edition Holofoil":8.99}}],
 "057/070":[{"i":608059,"n":"Furret","p":{"1st Edition":5}}],
@@ -62,7 +63,7 @@
 "064/070":[{"i":608066,"n":"Switch","p":{"1st Edition":1.75}},{"i":608183,"n":"Switch (Mirror Holofoil)","p":{"1st Edition Holofoil":9.99}}],
 "065/070":[{"i":608067,"n":"Pokemon Reversal","p":{"1st Edition":2}}],
 "066/070":[{"i":608068,"n":"Poke Ball","p":{"1st Edition":1.5}}],
-"067/070":[{"i":608069,"n":"Professor Elm's Training Method","p":{"1st Edition":3.25}},{"i":608187,"n":"Professor Elm's Training Method (Mirror Holofoil)","p":{"1st Edition Holofoil":9.73}}],
+"067/070":[{"i":608069,"n":"Professor Elm's Training Method","p":{"1st Edition":3.25}},{"i":608187,"n":"Professor Elm's Training Method (Mirror Holofoil)","p":{"1st Edition Holofoil":9.71}}],
 "068/070":[{"i":608070,"n":"Professor Oak's New Theory","p":{"1st Edition":1.94}},{"i":608189,"n":"Professor Oak's New Theory (Mirror Holofoil)","p":{"1st Edition Holofoil":2.99}}],
 "069/070":[{"i":608071,"n":"Bill","p":{"1st Edition":2}}]
 }
