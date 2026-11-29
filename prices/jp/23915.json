@@ -1,6 +1,6 @@
 {
 "001/060":[{"i":603200,"n":"Weedle","p":{"1st Edition":3.5,"Unlimited":1.75}}],
-"002/060":[{"i":603174,"n":"Kakuna","p":{"Unlimited":0.75,"1st Edition":1.83}}],
+"002/060":[{"i":603174,"n":"Kakuna","p":{"Unlimited":0.75,"1st Edition":1.32}}],
 "003/060":[{"i":603145,"n":"Beedrill","p":{"1st Edition":1,"Unlimited":3}}],
 "004/060":[{"i":603177,"n":"Ledyba","p":{"Unlimited":0.99,"1st Edition":1.49}}],
 "005/060":[{"i":603176,"n":"Ledian","p":{"Unlimited":4.99,"1st Edition":1.49}}],
@@ -12,8 +12,8 @@
 "011/060":[{"i":603191,"n":"Simisear","p":{"Unlimited":1.99,"1st Edition":3}}],
 "012/060":[{"i":603165,"n":"Fletchinder","p":{"1st Edition":2.99,"Unlimited":1}}],
 "013/060":[{"i":603196,"n":"Talonflame","p":{"1st Edition Holofoil":1.79,"Unlimited Holofoil":2.5}}],
-"014/060":[{"i":603149,"n":"Blastoise EX - 014/060","p":{"Unlimited Holofoil":11.94,"1st Edition Holofoil":11.08}}],
-"015/060":[{"i":603148,"n":"M Blastoise EX","p":{"1st Edition Holofoil":23.11,"Unlimited Holofoil":34.97}}],
+"014/060":[{"i":603149,"n":"Blastoise EX - 014/060","p":{"Unlimited Holofoil":9,"1st Edition Holofoil":11.08}}],
+"015/060":[{"i":603148,"n":"M Blastoise EX","p":{"1st Edition Holofoil":23.86,"Unlimited Holofoil":34.97}}],
 "016/060":[{"i":603189,"n":"Shellder","p":{"Unlimited":4.95,"1st Edition":0.9}}],
 "017/060":[{"i":603154,"n":"Cloyster","p":{"1st Edition":3,"Unlimited":2}}],
 "018/060":[{"i":603175,"n":"Lapras","p":{"1st Edition Holofoil":5.47}}],
@@ -32,7 +32,7 @@
 "031/060":[{"i":603186,"n":"Rhyhorn","p":{"1st Edition":2,"Unlimited":1.95}}],
 "032/060":[{"i":603185,"n":"Rhydon","p":{"Unlimited":1.89,"1st Edition":3}}],
 "033/060":[{"i":603187,"n":"Rhyperior","p":{"Unlimited Holofoil":1.75,"1st Edition Holofoil":2.5}}],
-"034/060":[{"i":603193,"n":"Solrock","p":{"Unlimited":0.98,"1st Edition":1.49}}],
+"034/060":[{"i":603193,"n":"Solrock","p":{"Unlimited":0.5,"1st Edition":1.49}}],
 "035/060":[{"i":603172,"n":"Inkay","p":{"1st Edition":1,"Unlimited":1.99}}],
 "036/060":[{"i":603178,"n":"Malamar","p":{"Unlimited":1.2,"1st Edition":1.84}}],
 "037/060":[{"i":603203,"n":"Yveltal EX - 037/060","p":{"Unlimited Holofoil":6.99,"1st Edition Holofoil":7.17}}],
@@ -60,5 +60,5 @@
 "059/060":[{"i":603197,"n":"Tierno","p":{"1st Edition":7,"Unlimited":3}}],
 "060/060":[{"i":603160,"n":"Double Colorless Energy","p":{"Unlimited":1.99,"1st Edition":3.5}}],
 "061/060":[{"i":603150,"n":"Blastoise EX - 061/060","p":{"1st Edition Holofoil":110}}],
-"062/060":[{"i":603164,"n":"Emolga EX - 062/060","p":{"1st Edition Holofoil":89,"Unlimited Holofoil":54}}]
+"062/060":[{"i":603164,"n":"Emolga EX - 062/060","p":{"1st Edition Holofoil":88,"Unlimited Holofoil":54}}]
 }

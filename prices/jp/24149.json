@@ -1,7 +1,7 @@
 {
 "001/019":[{"i":613825,"n":"Forina's Nuzleaf","p":{"Normal":12.99}}],
 "002/019":[{"i":613826,"n":"Forina's Breloom","p":{"Normal":27.5}}],
-"004/019":[{"i":613828,"n":"Forina's Jirachi","p":{"Holofoil":49.99}}],
+"004/019":[{"i":613828,"n":"Forina's Jirachi","p":{"Holofoil":79.99}}],
 "005/019":[{"i":613829,"n":"Forina's Linoone","p":{"Normal":29.99}}],
 "006/019":[{"i":613830,"n":"Forina's Flygon","p":{"Normal":49.99}}],
 "007/019":[{"i":613831,"n":"Forina's Altaria","p":{"Normal":40}}],
@@ -14,6 +14,6 @@
 "014/019":[{"i":613838,"n":"Energy Switch","p":{"Normal":0.99}}],
 "015/019":[{"i":613839,"n":"Potion","p":{"Normal":11}}],
 "016/019":[{"i":613840,"n":"Switch","p":{"Normal":6.5}}],
-"017/019":[{"i":613841,"n":"Pokemon Reversal","p":{"Normal":13.8}}],
+"017/019":[{"i":613841,"n":"Pokemon Reversal","p":{"Normal":15}}],
 "019/019":[{"i":613843,"n":"Wish Maker","p":{"Normal":4}}]
 }

@@ -59,12 +59,12 @@
 "070/080":[{"i":612888,"n":"Team Magma Belt","p":{"1st Edition":4.25,"Unlimited":3}}],
 "071/080":[{"i":612887,"n":"Team Aqua Belt","p":{"Unlimited":5,"1st Edition":3.25}}],
 "072/080":[{"i":612886,"n":"Team Magma Schemer","p":{"1st Edition":0.88,"Unlimited":2}}],
-"073/080":[{"i":612885,"n":"Team Aqua Schemer","p":{"Unlimited":2,"1st Edition":3}}],
+"073/080":[{"i":612885,"n":"Team Aqua Schemer","p":{"Unlimited":2}}],
 "074/080":[{"i":612854,"n":"Maxie","p":{"1st Edition":5.25,"Unlimited":3}}],
 "075/080":[{"i":612853,"n":"Archie","p":{"Unlimited":2}}],
 "076/080":[{"i":612890,"n":"Team Magma Technical Machine 01","p":{"1st Edition":2,"Unlimited":2}}],
 "077/080":[{"i":612889,"n":"Team Aqua Technical Machine 01","p":{"Unlimited":2.5,"1st Edition":3.5}}],
-"078/080":[{"i":612876,"n":"Double Rainbow Energy","p":{"1st Edition":2,"Unlimited":2}}],
-"079/080":[{"i":612877,"n":"Magma Energy","p":{"1st Edition":3,"Unlimited":2}}],
+"078/080":[{"i":612876,"n":"Double Rainbow Energy","p":{"Unlimited":2}}],
+"079/080":[{"i":612877,"n":"Magma Energy","p":{"1st Edition":3,"Unlimited":2.5}}],
 "080/080":[{"i":612878,"n":"Aqua Energy","p":{"Unlimited":19.99,"1st Edition":4}}]
 }
