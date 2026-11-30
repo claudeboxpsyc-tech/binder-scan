@@ -1,5 +1,5 @@
 {
-"001/066":[{"i":593363,"n":"Celebi","p":{"Normal":3.64}}],
+"001/066":[{"i":593363,"n":"Celebi","p":{"Normal":3.52}}],
 "002/066":[{"i":593364,"n":"Sprigatito ex","p":{"Holofoil":3.85}}],
 "003/066":[{"i":593365,"n":"Nymble","p":{"Normal":0.85}}],
 "004/066":[{"i":593366,"n":"Lokix","p":{"Normal":1.09}}],
@@ -51,7 +51,7 @@
 "062/066":[{"i":593424,"n":"Nemona - 062/066","p":{"Normal":1.04}}],
 "063/066":[{"i":593425,"n":"Professor's Research - 063/066","p":{"Normal":0.89}}],
 "065/066":[{"i":593427,"n":"Picnicker","p":{"Normal":0.49}}],
-"DAR":[{"i":639897,"n":"Basic Darkness Energy","p":{"Normal":0.36}}],
+"DAR":[{"i":639897,"n":"Basic Darkness Energy","p":{"Normal":0.3}}],
 "FIG":[{"i":639896,"n":"Basic Fighting Energy","p":{"Normal":0.2}}],
 "FIR":[{"i":639890,"n":"Basic Fire Energy","p":{"Normal":1}}],
 "GRA":[{"i":639889,"n":"Basic Grass Energy","p":{"Normal":0.25}}],

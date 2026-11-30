@@ -10,7 +10,6 @@
 "009/ADV-P":[{"i":613599,"n":"Combusken - 009/ADV-P","p":{"Normal":9.99}}],
 "010/ADV-P":[{"i":613618,"n":"Marshtomp - 010/ADV-P","p":{"Normal":9.99}}],
 "013/ADV-P":[{"i":613588,"n":"Armaldo ex - 013/ADV-P","p":{"Normal":9.37}}],
-"014/ADV-P":[{"i":613610,"n":"Jirachi - 014/ADV-P","p":{"Normal":19.99}}],
 "015/ADV-P":[{"i":613645,"n":"Treecko - 015/ADV-P","p":{"Normal":20}}],
 "016/ADV-P":[{"i":613646,"n":"Treecko - 016/ADV-P","p":{"Holofoil":49.99}}],
 "017/ADV-P":[{"i":613642,"n":"Torchic - 017/ADV-P","p":{"Normal":40}}],
@@ -20,6 +19,7 @@
 "028/ADV-P":[{"i":613620,"n":"Meowth - 028/ADV-P","p":{"Normal":40}}],
 "030/ADV-P":[{"i":613647,"n":"Whismur - 030/ADV-P","p":{"Normal":6.01}}],
 "031/ADV-P":[{"i":613648,"n":"Whismur - 031/ADV-P","p":{"Holofoil":49.99}}],
+"032/ADV-P":[{"i":613601,"n":"Flygon - 032/ADV-P","p":{"Normal":20}}],
 "033/ADV-P":[{"i":613602,"n":"Flygon - 033/ADV-P","p":{"Holofoil":212.48}}],
 "035/ADV-P":[{"i":613587,"n":"Absol - 035/ADV-P","p":{"Holofoil":499.99}}],
 "036/ADV-P":[{"i":613589,"n":"Ash's Treecko - 036/ADV-P","p":{"Normal":149.99}}],
@@ -39,6 +39,6 @@
 "057/ADV-P":[{"i":613633,"n":"Pikachu - 057/ADV-P","p":{"Normal":18.79}}],
 "058/ADV-P":[{"i":613636,"n":"Raichu - 058/ADV-P","p":{"Normal":35}}],
 "060/ADV-P":[{"i":613600,"n":"Cubone - 060/ADV-P","p":{"Normal":45}}],
-"061/ADV-P":[{"i":613609,"n":"Jigglypuff - 061/ADV-P","p":{"Normal":8.07}}],
+"061/ADV-P":[{"i":613609,"n":"Jigglypuff - 061/ADV-P","p":{"Normal":8.28}}],
 "062/ADV-P":[{"i":613622,"n":"Meowth - 062/ADV-P","p":{"Normal":24.99}}]
 }

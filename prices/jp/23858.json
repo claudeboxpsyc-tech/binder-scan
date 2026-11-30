@@ -14,12 +14,12 @@
 "013/023":[{"i":595496,"n":"Evolution Incense","p":{"Normal":8.5}}],
 "014/023":[{"i":595480,"n":"Great Ball","p":{"Normal":2}},{"i":646966,"n":"Great Ball (Mirror Holofoil)","p":{"Holofoil":13.49}}],
 "015/023":[{"i":595479,"n":"Rare Candy","p":{"Normal":2.65}}],
-"016/023":[{"i":595481,"n":"Pokegear 3.0","p":{"Normal":2}},{"i":646967,"n":"Pokegear 3.0 (Mirror Holofoil)","p":{"Holofoil":14.5}}],
+"016/023":[{"i":595481,"n":"Pokegear 3.0","p":{"Normal":2}},{"i":646967,"n":"Pokegear 3.0 (Mirror Holofoil)","p":{"Holofoil":13}}],
 "017/023":[{"i":595477,"n":"Switch","p":{"Normal":11.48}},{"i":646963,"n":"Switch (Mirror Holofoil)","p":{"Holofoil":8.85}}],
 "018/023":[{"i":595482,"n":"Pokemon Catcher","p":{"Normal":7.5}},{"i":646968,"n":"Pokemon Catcher (Mirror Holofoil)","p":{"Holofoil":7.29}}],
 "019/023":[{"i":595497,"n":"Vitality Band","p":{"Normal":7.5}}],
 "020/023":[{"i":595498,"n":"Professor's Research","p":{"Normal":3.5}},{"i":646983,"n":"Professor's Research (Mirror Holofoil)","p":{"Holofoil":8.79}}],
-"021/023":[{"i":595499,"n":"Poke Kid","p":{"Normal":4.75}},{"i":646984,"n":"Poke Kid (Mirror Holofoil)","p":{"Holofoil":6.9}}],
-"022/023":[{"i":595486,"n":"Hop","p":{"Normal":1}},{"i":646972,"n":"Hop (Mirror Holofoil)","p":{"Holofoil":5.89}}],
+"021/023":[{"i":595499,"n":"Poke Kid","p":{"Normal":4}},{"i":646984,"n":"Poke Kid (Mirror Holofoil)","p":{"Holofoil":6.9}}],
+"022/023":[{"i":595486,"n":"Hop","p":{"Normal":0.99}},{"i":646972,"n":"Hop (Mirror Holofoil)","p":{"Holofoil":5.89}}],
 "023/023":[{"i":595485,"n":"Marnie","p":{"Normal":6.5}},{"i":646971,"n":"Marnie (Mirror Holofoil)","p":{"Holofoil":10}}]
 }
