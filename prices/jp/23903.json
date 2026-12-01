@@ -1,7 +1,7 @@
 {
 "001/070":[{"i":601859,"n":"Turtwig","p":{"1st Edition":4.08,"Unlimited":0.83}}],
 "002/070":[{"i":601894,"n":"Grotle","p":{"1st Edition":1.86,"Unlimited":1.54}}],
-"003/070":[{"i":601905,"n":"Torterra (Team Plasma)","p":{"1st Edition":10.95}}],
+"003/070":[{"i":601905,"n":"Torterra (Team Plasma)","p":{"Unlimited":1,"1st Edition":10.95}}],
 "004/070":[{"i":601829,"n":"Cherubi","p":{"1st Edition":1.5,"Unlimited":1.25}}],
 "005/070":[{"i":601888,"n":"Cherrim","p":{"Unlimited":7.95,"1st Edition":4.01}}],
 "006/070":[{"i":601846,"n":"Maractus","p":{"1st Edition":3.23,"Unlimited":3.5}}],
@@ -16,7 +16,7 @@
 "015/070":[{"i":601895,"n":"Heatmor","p":{"1st Edition":2.05,"Unlimited":1}}],
 "016/070":[{"i":601862,"n":"Articuno EX (Team Plasma) - 016/070","p":{"1st Edition Holofoil":10.59,"Unlimited Holofoil":12}}],
 "017/070":[{"i":601844,"n":"Lotad","p":{"1st Edition":4.3,"Unlimited":3}}],
-"018/070":[{"i":601843,"n":"Lombre","p":{"1st Edition":4.99}}],
+"018/070":[{"i":601843,"n":"Lombre","p":{"1st Edition":4.99,"Unlimited":3.95}}],
 "019/070":[{"i":601897,"n":"Ludicolo","p":{"Unlimited":2.5,"1st Edition":5.63}}],
 "020/070":[{"i":601872,"n":"Manaphy","p":{"1st Edition Holofoil":13,"Unlimited Holofoil":3.49}}],
 "021/070":[{"i":601832,"n":"Cubchoo","p":{"1st Edition":2,"Unlimited":2.25}}],

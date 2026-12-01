@@ -28,8 +28,8 @@
 "027/053":[{"i":600807,"n":"Gothorita","p":{"Unlimited":1.75,"1st Edition":2.75}}],
 "028/053":[{"i":600806,"n":"Gothitelle","p":{"Unlimited Holofoil":2.45,"1st Edition Holofoil":4.99}}],
 "029/053":[{"i":600826,"n":"Roggenrola","p":{"Unlimited":3.25,"1st Edition":2.5}}],
-"030/053":[{"i":600792,"n":"Boldore","p":{"Unlimited":1.24,"1st Edition":2.78}}],
-"031/053":[{"i":600799,"n":"Drilbur","p":{"1st Edition":2.49,"Unlimited":1}}],
+"030/053":[{"i":600792,"n":"Boldore","p":{"Unlimited":0.55,"1st Edition":2.78}}],
+"031/053":[{"i":600799,"n":"Drilbur","p":{"1st Edition":3.75,"Unlimited":1}}],
 "032/053":[{"i":600804,"n":"Excadrill","p":{"Unlimited Holofoil":0.98,"1st Edition Holofoil":2.5}}],
 "033/053":[{"i":600827,"n":"Sawk","p":{"Unlimited":0.99,"1st Edition":2.99}}],
 "034/053":[{"i":600830,"n":"Scraggy","p":{"Unlimited":1.69,"1st Edition":1.37}}],
@@ -50,8 +50,8 @@
 "049/053":[{"i":600796,"n":"Crushing Hammer","p":{"Unlimited":0.25,"1st Edition":10}}],
 "050/053":[{"i":600821,"n":"Pokemon Communication","p":{"1st Edition":5}}],
 "051/053":[{"i":600813,"n":"Max Potion","p":{"1st Edition":2.39,"Unlimited":2}}],
-"052/053":[{"i":600823,"n":"Recycle","p":{"1st Edition":5.04}}],
+"052/053":[{"i":600823,"n":"Recycle","p":{"1st Edition":5.02}}],
 "053/053":[{"i":600822,"n":"Professor Juniper","p":{"1st Edition":1.25}}],
-"054/053":[{"i":600838,"n":"Tornadus - 054/053","p":{"Unlimited Holofoil":57.5,"1st Edition Holofoil":23.5}}],
+"054/053":[{"i":600838,"n":"Tornadus - 054/053","p":{"Unlimited Holofoil":57.5,"1st Edition Holofoil":25}}],
 "055/053":[{"i":600825,"n":"Reshiram - 055/053","p":{"1st Edition Holofoil":140}}]
 }

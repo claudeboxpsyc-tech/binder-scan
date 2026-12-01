@@ -23,7 +23,7 @@
 "031/DP-P":[{"i":613275,"n":"Drifblim - 031/DP-P","p":{"Normal":1.5}}],
 "032/DP-P":[{"i":613270,"n":"Croagunk - 032/DP-P","p":{"Normal":6}}],
 "033/DP-P":[{"i":613273,"n":"Dialga - 033/DP-P","p":{"Normal":5.5}}],
-"034/DP-P":[{"i":613280,"n":"Grotle - 034/DP-P","p":{"Normal":24.5}}],
+"034/DP-P":[{"i":613280,"n":"Grotle - 034/DP-P","p":{"Normal":24.33}}],
 "035/DP-P":[{"i":613262,"n":"Cherrim - 035/DP-P","p":{"Normal":6}}],
 "036/DP-P":[{"i":613259,"n":"Carnivine - 036/DP-P","p":{"Normal":9}}],
 "037/DP-P":[{"i":613291,"n":"Monferno - 037/DP-P","p":{"Normal":5.99}}],
@@ -34,7 +34,7 @@
 "042/DP-P":[{"i":613274,"n":"Dialga - 042/DP-P","p":{"Normal":3.99}}],
 "043/DP-P":[{"i":613281,"n":"Happiny - 043/DP-P","p":{"Normal":9.99}}],
 "044/DP-P":[{"i":613252,"n":"Aipom - 044/DP-P","p":{"Normal":12.99}}],
-"045/DP-P":[{"i":613317,"n":"Staravia - 045/DP-P","p":{"Normal":3.25}}],
+"045/DP-P":[{"i":613317,"n":"Staravia - 045/DP-P","p":{"Normal":4.99}}],
 "046/DP-P":[{"i":613337,"n":"Darkrai - 046/DP-P","p":{"Holofoil":32.99}}],
 "048/DP-P":[{"i":613366,"n":"Pikachu - 048/DP-P","p":{"Holofoil":750}}],
 "049/DP-P":[{"i":613356,"n":"Luxio - 049/DP-P","p":{"Holofoil":29.99}}],
@@ -47,7 +47,7 @@
 "069/DP-P":[{"i":613283,"n":"Leafeon - 069/DP-P","p":{"Normal":9.5}}],
 "076/DP-P":[{"i":613328,"n":"Torterra LV.X - 076/DP-P","p":{"Holofoil":30}}],
 "077/DP-P":[{"i":613331,"n":"Bronzong - 077/DP-P","p":{"Holofoil":2}}],
-"078/DP-P":[{"i":613344,"n":"Empoleon LV.X - 078/DP-P","p":{"Holofoil":47.49}}],
+"078/DP-P":[{"i":613344,"n":"Empoleon LV.X - 078/DP-P","p":{"Holofoil":51.66}}],
 "079/DP-P":[{"i":613361,"n":"Mothim - 079/DP-P","p":{"Holofoil":8}}],
 "080/DP-P":[{"i":613258,"n":"Burmy - 080/DP-P","p":{"Normal":5.79}}],
 "081/DP-P":[{"i":613269,"n":"Combee - 081/DP-P","p":{"Normal":1.99}}],
@@ -80,5 +80,5 @@
 "120/DP-P":[{"i":613255,"n":"Buizel - 120/DP-P","p":{"Normal":9.84}}],
 "121/DP-P":[{"i":613295,"n":"Pachirisu - 121/DP-P","p":{"Normal":6.79}}],
 "122/DP-P":[{"i":613272,"n":"Croagunk - 122/DP-P","p":{"Normal":3}}],
-"123/DP-P":[{"i":613339,"n":"Drapion LV.X - 123/DP-P","p":{"Holofoil":100.98}}]
+"123/DP-P":[{"i":613339,"n":"Drapion LV.X - 123/DP-P","p":{"Holofoil":150.49}}]
 }

@@ -50,7 +50,7 @@
 "050/076":[{"i":602704,"n":"Aggron","p":{"Unlimited":1,"1st Edition":1}}],
 "051/076":[{"i":602739,"n":"Jirachi EX - 051/076","p":{"1st Edition Holofoil":17.99}}],
 "052/076":[{"i":602724,"n":"Escavalier (Team Plasma)","p":{"Unlimited":1.49,"1st Edition":2}}],
-"053/076":[{"i":602715,"n":"Dialga EX (Team Plasma) - 053/076","p":{"Unlimited Holofoil":20,"1st Edition Holofoil":14.5}}],
+"053/076":[{"i":602715,"n":"Dialga EX (Team Plasma) - 053/076","p":{"Unlimited Holofoil":20,"1st Edition Holofoil":13}}],
 "054/076":[{"i":602754,"n":"Palkia EX (Team Plasma) - 054/076","p":{"Unlimited Holofoil":16.14,"1st Edition Holofoil":17.5}}],
 "055/076":[{"i":602708,"n":"Axew","p":{"Unlimited":1,"1st Edition":2}}],
 "056/076":[{"i":602726,"n":"Fraxure","p":{"Unlimited":1.98,"1st Edition":3.99}}],
@@ -72,9 +72,10 @@
 "072/076":[{"i":602710,"n":"Caitlin","p":{"1st Edition":6.39,"Unlimited":2.62}}],
 "073/076":[{"i":602768,"n":"Scoop Up Cyclone","p":{"Unlimited Holofoil":12,"1st Edition Holofoil":7}}],
 "074/076":[{"i":602728,"n":"G Scope","p":{"1st Edition Holofoil":5}}],
-"075/076":[{"i":602727,"n":"G Booster","p":{"1st Edition Holofoil":3.43,"Unlimited Holofoil":3.98}}],
-"076/076":[{"i":602756,"n":"Plasma Energy","p":{"Unlimited":2,"1st Edition":2}}],
+"075/076":[{"i":602727,"n":"G Booster","p":{"1st Edition Holofoil":3.43,"Unlimited Holofoil":3.39}}],
+"076/076":[{"i":602756,"n":"Plasma Energy","p":{"Unlimited":1.13,"1st Edition":2}}],
 "077/076":[{"i":602786,"n":"Virizion EX - 077/076","p":{"Unlimited Holofoil":33,"1st Edition Holofoil":59.99}}],
 "079/076":[{"i":602740,"n":"Jirachi EX - 079/076","p":{"1st Edition Holofoil":100,"Unlimited Holofoil":300}}],
+"080/076":[{"i":602716,"n":"Dialga EX (Team Plasma) - 080/076","p":{"1st Edition Holofoil":180}}],
 "081/076":[{"i":602755,"n":"Palkia EX (Team Plasma) - 081/076","p":{"Unlimited Holofoil":267.5}}]
 }
