@@ -19,12 +19,12 @@
 "26/30":[{"i":98173,"n":"Slakoth (#26)","p":{"Normal":5.56}},{"i":98203,"n":"Tierno (Wigglytuff)","p":{"Normal":0.39}}],
 "27/30":[{"i":98174,"n":"Honedge (#27)","p":{"Normal":1.5}}],
 "28/30":[{"i":98175,"n":"Vigoroth (#28)","p":{"Normal":1.5}},{"i":98204,"n":"Clefable (#28)","p":{"Normal":6.21}}],
-"29/30":[{"i":98172,"n":"Potion (#29 - Bisharp)","p":{"Normal":0.16}},{"i":98205,"n":"Pidgey (#29)","p":{"Normal":5.19}}],
+"29/30":[{"i":98172,"n":"Potion (#29 - Bisharp)","p":{"Normal":4.99}},{"i":98205,"n":"Pidgey (#29)","p":{"Normal":5.19}}],
 "30/30":[{"i":98176,"n":"Bisharp (#30 Holo)","p":{"Holofoil":1.39}},{"i":98206,"n":"Wigglytuff (#30 Holo)","p":{"Holofoil":2.88}}],
 "4/30":[{"i":98159,"n":"Vigoroth (#4)","p":{"Normal":0.49}},{"i":98190,"n":"Sentret","p":{"Normal":1.82}}],
 "5/30":[{"i":98150,"n":"Metal Energy (#5)","p":{"Normal":2.85}}],
 "6/30":[{"i":98151,"n":"Metal Energy (#6)","p":{"Normal":0.22}},{"i":98181,"n":"Fairy Energy (#6)","p":{"Normal":1}}],
 "7/30":[{"i":98152,"n":"Metal Energy (#7)","p":{"Normal":1}},{"i":98182,"n":"Fairy Energy (#7)","p":{"Normal":2.5}}],
-"8/30":[{"i":98153,"n":"Metal Energy (#8)","p":{"Normal":4.99}},{"i":98183,"n":"Fairy Energy (#8)","p":{"Normal":4.99}}],
+"8/30":[{"i":98153,"n":"Metal Energy (#8)","p":{"Normal":3}},{"i":98183,"n":"Fairy Energy (#8)","p":{"Normal":4.99}}],
 "9/30":[{"i":98154,"n":"Metal Energy (#9)","p":{"Normal":1}},{"i":98184,"n":"Fairy Energy (#9)","p":{"Normal":2.13}}]
 }

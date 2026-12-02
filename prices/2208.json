@@ -7,7 +7,7 @@
 "114/149":[{"i":168224,"n":"Big Malasada (27)","p":{"Normal":0.2}}],
 "119/149":[{"i":168220,"n":"Great Ball (25) (Alolan Sandslash Half-Deck)","p":{"Normal":0.24}},{"i":168221,"n":"Great Ball (25) (Alolan Ninetales Half-Deck)","p":{"Normal":0.27}}],
 "120/149":[{"i":168215,"n":"Hau (19) (Alolan Sandslash Half-Deck)","p":{"Normal":0.2}},{"i":168216,"n":"Hau (23) (Alolan Sandslash Half-Deck)","p":{"Normal":0.2}},{"i":168217,"n":"Hau (23) (Alolan Ninetales Half-Deck)","p":{"Normal":0.15}},{"i":168218,"n":"Hau (19) (Alolan Ninetales Half-Deck)","p":{"Normal":0.19}}],
-"127/149":[{"i":168243,"n":"Potion (15)","p":{"Normal":0.23}}],
+"127/149":[{"i":168243,"n":"Potion (15)","p":{"Normal":0.22}}],
 "19/145":[{"i":168208,"n":"Alolan Sandshrew (14)","p":{"Normal":0.9}},{"i":168209,"n":"Alolan Sandshrew (29)","p":{"Normal":0.45}}],
 "21/111":[{"i":168249,"n":"Jigglypuff (22)","p":{"Normal":3.1}}],
 "21/145":[{"i":168242,"n":"Alolan Vulpix (14)","p":{"Normal":3.68}},{"i":168251,"n":"Alolan Vulpix (29)","p":{"Normal":5.42}}],
@@ -23,5 +23,5 @@
 "87/111":[{"i":168238,"n":"Bunnelby (4)","p":{"Normal":0.22}}],
 "88/111":[{"i":168248,"n":"Diggersby (18)","p":{"Normal":0.25}}],
 "SM127":[{"i":168212,"n":"Alolan Sandslash (16)","p":{"Normal":1.65}},{"i":168213,"n":"Alolan Sandslash (30)","p":{"Holofoil":2.41}}],
-"SM128":[{"i":168246,"n":"Alolan Ninetales (17)","p":{"Normal":5.87}},{"i":168247,"n":"Alolan Ninetales (30)","p":{"Holofoil":8.41}}]
+"SM128":[{"i":168246,"n":"Alolan Ninetales (17)","p":{"Normal":5.87}},{"i":168247,"n":"Alolan Ninetales (30)","p":{"Holofoil":8.6}}]
 }

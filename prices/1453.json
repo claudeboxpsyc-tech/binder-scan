@@ -5,8 +5,8 @@
 "HGSS01":[{"i":86125,"n":"Ho-Oh - HGSS01","p":{"Holofoil":148.65}}],
 "HGSS02":[{"i":86909,"n":"Lugia - HGSS02","p":{"Holofoil":485.99}}],
 "HGSS03":[{"i":88098,"n":"Pikachu - HGSS03","p":{"Holofoil":60.15}}],
-"HGSS04":[{"i":90622,"n":"Wobbuffet - HGSS04","p":{"Holofoil":15.31}}],
-"HGSS05":[{"i":86174,"n":"Hoothoot - HGSS05","p":{"Holofoil":16.25}}],
+"HGSS04":[{"i":90622,"n":"Wobbuffet - HGSS04","p":{"Holofoil":15.58}}],
+"HGSS05":[{"i":86174,"n":"Hoothoot - HGSS05","p":{"Holofoil":16.77}}],
 "HGSS06":[{"i":87795,"n":"Noctowl - HGSS06","p":{"Holofoil":12.94}}],
 "HGSS07":[{"i":85421,"n":"Feraligatr (Prime) - HGSS07","p":{"Holofoil":82.83}}],
 "HGSS08":[{"i":87295,"n":"Meganium (Prime) - HGSS08","p":{"Holofoil":75}}],
@@ -25,6 +25,6 @@
 "HGSS21":[{"i":89605,"n":"Suicune - HGSS21","p":{"Holofoil":73.54}}],
 "HGSS22":[{"i":88313,"n":"Porygon - HGSS22","p":{"Holofoil":22.06}}],
 "HGSS23":[{"i":88328,"n":"Porygon2 - HGSS23","p":{"Holofoil":21.45}}],
-"HGSS24":[{"i":86097,"n":"Hitmonchan - HGSS24","p":{"Holofoil":20.54}}],
-"HGSS25":[{"i":86109,"n":"Hitmonlee - HGSS25","p":{"Holofoil":24.44}}]
+"HGSS24":[{"i":86097,"n":"Hitmonchan - HGSS24","p":{"Holofoil":20.38}}],
+"HGSS25":[{"i":86109,"n":"Hitmonlee - HGSS25","p":{"Holofoil":25.16}}]
 }
