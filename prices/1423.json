@@ -1,5 +1,5 @@
 {
-"001":[{"i":86555,"n":"Kyogre ex - 001 (Nintendo Power Magazine)","p":{"Normal":71.67}}],
+"001":[{"i":86555,"n":"Kyogre ex - 001 (Nintendo Power Magazine)","p":{"Normal":73.35}}],
 "002":[{"i":85928,"n":"Groudon ex - 002 (Nintendo Power Magazine)","p":{"Normal":33.43,"Holofoil":190.4}}],
 "003":[{"i":90031,"n":"Treecko - 003 (e-League)","p":{"Reverse Holofoil":108.69}}],
 "004":[{"i":85934,"n":"Grovyle - 004 (e-League) [Winner]","p":{"Normal":149.5}}],
@@ -21,12 +21,12 @@
 "024":[{"i":84293,"n":"Chimecho - 024 (e-League)","p":{"Normal":21.74}},{"i":228153,"n":"Chimecho - 024 (e-League) [Winner]","p":{"Normal":46.4}}],
 "025":[{"i":85523,"n":"Flygon - 025 (e-League)","p":{"Normal":61.59}},{"i":228158,"n":"Flygon - 025 (e-League) [Winner]","p":{"Normal":899.14}}],
 "026":[{"i":90053,"n":"Tropical Wind - 026 (2004 World Championships) [Participation]","p":{"Normal":232.32}}],
-"029":[{"i":84145,"n":"Celebi - 029 (EX Collector's Carry Tin)","p":{"Holofoil":93.78}}],
-"030":[{"i":89603,"n":"Suicune - 030 (EX Collector's Carry Tin)","p":{"Holofoil":55.33}}],
+"029":[{"i":84145,"n":"Celebi - 029 (EX Collector's Carry Tin)","p":{"Holofoil":96.45}}],
+"030":[{"i":89603,"n":"Suicune - 030 (EX Collector's Carry Tin)","p":{"Holofoil":56.23}}],
 "031":[{"i":87567,"n":"Moltres ex - 031 (EX Collector's Window Tins)","p":{"Holofoil":300}}],
 "032":[{"i":83655,"n":"Articuno ex - 032 (EX Collector's Window Tins)","p":{"Holofoil":214.9}}],
 "033":[{"i":90724,"n":"Zapdos ex - 033 (EX Collector's Window Tins)","p":{"Holofoil":150.74}}],
-"034":[{"i":90104,"n":"Typhlosion - 034 (Epic Collection Value Boxes)","p":{"Holofoil":50.59}}],
+"034":[{"i":90104,"n":"Typhlosion - 034 (Epic Collection Value Boxes)","p":{"Holofoil":50.04}}],
 "035":[{"i":88109,"n":"Pikachu (Delta Species) - 035 (Value Pack)","p":{"Holofoil":308.86}}],
 "036":[{"i":224556,"n":"Tropical Tidal Wave - 036 (2006 World Championships) [Staff]","p":{"Normal":6499.99}}],
 "037":[{"i":86558,"n":"Kyogre ex - 037 (EX Collector's Tins)","p":{"Holofoil":317.82}}],
@@ -54,6 +54,6 @@
 "52/111":[{"i":213009,"n":"Tropius - 52/111 (Prerelease)","p":{"Normal":19.36}},{"i":228597,"n":"Tropius - 52/111 (Prerelease) [Staff]","p":{"Normal":199}}],
 "52/130":[{"i":220758,"n":"Luxio - 52/130 (Prerelease)","p":{"Normal":32.05}},{"i":242915,"n":"Luxio - 52/130 (Prerelease) [Staff]","p":{"Normal":143.33}}],
 "61/113":[{"i":236461,"n":"Ditto - 61/113 (Origins International Game Expo 2007)","p":{"Normal":407.14}}],
-"70/147":[{"i":164213,"n":"Milotic - 70/147 (Prerelease)","p":{"Normal":53.9}},{"i":164214,"n":"Milotic - 70/147 (Prerelease) [Staff]","p":{"Normal":275.11}}],
+"70/147":[{"i":164213,"n":"Milotic - 70/147 (Prerelease)","p":{"Normal":49}},{"i":164214,"n":"Milotic - 70/147 (Prerelease) [Staff]","p":{"Normal":275.11}}],
 "98/130":[{"i":213022,"n":"Shinx - 98/130 (City Championships)","p":{"Normal":14.53}},{"i":233307,"n":"Shinx - 98/130 (City Championships) [Staff]","p":{"Normal":223.33}}]
 }
