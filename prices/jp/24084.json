@@ -1,6 +1,6 @@
 {
 "001/052":[{"i":611349,"n":"Trapinch (Delta Species)","p":{"1st Edition":5.5,"Unlimited":5}}],
-"002/052":[{"i":611350,"n":"Vibrava (Delta Species)","p":{"1st Edition":4,"Unlimited":4}}],
+"002/052":[{"i":611350,"n":"Vibrava (Delta Species)","p":{"1st Edition":4}}],
 "003/052":[{"i":611314,"n":"Flygon (Delta Species)","p":{"Unlimited Holofoil":59.99}}],
 "004/052":[{"i":611331,"n":"Mankey (Delta Species)","p":{"1st Edition":3,"Unlimited":6}}],
 "005/052":[{"i":611342,"n":"Primeape (Delta Species)","p":{"Unlimited":7,"1st Edition":6.5}}],
@@ -20,7 +20,7 @@
 "022/052":[{"i":611308,"n":"Deoxys (Delta Species) - 022/052","p":{"1st Edition Holofoil":40}}],
 "023/052":[{"i":611338,"n":"Pidgeot (Delta Species)","p":{"Unlimited Holofoil":39.99,"1st Edition Holofoil":29.99}}],
 "024/052":[{"i":611317,"n":"Gyarados (Delta Species)","p":{"Unlimited Holofoil":125,"1st Edition Holofoil":500}}],
-"025/052":[{"i":611315,"n":"Gloom (Delta Species)","p":{"1st Edition":2.93}}],
+"025/052":[{"i":611315,"n":"Gloom (Delta Species)","p":{"1st Edition":2.99}}],
 "026/052":[{"i":611334,"n":"Omanyte (Delta Species)","p":{"1st Edition":5,"Unlimited":2.25}}],
 "027/052":[{"i":611335,"n":"Omastar (Delta Species)","p":{"Unlimited Holofoil":9.99}}],
 "028/052":[{"i":611351,"n":"Vileplume (Delta Species)","p":{"1st Edition Holofoil":99.99,"Unlimited Holofoil":44.99}}],
@@ -41,7 +41,7 @@
 "046/052":[{"i":611305,"n":"Chimecho (Delta Species)","p":{"1st Edition":4.99}}],
 "047/052":[{"i":611311,"n":"Deoxys (Delta Species) - 047/052","p":{"1st Edition Holofoil":130,"Unlimited Holofoil":200}}],
 "049/052":[{"i":611320,"n":"Holon Fossil","p":{"Unlimited":0.75,"1st Edition":4}}],
-"050/052":[{"i":611319,"n":"Holon Adventurer","p":{"Unlimited":2,"1st Edition":1.5}}],
+"050/052":[{"i":611319,"n":"Holon Adventurer","p":{"Unlimited":2,"1st Edition":2}}],
 "051/052":[{"i":611321,"n":"Holon Lake","p":{"Unlimited":9.95,"1st Edition":2}}],
 "052/052":[{"i":611307,"n":"Delta Rainbow Energy","p":{"1st Edition":10,"Unlimited":20}}]
 }

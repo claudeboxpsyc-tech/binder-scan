@@ -1,6 +1,6 @@
 {
 "001/108":[{"i":609240,"n":"Seedot","p":{"1st Edition":2.85}}],
-"004/108":[{"i":609243,"n":"Lileep","p":{"1st Edition":3}}],
+"004/108":[{"i":609243,"n":"Lileep","p":{"1st Edition":4}}],
 "006/108":[{"i":609245,"n":"Charmander","p":{"1st Edition":129.99}}],
 "007/108":[{"i":609246,"n":"Charmeleon","p":{"1st Edition":23.99}}],
 "012/108":[{"i":609251,"n":"Torchic","p":{"1st Edition":12}}],
@@ -26,6 +26,5 @@
 "092/108":[{"i":609331,"n":"Steven's Advice","p":{"1st Edition":7}}],
 "093/108":[{"i":609332,"n":"Battle Frontier","p":{"1st Edition":5.99}}],
 "096/108":[{"i":609335,"n":"Phoebe's Stadium","p":{"1st Edition":6}}],
-"097/108":[{"i":609336,"n":"Glacia's Stadium","p":{"1st Edition":1.5}}],
 "102/108":[{"i":609341,"n":"Metal Energy","p":{"1st Edition":3}}]
 }

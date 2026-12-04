@@ -3,5 +3,6 @@
 "FIG":[{"i":711334,"n":"Basic Fighting Energy","p":{"Normal":0.5}},{"i":711335,"n":"Basic Fighting Energy (VStar Era)","p":{"Normal":0.5}}],
 "FIR":[{"i":711336,"n":"Basic Fire Energy","p":{"Normal":0.5}},{"i":711337,"n":"Basic Fire Energy (VStar Era)","p":{"Normal":0.5}}],
 "GRA":[{"i":711339,"n":"Basic Grass Energy (VStar Era)","p":{"Normal":1.99}}],
-"MET":[{"i":711342,"n":"Basic Metal Energy","p":{"Normal":11.83}},{"i":711343,"n":"Basic Metal Energy (VStar Era)","p":{"Normal":0.35}}]
+"MET":[{"i":711342,"n":"Basic Metal Energy","p":{"Normal":11.83}},{"i":711343,"n":"Basic Metal Energy (VStar Era)","p":{"Normal":0.35}}],
+"PSY":[{"i":711344,"n":"Basic Psychic Energy","p":{"Normal":1}}]
 }

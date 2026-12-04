@@ -1,7 +1,6 @@
 {
 "001/088":[{"i":576253,"n":"Zubat - 001/088","p":{"1st Edition":20.5}}],
 "002/088":[{"i":576254,"n":"Zubat - 002/088","p":{"1st Edition":35}}],
-"003/088":[{"i":576183,"n":"Golbat","p":{"1st Edition":43.8}}],
 "004/088":[{"i":576198,"n":"Ledyba - 004/088","p":{"1st Edition":7.51}}],
 "005/088":[{"i":576199,"n":"Ledyba - 005/088","p":{"1st Edition":17.99,"Unlimited":10}}],
 "006/088":[{"i":576197,"n":"Ledian - 006/088","p":{"1st Edition":17.99,"Unlimited":11}}],
@@ -57,7 +56,7 @@
 "074/088":[{"i":576180,"n":"Forretress - 074/088","p":{"Unlimited":12.47,"1st Edition":22}}],
 "075/088":[{"i":576179,"n":"Forretress - 075/088","p":{"Unlimited Holofoil":49.99,"1st Edition Holofoil":99.95}}],
 "076/088":[{"i":576236,"n":"Skarmory","p":{"Unlimited":20,"1st Edition":10}}],
-"077/088":[{"i":576188,"n":"Hyper Potion","p":{"1st Edition":6.53,"Unlimited":10.72}}],
+"077/088":[{"i":576188,"n":"Hyper Potion","p":{"1st Edition":6.41,"Unlimited":10.72}}],
 "078/088":[{"i":576173,"n":"Desert Shaman","p":{"1st Edition":18.4,"Unlimited":15}}],
 "079/088":[{"i":576213,"n":"Oracle","p":{"1st Edition":36}}],
 "080/088":[{"i":576247,"n":"Underground Expedition","p":{"1st Edition":22.5}}],

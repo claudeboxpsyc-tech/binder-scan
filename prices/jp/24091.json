@@ -8,7 +8,7 @@
 "007/024":[{"i":611280,"n":"Ralts","p":{"1st Edition":5}}],
 "008/024":[{"i":611279,"n":"Kirlia","p":{"1st Edition":5.5}}],
 "009/024":[{"i":611291,"n":"Trapinch (Delta Species)","p":{"1st Edition":1.65,"Unlimited":4}}],
-"010/024":[{"i":611292,"n":"Vibrava (Delta Species)","p":{"Unlimited":3,"1st Edition":1.75}}],
+"010/024":[{"i":611292,"n":"Vibrava (Delta Species)","p":{"Unlimited":3,"1st Edition":2}}],
 "011/024":[{"i":611271,"n":"Potion","p":{"1st Edition":4.99}}],
 "012/024":[{"i":611272,"n":"Dual Ball","p":{"Unlimited":2,"1st Edition":4.99}}],
 "013/024":[{"i":611293,"n":"Old Rod","p":{"1st Edition":4,"Unlimited":2.99}}],
@@ -19,7 +19,7 @@
 "018/024":[{"i":611287,"n":"Island Hermit","p":{"Unlimited":5,"1st Edition":4}}],
 "019/024":[{"i":611282,"n":"Mr. Stone's Project","p":{"1st Edition":1}}],
 "020/024":[{"i":611274,"n":"Celio's Network","p":{"1st Edition":3.99}}],
-"021/024":[{"i":611286,"n":"Fieldworker","p":{"1st Edition":3}}],
+"021/024":[{"i":611286,"n":"Fieldworker","p":{"1st Edition":8}}],
 "022/024":[{"i":611273,"n":"Bill's Maintenance","p":{"1st Edition":6,"Unlimited":9}}],
 "023/024":[{"i":611281,"n":"Buffer Piece","p":{"1st Edition":2,"Unlimited":1.99}}],
 "024/024":[{"i":611270,"n":"Rainbow Energy","p":{"1st Edition":3}}]

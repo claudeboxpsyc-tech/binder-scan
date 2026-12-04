@@ -1,8 +1,7 @@
 {
 "002/019":[{"i":611117,"n":"Pinsir","p":{"1st Edition":4}}],
 "003/019":[{"i":611123,"n":"Pineco","p":{"1st Edition":3.75}}],
-"004/019":[{"i":611124,"n":"Tropius","p":{"1st Edition":4}}],
-"005/019":[{"i":611125,"n":"Onix","p":{"1st Edition":2.5}}],
+"005/019":[{"i":611125,"n":"Onix","p":{"1st Edition":3}}],
 "006/019":[{"i":611126,"n":"Forretress","p":{"1st Edition":3}}],
 "007/019":[{"i":611118,"n":"Steelix","p":{"1st Edition Holofoil":109.99}}],
 "008/019":[{"i":611119,"n":"Scizor","p":{"1st Edition Holofoil":40}}],
@@ -10,8 +9,8 @@
 "010/019":[{"i":611128,"n":"Lairon","p":{"1st Edition":2}}],
 "011/019":[{"i":611120,"n":"Energy Exchanger","p":{"1st Edition":4.64}}],
 "012/019":[{"i":611113,"n":"Switch","p":{"1st Edition":2.5}}],
-"013/019":[{"i":611129,"n":"Moomoo Milk","p":{"1st Edition":2.5}}],
-"014/019":[{"i":611114,"n":"Professor Elm's Training Method","p":{"1st Edition":1.82}}],
-"015/019":[{"i":611115,"n":"Professor Oak's New Theory","p":{"1st Edition":0.3}}],
+"013/019":[{"i":611129,"n":"Moomoo Milk","p":{"1st Edition":2.25}}],
+"014/019":[{"i":611114,"n":"Professor Elm's Training Method","p":{"1st Edition":1.73}}],
+"015/019":[{"i":611115,"n":"Professor Oak's New Theory","p":{"1st Edition":0.4}}],
 "017/019":[{"i":611116,"n":"Pokemon Collector","p":{"1st Edition":7.87}}]
 }
