@@ -1,10 +1,10 @@
 {
-"001/017":[{"i":85271,"n":"Entei","p":{"Normal":49,"Holofoil":60.44}}],
+"001/017":[{"i":85271,"n":"Entei","p":{"Normal":49,"Holofoil":60.39}}],
 "002/017":[{"i":88032,"n":"Pidgeot","p":{"Normal":17.34,"Holofoil":10.81}}],
 "003/017":[{"i":88533,"n":"Raikou","p":{"Normal":31.47,"Holofoil":50.25}}],
-"004/017":[{"i":89602,"n":"Suicune","p":{"Normal":49,"Holofoil":49.09}}],
+"004/017":[{"i":89602,"n":"Suicune","p":{"Normal":49,"Holofoil":48.95}}],
 "005/017":[{"i":89762,"n":"Tauros","p":{"Normal":4.76,"Holofoil":7.03}}],
-"006/017":[{"i":90317,"n":"Venusaur","p":{"Normal":27.38,"Holofoil":34.69}}],
+"006/017":[{"i":90317,"n":"Venusaur","p":{"Normal":27.38,"Holofoil":33.84}}],
 "007/017":[{"i":86298,"n":"Ivysaur","p":{"Normal":55.9}}],
 "008/017":[{"i":87586,"n":"Mr. Briney's Compassion","p":{"Normal":15.59}}],
 "009/017":[{"i":87636,"n":"Multi Technical Machine 01","p":{"Normal":3.79}}],
@@ -14,6 +14,6 @@
 "013/017":[{"i":84072,"n":"Cacnea","p":{"Normal":1.22}}],
 "014/017":[{"i":86934,"n":"Luvdisc","p":{"Normal":3.33}}],
 "015/017":[{"i":88000,"n":"Phanpy","p":{"Normal":19.36}}],
-"016/017":[{"i":88081,"n":"Pikachu","p":{"Normal":63.86}}],
+"016/017":[{"i":88081,"n":"Pikachu","p":{"Normal":63.78}}],
 "017/017":[{"i":84151,"n":"Celebi ex (Non-Holo)","p":{"Normal":136.38}},{"i":97808,"n":"Celebi ex (Holo)","p":{"Holofoil":181.18}}]
 }
