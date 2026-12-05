@@ -1,6 +1,6 @@
 {
-"002/055":[{"i":613078,"n":"Weezing","p":{"Unlimited":1.75,"1st Edition":3.25}}],
-"004/055":[{"i":613051,"n":"Wurmple","p":{"Unlimited":5.5,"1st Edition":9}}],
+"002/055":[{"i":613078,"n":"Weezing","p":{"Unlimited":1,"1st Edition":3.25}}],
+"004/055":[{"i":613051,"n":"Wurmple","p":{"Unlimited":4.67,"1st Edition":9}}],
 "005/055":[{"i":613092,"n":"Silcoon","p":{"1st Edition":9,"Unlimited":2.49}}],
 "006/055":[{"i":613054,"n":"Beautifly","p":{"1st Edition Holofoil":8.99,"Unlimited Holofoil":9}}],
 "007/055":[{"i":613086,"n":"Cascoon","p":{"1st Edition":2,"Unlimited":2.5}}],
@@ -16,7 +16,7 @@
 "018/055":[{"i":613073,"n":"Pelipper","p":{"Unlimited":0.5,"1st Edition":2.5}}],
 "019/055":[{"i":613085,"n":"Carvanha","p":{"Unlimited":4,"1st Edition":7}}],
 "020/055":[{"i":613075,"n":"Sharpedo","p":{"Unlimited":8.05,"1st Edition":7.5}}],
-"021/055":[{"i":613095,"n":"Wailmer","p":{"1st Edition":4.5,"Unlimited":4}}],
+"021/055":[{"i":613095,"n":"Wailmer","p":{"1st Edition":5,"Unlimited":4}}],
 "022/055":[{"i":613066,"n":"Wailord","p":{"1st Edition Holofoil":10,"Unlimited Holofoil":15}}],
 "023/055":[{"i":613080,"n":"Electabuzz ex","p":{"Unlimited Holofoil":42.5,"1st Edition Holofoil":60}}],
 "024/055":[{"i":613087,"n":"Electrike","p":{"Unlimited":3.95,"1st Edition":4}}],
