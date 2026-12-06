@@ -16,13 +16,12 @@
 "019/031":[{"i":596587,"n":"Switch","p":{"Normal":1.2}}],
 "020/031":[{"i":596588,"n":"Pokemon Catcher","p":{"Normal":2}}],
 "021/031":[{"i":596589,"n":"Misty's Water Command","p":{"Holofoil":24.99}}],
-"022/031":[{"i":596590,"n":"Misty's Determination","p":{"Normal":0.4}}],
+"022/031":[{"i":596590,"n":"Misty's Determination","p":{"Normal":0.05}}],
 "023/031":[{"i":596591,"n":"Cynthia","p":{"Normal":12.95}}],
 "024/031":[{"i":596592,"n":"Brock's Grit","p":{"Normal":40}}],
 "025/031":[{"i":596593,"n":"Brock's Training","p":{"Holofoil":50}}],
 "026/031":[{"i":596594,"n":"Hau","p":{"Normal":6}}],
 "028/031":[{"i":596596,"n":"Lillie","p":{"Normal":13.75}}],
-"029/031":[{"i":596597,"n":"Misty's Cerulean City Gym","p":{"Normal":0.4}}],
 "030/031":[{"i":596598,"n":"Brock's Pewter City Gym","p":{"Normal":2}}],
 "031/031":[{"i":596599,"n":"Double Colorless Energy","p":{"Normal":2}}]
 }
