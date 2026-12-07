@@ -1,10 +1,10 @@
 {
 "001/032":[{"i":591875,"n":"Squirtle","p":{"Holofoil":22.54}}],
-"002/032":[{"i":591876,"n":"Wartortle","p":{"Holofoil":12.09}}],
+"002/032":[{"i":591876,"n":"Wartortle","p":{"Holofoil":12.05}}],
 "003/032":[{"i":591877,"n":"Blastoise","p":{"Holofoil":62.43}}],
 "004/032":[{"i":591878,"n":"Staryu","p":{"Holofoil":2.44}}],
 "005/032":[{"i":591879,"n":"Starmie","p":{"Holofoil":3.5}}],
-"006/032":[{"i":591880,"n":"Magikarp","p":{"Holofoil":14.16}}],
+"006/032":[{"i":591880,"n":"Magikarp","p":{"Holofoil":15.25}}],
 "007/032":[{"i":591881,"n":"Gyarados","p":{"Holofoil":23.67}}],
 "008/032":[{"i":591882,"n":"Lapras","p":{"Holofoil":11.55}}],
 "009/032":[{"i":591883,"n":"Articuno","p":{"Holofoil":14.27}}],
@@ -17,7 +17,7 @@
 "016/032":[{"i":591890,"n":"Lt. Surge's Raticate","p":{"Holofoil":2.62}}],
 "017/032":[{"i":591891,"n":"Kangaskhan","p":{"Holofoil":2.76}}],
 "018/032":[{"i":591892,"n":"Super Rod (CLB)","p":{"Holofoil":0.93}}],
-"019/032":[{"i":591893,"n":"Ultra Ball (CLB)","p":{"Holofoil":1.01}}],
+"019/032":[{"i":591893,"n":"Ultra Ball (CLB)","p":{"Holofoil":0.95}}],
 "020/032":[{"i":591894,"n":"Computer Search (CLB)","p":{"Holofoil":0.68}}],
 "021/032":[{"i":591895,"n":"VS Seeker (CLB)","p":{"Holofoil":1.44}}],
 "022/032":[{"i":591896,"n":"Rare Candy (CLB)","p":{"Holofoil":0.77}}],
@@ -31,6 +31,6 @@
 "030/032":[{"i":591904,"n":"Bill (CLB)","p":{"Holofoil":0.48}}],
 "031/032":[{"i":591905,"n":"Rocket's Admin. (CLB)","p":{"Holofoil":0.95}}],
 "032/032":[{"i":591906,"n":"Double Colorless Energy (CLB)","p":{"Holofoil":1.56}}],
-"033":[{"i":591907,"n":"Basic Water Energy","p":{"Holofoil":2.73}}],
+"033":[{"i":591907,"n":"Basic Water Energy","p":{"Holofoil":2.74}}],
 "034":[{"i":591908,"n":"Basic Psychic Energy","p":{"Holofoil":2.11}}]
 }

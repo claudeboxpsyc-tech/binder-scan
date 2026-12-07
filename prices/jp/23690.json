@@ -58,7 +58,7 @@
 "057/094":[{"i":574560,"n":"Purrloin","p":{"Normal":0.34}}],
 "058/094":[{"i":574561,"n":"Liepard","p":{"Normal":0.45}}],
 "059/094":[{"i":574562,"n":"Scraggy","p":{"Normal":0.48}}],
-"060/094":[{"i":574563,"n":"Scrafty","p":{"Normal":0.66}}],
+"060/094":[{"i":574563,"n":"Scrafty","p":{"Normal":0.68}}],
 "061/094":[{"i":574564,"n":"Yveltal","p":{"Holofoil":0.75}}],
 "062/094":[{"i":574565,"n":"Cottonee","p":{"Normal":3.27}}],
 "063/094":[{"i":574566,"n":"Whimsicott","p":{"Normal":2.4}}],
@@ -85,7 +85,7 @@
 "084/094":[{"i":574587,"n":"Giant Bomb - 084/094","p":{"Normal":0.2}}],
 "085/094":[{"i":574588,"n":"Misty's Favor - 085/094","p":{"Normal":1.15}}],
 "086/094":[{"i":574589,"n":"Channeler - 086/094","p":{"Normal":0.25}}],
-"087/094":[{"i":574590,"n":"Blue's Strategy - 087/094","p":{"Normal":0.43}}],
+"087/094":[{"i":574590,"n":"Blue's Strategy - 087/094","p":{"Normal":0.44}}],
 "088/094":[{"i":574591,"n":"Slumbering Forest","p":{"Normal":0.27}}],
 "089/094":[{"i":574592,"n":"Pokemon Research Lab","p":{"Normal":0.31}}],
 "090/094":[{"i":574593,"n":"Weakness Guard Energy - 090/094","p":{"Normal":0.2}}],
@@ -106,6 +106,6 @@
 "110/094":[{"i":574613,"n":"Aerodactyl GX - 110/094","p":{"Holofoil":14.36}}],
 "111/094":[{"i":574614,"n":"Mega Sableye & Tyranitar GX - 111/094","p":{"Holofoil":54.73}}],
 "113/094":[{"i":574616,"n":"Cherish Ball","p":{"Holofoil":7.58}}],
-"114/094":[{"i":574617,"n":"Giant Bomb - 114/094","p":{"Holofoil":3.4}}],
-"115/094":[{"i":574618,"n":"Weakness Guard Energy - 115/094","p":{"Holofoil":4.96}}]
+"114/094":[{"i":574617,"n":"Giant Bomb - 114/094","p":{"Holofoil":3.62}}],
+"115/094":[{"i":574618,"n":"Weakness Guard Energy - 115/094","p":{"Holofoil":4.91}}]
 }

@@ -35,7 +35,7 @@
 "037/078":[{"i":602921,"n":"Wormadam - 037/078","p":{"1st Edition":1.63}}],
 "038/078":[{"i":602922,"n":"Riolu","p":{"1st Edition":4.55}}],
 "039/078":[{"i":602923,"n":"Carbink","p":{"1st Edition":3.95}}],
-"040/078":[{"i":602924,"n":"Zygarde - 040/078","p":{"1st Edition":1.66}}],
+"040/078":[{"i":602924,"n":"Zygarde - 040/078","p":{"1st Edition":1.58}}],
 "041/078":[{"i":602925,"n":"Zygarde - 041/078","p":{"1st Edition Holofoil":2.5}}],
 "044/078":[{"i":602928,"n":"Vullaby","p":{"1st Edition":1.99}}],
 "045/078":[{"i":602929,"n":"Mandibuzz","p":{"1st Edition":0.99,"Unlimited":6.44}}],
@@ -69,5 +69,6 @@
 "076/078":[{"i":602960,"n":"N","p":{"1st Edition":35}}],
 "078/078":[{"i":602962,"n":"Chaos Tower","p":{"1st Edition":2}}],
 "080/078":[{"i":602964,"n":"Alakazam EX - 080/078","p":{"1st Edition Holofoil":57.99}}],
+"081/078":[{"i":602965,"n":"Mega Alakazam EX - 081/078","p":{"1st Edition Holofoil":399.99}}],
 "083/078":[{"i":602967,"n":"Genesect EX - 083/078","p":{"1st Edition Holofoil":79.99}}]
 }
