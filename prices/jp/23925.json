@@ -27,7 +27,7 @@
 "029/059":[{"i":604004,"n":"Elgyem","p":{"1st Edition":3}}],
 "030/059":[{"i":603996,"n":"Beheeyem","p":{"1st Edition":3.54}}],
 "031/059":[{"i":604039,"n":"Sandshrew","p":{"1st Edition":6.95}}],
-"032/059":[{"i":604040,"n":"Sandslash","p":{"1st Edition":4.31}}],
+"032/059":[{"i":604040,"n":"Sandslash","p":{"1st Edition":4.35}}],
 "033/059":[{"i":604023,"n":"Meloetta","p":{"1st Edition Holofoil":7.18}}],
 "034/059":[{"i":604000,"n":"Cacturne","p":{"1st Edition":1}}],
 "035/059":[{"i":604059,"n":"Zorua","p":{"1st Edition":4.35}}],
@@ -47,11 +47,12 @@
 "049/059":[{"i":604021,"n":"Hoothoot","p":{"1st Edition":1}}],
 "050/059":[{"i":604030,"n":"Noctowl","p":{"1st Edition":0.99}}],
 "051/059":[{"i":604048,"n":"Teddiursa","p":{"1st Edition":2.45}}],
-"052/059":[{"i":604050,"n":"Ursaring","p":{"1st Edition":4.19}}],
+"052/059":[{"i":604050,"n":"Ursaring","p":{"1st Edition":4.15}}],
 "053/059":[{"i":604044,"n":"Smeargle","p":{"1st Edition":6.99}}],
 "054/059":[{"i":604006,"n":"Float Stone","p":{"1st Edition":1}}],
 "055/059":[{"i":604017,"n":"Glalie Spirit Link","p":{"1st Edition":2.99}}],
 "057/059":[{"i":603997,"n":"Brigette - 057/059","p":{"1st Edition":5}}],
 "058/059":[{"i":604034,"n":"Parallel City","p":{"1st Edition":4.13}}],
+"061/059":[{"i":604014,"n":"Mega Glalie EX - 061/059","p":{"1st Edition Holofoil":150}}],
 "062/059":[{"i":604027,"n":"Mewtwo EX - 062/059","p":{"1st Edition Holofoil":79.99}}]
 }

@@ -2,11 +2,11 @@
 "002/029":[{"i":614508,"n":"Bulbasaur - 002/029","p":{"1st Edition":120}}],
 "003/029":[{"i":614521,"n":"Ivysaur","p":{"1st Edition":67.5}}],
 "004/029":[{"i":614531,"n":"Venusaur","p":{"1st Edition":39.99}}],
-"005/029":[{"i":614513,"n":"Chikorita - 005/029","p":{"1st Edition":37.85}}],
+"005/029":[{"i":614513,"n":"Chikorita - 005/029","p":{"1st Edition":41.21}}],
 "006/029":[{"i":614514,"n":"Chikorita - 006/029","p":{"1st Edition":4.4}}],
 "007/029":[{"i":614505,"n":"Bayleef","p":{"1st Edition":22}}],
 "008/029":[{"i":614522,"n":"Meganium","p":{"1st Edition":14}}],
-"009/029":[{"i":614510,"n":"Charmander - 009/029","p":{"1st Edition":133.49}}],
+"009/029":[{"i":614510,"n":"Charmander - 009/029","p":{"1st Edition":170}}],
 "010/029":[{"i":614511,"n":"Charmander - 010/029","p":{"1st Edition":147.5}}],
 "011/029":[{"i":614512,"n":"Charmeleon","p":{"1st Edition":67}}],
 "012/029":[{"i":614509,"n":"Charizard","p":{"1st Edition":750}}],
@@ -18,6 +18,6 @@
 "025/029":[{"i":614523,"n":"Potion","p":{"1st Edition":2}}],
 "026/029":[{"i":614520,"n":"Full Heal","p":{"1st Edition":7}}],
 "027/029":[{"i":614527,"n":"Switch","p":{"1st Edition":1.61}}],
-"028/029":[{"i":614518,"n":"Energy Search","p":{"1st Edition":3}}],
+"028/029":[{"i":614518,"n":"Energy Search","p":{"1st Edition":2}}],
 "029/029":[{"i":657877,"n":"Moomoo Milk","p":{"1st Edition":15.64}}]
 }

@@ -1,7 +1,6 @@
 {
 "001/106":[{"i":611838,"n":"Oddish","p":{"Unlimited":4,"1st Edition":4}}],
 "002/106":[{"i":611834,"n":"Gloom","p":{"Unlimited":2.25,"1st Edition":5}}],
-"003/106":[{"i":611889,"n":"Scyther","p":{"1st Edition":16}}],
 "004/106":[{"i":611868,"n":"Meganium","p":{"Unlimited Holofoil":7,"1st Edition Holofoil":50}}],
 "005/106":[{"i":611848,"n":"Spinarak","p":{"1st Edition":5,"Unlimited":3.6}}],
 "007/106":[{"i":611862,"n":"Bellossom","p":{"Unlimited Holofoil":9.99}}],
@@ -40,7 +39,7 @@
 "064/106":[{"i":611858,"n":"Unown - 064/106","p":{"1st Edition":10}}],
 "068/106":[{"i":611870,"n":"Poliwrath","p":{"Unlimited Holofoil":14}}],
 "069/106":[{"i":611839,"n":"Onix","p":{"Unlimited":4.5,"1st Edition":5}}],
-"070/106":[{"i":611884,"n":"Hitmonlee","p":{"Unlimited":6.25,"1st Edition":10}}],
+"070/106":[{"i":611884,"n":"Hitmonlee","p":{"Unlimited":6.25}}],
 "071/106":[{"i":611883,"n":"Hitmonchan","p":{"Unlimited":6.99}}],
 "072/106":[{"i":611894,"n":"Sudowoodo","p":{"1st Edition":49.99}}],
 "073/106":[{"i":611913,"n":"Gligar","p":{"1st Edition":5,"Unlimited":1}}],
@@ -68,7 +67,7 @@
 "100/106":[{"i":611918,"n":"Sitrus Berry","p":{"Unlimited":7,"1st Edition":9}}],
 "101/106":[{"i":611911,"n":"Energy Root","p":{"Unlimited":2.25,"1st Edition":4.49}}],
 "102/106":[{"i":611909,"n":"Curse Powder","p":{"1st Edition":5}}],
-"103/106":[{"i":611912,"n":"Fluffy Berry","p":{"1st Edition":7.99,"Unlimited":1}}],
+"103/106":[{"i":611912,"n":"Fluffy Berry","p":{"1st Edition":6.49,"Unlimited":1}}],
 "104/106":[{"i":611917,"n":"Protective Orb","p":{"1st Edition":4,"Unlimited":0.25}}],
 "105/106":[{"i":611910,"n":"Cyclone Energy","p":{"1st Edition":1.99,"Unlimited":0.25}}],
 "106/106":[{"i":611936,"n":"Warp Energy","p":{"Unlimited":4.75,"1st Edition":1.99}}]

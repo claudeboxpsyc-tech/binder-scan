@@ -1,10 +1,10 @@
 {
 "DAR":[{"i":711331,"n":"Basic Darkness Energy","p":{"Normal":13.65}},{"i":711332,"n":"Basic Darkness Energy (VStar Era)","p":{"Normal":0.32}}],
-"FIG":[{"i":711334,"n":"Basic Fighting Energy","p":{"Normal":0.5}},{"i":711335,"n":"Basic Fighting Energy (VStar Era)","p":{"Normal":0.35}}],
+"FIG":[{"i":711334,"n":"Basic Fighting Energy","p":{"Normal":0.5}},{"i":711335,"n":"Basic Fighting Energy (VStar Era)","p":{"Normal":0.5}}],
 "FIR":[{"i":711336,"n":"Basic Fire Energy","p":{"Normal":0.5}},{"i":711337,"n":"Basic Fire Energy (VStar Era)","p":{"Normal":0.5}}],
 "GRA":[{"i":711339,"n":"Basic Grass Energy (VStar Era)","p":{"Normal":1.5}}],
 "LIG":[{"i":711341,"n":"Basic Lightning Energy (VStar Era)","p":{"Normal":0.5}}],
-"MET":[{"i":711342,"n":"Basic Metal Energy","p":{"Normal":10.92}},{"i":711343,"n":"Basic Metal Energy (VStar Era)","p":{"Normal":0.2}}],
+"MET":[{"i":711342,"n":"Basic Metal Energy","p":{"Normal":10.92}},{"i":711343,"n":"Basic Metal Energy (VStar Era)","p":{"Normal":0.35}}],
 "PSY":[{"i":711344,"n":"Basic Psychic Energy","p":{"Normal":1}}],
 "WAT":[{"i":711347,"n":"Basic Water Energy (VStar Era)","p":{"Normal":0.5}}]
 }
