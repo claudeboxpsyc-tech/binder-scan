@@ -48,7 +48,7 @@
 "048/096":[{"i":607063,"n":"Banette","p":{"1st Edition":18.5}}],
 "049/096":[{"i":607106,"n":"Skuntank G","p":{"1st Edition":3,"Unlimited":3.5}}],
 "050/096":[{"i":607080,"n":"Toxicroak G","p":{"Unlimited":2,"1st Edition":1.75}}],
-"051/096":[{"i":607055,"n":"Giratina","p":{"1st Edition Holofoil":57.75}}],
+"051/096":[{"i":607055,"n":"Giratina","p":{"1st Edition Holofoil":62.11}}],
 "053/096":[{"i":607022,"n":"Diglett","p":{"1st Edition":2.6,"Unlimited":4}}],
 "054/096":[{"i":607069,"n":"Dugtrio","p":{"1st Edition":2.25,"Unlimited":1.2}}],
 "055/096":[{"i":607092,"n":"Cranidos","p":{"Unlimited":2.99,"1st Edition":3}}],
@@ -69,7 +69,7 @@
 "071/096":[{"i":607066,"n":"Blissey","p":{"1st Edition":4.38,"Unlimited":5}}],
 "072/096":[{"i":607040,"n":"Slakoth","p":{"1st Edition":1.5,"Unlimited":3}}],
 "073/096":[{"i":607110,"n":"Vigoroth","p":{"Unlimited":1.49,"1st Edition":1}}],
-"074/096":[{"i":607060,"n":"Slaking","p":{"1st Edition Holofoil":6,"Unlimited Holofoil":13.5}}],
+"074/096":[{"i":607060,"n":"Slaking","p":{"1st Edition Holofoil":6.6,"Unlimited Holofoil":14.49}}],
 "075/096":[{"i":607039,"n":"Skitty","p":{"Unlimited":5,"1st Edition":5.99}}],
 "076/096":[{"i":607052,"n":"Delcatty","p":{"Unlimited Holofoil":9.51,"1st Edition Holofoil":9.97}}],
 "077/096":[{"i":607042,"n":"Swablu - 077/096","p":{"Unlimited":2.99,"1st Edition":5}}],
@@ -88,7 +88,6 @@
 "091/096":[{"i":607096,"n":"Galactic HQ","p":{"Unlimited":2.5,"1st Edition":2.5}}],
 "092/096":[{"i":607090,"n":"Broken Time-Space","p":{"1st Edition":4,"Unlimited":3.5}}],
 "093/096":[{"i":607113,"n":"Rainbow Energy","p":{"Unlimited":0.88,"1st Edition":7.49}}],
-"094/096":[{"i":607088,"n":"Scyther","p":{"1st Edition Holofoil":80}}],
-"095/096":[{"i":607086,"n":"Electabuzz","p":{"1st Edition Holofoil":16}}],
-"096/096":[{"i":607087,"n":"Hitmonchan","p":{"1st Edition Holofoil":30}}]
+"094/096":[{"i":607088,"n":"Scyther","p":{"1st Edition Holofoil":152.5}}],
+"095/096":[{"i":607086,"n":"Electabuzz","p":{"1st Edition Holofoil":16}}]
 }

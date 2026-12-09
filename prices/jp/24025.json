@@ -1,6 +1,6 @@
 {
 "001/070":[{"i":608003,"n":"Weedle","p":{"1st Edition":2}}],
-"002/070":[{"i":608004,"n":"Kakuna","p":{"1st Edition":0.78}},{"i":608075,"n":"Kakuna (Mirror Holofoil)","p":{"1st Edition Holofoil":15}}],
+"002/070":[{"i":608004,"n":"Kakuna","p":{"1st Edition":0.85}},{"i":608075,"n":"Kakuna (Mirror Holofoil)","p":{"1st Edition Holofoil":15}}],
 "003/070":[{"i":608005,"n":"Beedrill","p":{"1st Edition":2}}],
 "004/070":[{"i":608006,"n":"Spinarak","p":{"1st Edition":3}},{"i":608077,"n":"Spinarak (Mirror Holofoil)","p":{"1st Edition Holofoil":9.9}}],
 "005/070":[{"i":608007,"n":"Ariados","p":{"1st Edition":1.74}},{"i":608078,"n":"Ariados (Mirror Holofoil)","p":{"1st Edition Holofoil":7}}],
@@ -34,7 +34,7 @@
 "033/070":[{"i":608035,"n":"Ampharos - 033/070","p":{"1st Edition":6.24}}],
 "034/070":[{"i":608036,"n":"Ampharos - 034/070","p":{"1st Edition Holofoil":480}},{"i":608110,"n":"Donphan (Mirror Holofoil) - 034/070","p":{"1st Edition Holofoil":125}}],
 "035/070":[{"i":608038,"n":"Koffing","p":{"1st Edition":3.75}}],
-"036/070":[{"i":608039,"n":"Weezing","p":{"1st Edition":4}},{"i":608117,"n":"Weezing (Mirror Holofoil)","p":{"1st Edition Holofoil":1524.51}}],
+"036/070":[{"i":608039,"n":"Weezing","p":{"1st Edition":4}},{"i":608117,"n":"Weezing (Mirror Holofoil)","p":{"1st Edition Holofoil":1676.96}}],
 "038/070":[{"i":608041,"n":"Jynx","p":{"1st Edition":4}}],
 "039/070":[{"i":608042,"n":"Slowking","p":{"1st Edition Holofoil":49.99}}],
 "040/070":[{"i":608043,"n":"Unown","p":{"1st Edition":3.42}}],
@@ -57,13 +57,13 @@
 "058/070":[{"i":608060,"n":"Hoothoot","p":{"1st Edition":1}}],
 "059/070":[{"i":608061,"n":"Noctowl","p":{"1st Edition Holofoil":15}}],
 "060/070":[{"i":608062,"n":"Girafarig","p":{"1st Edition":1}},{"i":608171,"n":"Girafarig (Mirror Holofoil)","p":{"1st Edition Holofoil":1.99}}],
-"061/070":[{"i":608063,"n":"Dunsparce","p":{"1st Edition":1.99}},{"i":608176,"n":"Dunsparce (Mirror Holofoil)","p":{"1st Edition Holofoil":1.99}}],
+"061/070":[{"i":608063,"n":"Dunsparce","p":{"1st Edition":2}},{"i":608176,"n":"Dunsparce (Mirror Holofoil)","p":{"1st Edition Holofoil":1.99}}],
 "062/070":[{"i":608064,"n":"Stantler","p":{"1st Edition":1.93}},{"i":608179,"n":"Stantler (Mirror Holofoil)","p":{"1st Edition Holofoil":12}}],
 "063/070":[{"i":608065,"n":"Energy Switch","p":{"1st Edition":6.7}},{"i":608181,"n":"Energy Switch (Mirror Holofoil)","p":{"1st Edition Holofoil":25}}],
 "064/070":[{"i":608066,"n":"Switch","p":{"1st Edition":1.75}},{"i":608183,"n":"Switch (Mirror Holofoil)","p":{"1st Edition Holofoil":9.99}}],
 "065/070":[{"i":608067,"n":"Pokemon Reversal","p":{"1st Edition":2.2}}],
 "066/070":[{"i":608068,"n":"Poke Ball","p":{"1st Edition":1.5}}],
-"067/070":[{"i":608069,"n":"Professor Elm's Training Method","p":{"1st Edition":2.99}},{"i":608187,"n":"Professor Elm's Training Method (Mirror Holofoil)","p":{"1st Edition Holofoil":9.63}}],
+"067/070":[{"i":608069,"n":"Professor Elm's Training Method","p":{"1st Edition":2.99}},{"i":608187,"n":"Professor Elm's Training Method (Mirror Holofoil)","p":{"1st Edition Holofoil":9.61}}],
 "068/070":[{"i":608070,"n":"Professor Oak's New Theory","p":{"1st Edition":1.94}},{"i":608189,"n":"Professor Oak's New Theory (Mirror Holofoil)","p":{"1st Edition Holofoil":2.99}}],
 "069/070":[{"i":608071,"n":"Bill","p":{"1st Edition":2}}]
 }

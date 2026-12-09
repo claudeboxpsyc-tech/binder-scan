@@ -1,7 +1,7 @@
 {
 "001/050":[{"i":601458,"n":"Yanma","p":{"Unlimited":12,"1st Edition":4}}],
 "002/050":[{"i":601488,"n":"Yanmega","p":{"1st Edition":2.99}}],
-"003/050":[{"i":601457,"n":"Wurmple","p":{"1st Edition":2.17}}],
+"003/050":[{"i":601457,"n":"Wurmple","p":{"1st Edition":2.38}}],
 "004/050":[{"i":601451,"n":"Silcoon","p":{"1st Edition":2.34,"Unlimited":2.98}}],
 "005/050":[{"i":601475,"n":"Beautifly","p":{"1st Edition":2.5,"Unlimited":1.49}}],
 "006/050":[{"i":601442,"n":"Cascoon","p":{"1st Edition":3,"Unlimited":0.74}}],
@@ -11,10 +11,10 @@
 "010/050":[{"i":601465,"n":"Ninetales","p":{"1st Edition Holofoil":27.5}}],
 "011/050":[{"i":601456,"n":"Wailmer","p":{"Unlimited":4,"1st Edition":2.42}}],
 "012/050":[{"i":601468,"n":"Wailord","p":{"Unlimited Holofoil":6,"1st Edition Holofoil":5.9}}],
-"013/050":[{"i":601441,"n":"Buizel","p":{"1st Edition":3}}],
+"013/050":[{"i":601441,"n":"Buizel","p":{"1st Edition":2.47}}],
 "014/050":[{"i":601482,"n":"Floatzel","p":{"1st Edition":1}}],
-"015/050":[{"i":601454,"n":"Tympole","p":{"Unlimited":70.44,"1st Edition":0.35}}],
-"016/050":[{"i":601484,"n":"Palpitoad","p":{"1st Edition":2,"Unlimited":1}}],
+"015/050":[{"i":601454,"n":"Tympole","p":{"Unlimited":59.17,"1st Edition":0.35}}],
+"016/050":[{"i":601484,"n":"Palpitoad","p":{"1st Edition":2,"Unlimited":0.75}}],
 "017/050":[{"i":601487,"n":"Seismitoad","p":{"Unlimited":0.99,"1st Edition":2}}],
 "018/050":[{"i":601436,"n":"Alomomola","p":{"1st Edition":1.2}}],
 "019/050":[{"i":601448,"n":"Mareep","p":{"1st Edition":5.62}}],
@@ -51,5 +51,6 @@
 "050/050":[{"i":601477,"n":"Blend Energy GRPD","p":{"1st Edition":1.55}}],
 "051/050":[{"i":601470,"n":"Mew EX - 051/050","p":{"1st Edition Holofoil":225}}],
 "052/050":[{"i":601471,"n":"Terrakion EX - 052/050","p":{"1st Edition Holofoil":47.5}}],
-"053/050":[{"i":601469,"n":"Giratina EX - 053/050","p":{"1st Edition Holofoil":142.5,"Unlimited Holofoil":86.19}}]
+"053/050":[{"i":601469,"n":"Giratina EX - 053/050","p":{"1st Edition Holofoil":142.5,"Unlimited Holofoil":86.19}}],
+"055/050":[{"i":601472,"n":"Rayquaza","p":{"1st Edition Holofoil":609.02}}]
 }
