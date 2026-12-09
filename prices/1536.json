@@ -1,7 +1,7 @@
 {
 "1/30":[{"i":98318,"n":"Grass Energy (#1)","p":{"Normal":0.25}},{"i":98347,"n":"Skitty (#1)","p":{"Normal":4.91}}],
 "10/30":[{"i":98325,"n":"Psychic Energy (#10 - Latias)","p":{"Normal":0.05}},{"i":98358,"n":"Fighting Energy (#10)","p":{"Normal":0.25}}],
-"11/30":[{"i":98332,"n":"Lotad (#11)","p":{"Normal":0.57}},{"i":98363,"n":"Machop (#11)","p":{"Normal":0.98}}],
+"11/30":[{"i":98332,"n":"Lotad (#11)","p":{"Normal":0.66}},{"i":98363,"n":"Machop (#11)","p":{"Normal":0.98}}],
 "12/30":[{"i":98333,"n":"Tangrowth (#12)","p":{"Normal":0.5}},{"i":98365,"n":"Solrock (#12)","p":{"Normal":0.19}}],
 "13/30":[{"i":98334,"n":"Tangela (#13)","p":{"Normal":0.43}},{"i":98367,"n":"Latios (#13 Non-Holo)","p":{"Normal":0.5}}],
 "14/30":[{"i":98335,"n":"Latias (#14 Non-Holo)","p":{"Normal":0.43}},{"i":98369,"n":"Machoke (#14)","p":{"Normal":0.95}}],
@@ -18,15 +18,15 @@
 "24/30":[{"i":98341,"n":"Treecko (#24)","p":{"Normal":0.41}},{"i":98374,"n":"Delcatty (#24)","p":{"Normal":0.93}}],
 "25/30":[{"i":98342,"n":"Tangrowth (#25)","p":{"Normal":0.43}},{"i":98350,"n":"Rhydon (#25)","p":{"Normal":1.67}}],
 "26/30":[{"i":98343,"n":"Tangela (#26)","p":{"Normal":0.43}},{"i":98366,"n":"Solrock (#26)","p":{"Normal":0.03}}],
-"27/30":[{"i":98344,"n":"Grovyle (#27)","p":{"Normal":0.29}},{"i":98348,"n":"Skitty (#27)","p":{"Normal":0.58}}],
+"27/30":[{"i":98344,"n":"Grovyle (#27)","p":{"Normal":0.29}},{"i":98348,"n":"Skitty (#27)","p":{"Normal":1.11}}],
 "28/30":[{"i":98328,"n":"Psychic Energy (#28 - Latias)","p":{"Normal":0.07}},{"i":98364,"n":"Machop (#28)","p":{"Normal":0.35}}],
 "29/30":[{"i":98345,"n":"Acro Bike (#29 Latias)","p":{"Normal":0.3}},{"i":98362,"n":"Psychic Energy (#29 - Latios)","p":{"Normal":0.25}}],
 "3/30":[{"i":98320,"n":"Grass Energy (#3)","p":{"Normal":0.2}},{"i":98352,"n":"Fighting Energy (#3)","p":{"Normal":0.25}}],
-"30/30":[{"i":98346,"n":"Latias (#30 Holo)","p":{"Holofoil":10.27}},{"i":98368,"n":"Latios (#30 Holo)","p":{"Holofoil":6.59}}],
+"30/30":[{"i":98346,"n":"Latias (#30 Holo)","p":{"Holofoil":10.27}},{"i":98368,"n":"Latios (#30 Holo)","p":{"Holofoil":6.82}}],
 "4/30":[{"i":98329,"n":"Fletchling","p":{"Normal":0.14}},{"i":98349,"n":"Rhydon (#4)","p":{"Normal":0.15}}],
 "5/30":[{"i":98321,"n":"Grass Energy (#5)","p":{"Normal":0.25}},{"i":98353,"n":"Fighting Energy (#5)","p":{"Normal":0.25}}],
 "6/30":[{"i":98330,"n":"Lombre (#6)","p":{"Normal":0.24}},{"i":98354,"n":"Fighting Energy (#6)","p":{"Normal":0.58}}],
-"7/30":[{"i":98331,"n":"Treecko (#7)","p":{"Normal":0.53}},{"i":98355,"n":"Fighting Energy (#7)","p":{"Normal":0.23}}],
+"7/30":[{"i":98331,"n":"Treecko (#7)","p":{"Normal":0.48}},{"i":98355,"n":"Fighting Energy (#7)","p":{"Normal":0.23}}],
 "8/30":[{"i":98323,"n":"Psychic Energy (#8 - Latias)","p":{"Normal":0.2}},{"i":98356,"n":"Fighting Energy (#8)","p":{"Normal":0.25}}],
 "9/30":[{"i":98324,"n":"Psychic Energy (#9 - Latias)","p":{"Normal":0.07}},{"i":98357,"n":"Fighting Energy (#9)","p":{"Normal":0.21}}]
 }
