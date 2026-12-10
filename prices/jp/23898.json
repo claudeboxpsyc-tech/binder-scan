@@ -5,7 +5,7 @@
 "004/069":[{"i":601365,"n":"Carnivine","p":{"Unlimited":0.5,"1st Edition":2}}],
 "005/069":[{"i":601394,"n":"Karrablast","p":{"1st Edition":0.99}}],
 "006/069":[{"i":601414,"n":"Shelmet","p":{"1st Edition":0.35}}],
-"007/069":[{"i":601359,"n":"Accelgor","p":{"1st Edition":2}}],
+"007/069":[{"i":601359,"n":"Accelgor","p":{"1st Edition":2.5}}],
 "008/069":[{"i":601385,"n":"Flareon","p":{"1st Edition":6.3}}],
 "009/069":[{"i":601380,"n":"Entei EX - 009/069","p":{"1st Edition Holofoil":19.37}}],
 "010/069":[{"i":601421,"n":"Torchic","p":{"1st Edition":4.74}}],
@@ -48,7 +48,7 @@
 "047/069":[{"i":601399,"n":"Krookodile","p":{"1st Edition Holofoil":2.94}}],
 "048/069":[{"i":601434,"n":"Zorua","p":{"1st Edition":2.95}}],
 "050/069":[{"i":601430,"n":"Vullaby","p":{"1st Edition":0.99}}],
-"051/069":[{"i":601402,"n":"Mandibuzz","p":{"1st Edition":1.49}}],
+"051/069":[{"i":601402,"n":"Mandibuzz","p":{"1st Edition":1.75}}],
 "052/069":[{"i":601382,"n":"Escavalier","p":{"1st Edition":1}}],
 "053/069":[{"i":601396,"n":"Klink","p":{"1st Edition":0.35,"Unlimited":1}}],
 "054/069":[{"i":601395,"n":"Klang","p":{"1st Edition":1}}],
@@ -69,6 +69,6 @@
 "069/069":[{"i":601424,"n":"Twist Mountain","p":{"1st Edition":0.99}}],
 "070/069":[{"i":601381,"n":"Entei EX - 070/069","p":{"1st Edition Holofoil":60}}],
 "071/069":[{"i":601410,"n":"Raikou EX - 071/069","p":{"1st Edition Holofoil":287.35}}],
-"072/069":[{"i":601372,"n":"Darkrai EX - 072/069","p":{"1st Edition Holofoil":154.99,"Unlimited Holofoil":599.99}}],
+"072/069":[{"i":601372,"n":"Darkrai EX - 072/069","p":{"1st Edition Holofoil":199.99,"Unlimited Holofoil":599.99}}],
 "073/069":[{"i":601423,"n":"Tornadus EX - 073/069","p":{"1st Edition Holofoil":61.09}}]
 }

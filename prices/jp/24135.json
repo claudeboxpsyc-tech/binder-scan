@@ -1,6 +1,6 @@
 {
-"001/084":[{"i":613124,"n":"Ekans","p":{"1st Edition":3,"Unlimited":2}}],
-"002/084":[{"i":613125,"n":"Zubat","p":{"1st Edition":3.99,"Unlimited":5}}],
+"001/084":[{"i":613124,"n":"Ekans","p":{"1st Edition":3}}],
+"002/084":[{"i":613125,"n":"Zubat","p":{"1st Edition":2.25,"Unlimited":5}}],
 "003/084":[{"i":613126,"n":"Grimer","p":{"1st Edition":4.99,"Unlimited":4.99}}],
 "005/084":[{"i":613128,"n":"Ledyba","p":{"Unlimited":1.2,"1st Edition":3.75}}],
 "006/084":[{"i":613129,"n":"Ledian","p":{"1st Edition Holofoil":20}}],
@@ -19,7 +19,7 @@
 "023/084":[{"i":613146,"n":"Seadra","p":{"Unlimited":2,"1st Edition":2.75}}],
 "024/084":[{"i":613147,"n":"Marill","p":{"1st Edition":3.75}}],
 "026/084":[{"i":613149,"n":"Wooper","p":{"1st Edition":11}}],
-"029/084":[{"i":613152,"n":"Remoraid","p":{"Unlimited":2.5,"1st Edition":1.25}}],
+"029/084":[{"i":613152,"n":"Remoraid","p":{"Unlimited":3.25,"1st Edition":1.25}}],
 "030/084":[{"i":613153,"n":"Delibird","p":{"1st Edition":30}}],
 "031/084":[{"i":613154,"n":"Mantine","p":{"1st Edition":8}}],
 "032/084":[{"i":613155,"n":"Kingdra","p":{"1st Edition Holofoil":56.85,"Unlimited Holofoil":35}}],
@@ -44,7 +44,6 @@
 "056/084":[{"i":613179,"n":"Togepi","p":{"1st Edition":26.5}}],
 "057/084":[{"i":613180,"n":"Togetic","p":{"Unlimited Holofoil":325}}],
 "058/084":[{"i":613181,"n":"Dark Raticate","p":{"Unlimited":2}}],
-"059/084":[{"i":613182,"n":"Rocket's Meowth","p":{"1st Edition":49.99}}],
 "061/084":[{"i":613184,"n":"Rocket's Scyther ex","p":{"Unlimited Holofoil":150}}],
 "062/084":[{"i":613185,"n":"Rocket's Snorlax ex","p":{"Unlimited Holofoil":1000,"1st Edition Holofoil":522.75}}],
 "065/084":[{"i":613188,"n":"Rocket's Wobbuffet","p":{"1st Edition":29}}],
@@ -53,11 +52,9 @@
 "071/084":[{"i":613194,"n":"Rocket's Celebi","p":{"1st Edition Holofoil":80}}],
 "072/084":[{"i":613195,"n":"Dark Steelix","p":{"Unlimited Holofoil":25}}],
 "074/085":[{"i":613197,"n":"Swoop! Teleporter","p":{"1st Edition":4}}],
-"075/085":[{"i":613198,"n":"Surprise!  Time Machine","p":{"Unlimited":5}}],
 "077/085":[{"i":613200,"n":"Pokemon Retriever","p":{"Unlimited":5}}],
 "078/085":[{"i":613201,"n":"Copycat","p":{"Unlimited":1.25,"1st Edition":2.5}}],
 "079/084":[{"i":613202,"n":"Rocket's Admin.","p":{"1st Edition":5}}],
 "080/085":[{"i":613203,"n":"Rocket's Mission","p":{"Unlimited":1.5,"1st Edition":2}}],
-"081/085":[{"i":613204,"n":"Rocket's Hideout","p":{"Unlimited":1}}],
 "082/085":[{"i":613205,"n":"Rocket's Tricky Gym","p":{"1st Edition":5.15}}]
 }

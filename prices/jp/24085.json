@@ -42,7 +42,7 @@
 "048/086":[{"i":611359,"n":"Kirlia","p":{"1st Edition":3,"Unlimited":2}}],
 "050/086":[{"i":611378,"n":"Gardevoir (Delta Species)","p":{"1st Edition Holofoil":83.11}}],
 "051/086":[{"i":611367,"n":"Sandshrew","p":{"Unlimited":8,"1st Edition":14.33}}],
-"053/086":[{"i":611402,"n":"Ditto - 053/086","p":{"1st Edition":85}}],
+"053/086":[{"i":611402,"n":"Ditto - 053/086","p":{"1st Edition":20}}],
 "054/086":[{"i":611362,"n":"Makuhita","p":{"Unlimited":2.5,"1st Edition":4.86}}],
 "055/086":[{"i":611403,"n":"Hariyama","p":{"1st Edition":3.5}}],
 "057/086":[{"i":611390,"n":"Sandslash (Delta Species)","p":{"Unlimited Holofoil":7,"1st Edition Holofoil":54}}],
@@ -64,7 +64,6 @@
 "078/086":[{"i":611428,"n":"Holon Researcher","p":{"1st Edition":2}}],
 "080/086":[{"i":611424,"n":"Holon Farmer","p":{"Unlimited":4}}],
 "081/086":[{"i":611425,"n":"Holon Lass","p":{"1st Edition":4}}],
-"082/086":[{"i":611427,"n":"Holon Research Tower","p":{"1st Edition":2.5,"Unlimited":6.48}}],
-"083/086":[{"i":611429,"n":"Holon Ruins","p":{"1st Edition":4}}],
-"085/086":[{"i":611421,"n":"Holon Energy FF","p":{"Unlimited":2}}]
+"082/086":[{"i":611427,"n":"Holon Research Tower","p":{"Unlimited":6.48}}],
+"083/086":[{"i":611429,"n":"Holon Ruins","p":{"1st Edition":4.25}}]
 }
