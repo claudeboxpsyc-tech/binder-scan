@@ -10,10 +10,10 @@
 "009/017":[{"i":87752,"n":"Night Maintenance","p":{"Normal":3.05}}],
 "010/017":[{"i":88594,"n":"Rare Candy","p":{"Normal":7.43}}],
 "011/017":[{"i":88816,"n":"Roseanne's Research","p":{"Normal":10.67}}],
-"012/017":[{"i":84287,"n":"Chimchar","p":{"Normal":2.95,"Reverse Holofoil":49.79}}],
+"012/017":[{"i":84287,"n":"Chimchar","p":{"Normal":2.95,"Reverse Holofoil":49.79}},{"i":616999,"n":"Chimchar (Cracked Ice Holo)","p":{"Holofoil":57.5}}],
 "014/017":[{"i":86007,"n":"Happiny","p":{"Normal":14.55,"Holofoil":21.26}}],
 "015/017":[{"i":88148,"n":"Piplup","p":{"Normal":18.07}}],
-"016/017":[{"i":88755,"n":"Riolu","p":{"Normal":5.72,"Reverse Holofoil":45.99}}],
+"016/017":[{"i":88755,"n":"Riolu","p":{"Normal":5.75,"Reverse Holofoil":45.99}}],
 "017/017":[{"i":90076,"n":"Turtwig","p":{"Normal":4.45}}],
 "13/17":[{"i":84475,"n":"Croagunk","p":{"Normal":0.69,"Holofoil":31.97}}]
 }
