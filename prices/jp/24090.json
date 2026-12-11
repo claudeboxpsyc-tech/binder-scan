@@ -13,7 +13,7 @@
 "016/068":[{"i":611457,"n":"Togepi (Delta Species)","p":{"Unlimited":3.38,"1st Edition":10}}],
 "017/068":[{"i":611458,"n":"Togetic (Delta Species)","p":{"1st Edition Holofoil":149.99}}],
 "018/068":[{"i":611459,"n":"Swablu (Delta Species)","p":{"Unlimited":5,"1st Edition":4}}],
-"020/068":[{"i":611461,"n":"Bagon (Delta Species)","p":{"1st Edition":2.88,"Unlimited":2.5}}],
+"020/068":[{"i":611461,"n":"Bagon (Delta Species)","p":{"1st Edition":3,"Unlimited":2.5}}],
 "021/068":[{"i":611462,"n":"Shelgon (Delta Species)","p":{"1st Edition":1,"Unlimited":1.48}}],
 "022/068":[{"i":611463,"n":"Salamence ex (Delta Species)","p":{"1st Edition Holofoil":322.22,"Unlimited Holofoil":71.99}}],
 "023/068":[{"i":611464,"n":"Latios ex (Delta Species)","p":{"1st Edition Holofoil":134.99}}],
@@ -30,7 +30,7 @@
 "035/068":[{"i":611476,"n":"Trapinch (Delta Species)","p":{"1st Edition":5.16,"Unlimited":5.99}}],
 "037/068":[{"i":611478,"n":"Flygon ex (Delta Species)","p":{"Unlimited Holofoil":49.99}}],
 "038/068":[{"i":611479,"n":"Shellder (Delta Species)","p":{"1st Edition":5.4,"Unlimited":3}}],
-"039/068":[{"i":611480,"n":"Cloyster (Delta Species)","p":{"1st Edition":2,"Unlimited":3.99}}],
+"039/068":[{"i":611480,"n":"Cloyster (Delta Species)","p":{"1st Edition":2,"Unlimited":3.5}}],
 "040/068":[{"i":611481,"n":"Horsea (Delta Species)","p":{"1st Edition":7.5}}],
 "041/068":[{"i":611482,"n":"Seadra (Delta Species)","p":{"Unlimited":7.99,"1st Edition":8}}],
 "044/068":[{"i":611485,"n":"Bayleef (Delta Species)","p":{"1st Edition":9,"Unlimited":3}}],
@@ -51,8 +51,8 @@
 "061/068":[{"i":611502,"n":"Ledyba (Delta Species)","p":{"Unlimited":1,"1st Edition":2.5}}],
 "062/068":[{"i":611503,"n":"Ledian (Delta Species)","p":{"1st Edition":3.5,"Unlimited":7.5}}],
 "063/068":[{"i":611504,"n":"Tropius (Delta Species)","p":{"Unlimited":4.99,"1st Edition":3}}],
-"064/068":[{"i":611505,"n":"Old Rod","p":{"Unlimited":0.99,"1st Edition":9.98}}],
+"064/068":[{"i":611505,"n":"Old Rod","p":{"1st Edition":9.98}}],
 "065/068":[{"i":611506,"n":"Island Hermit","p":{"1st Edition":6}}],
-"066/068":[{"i":611507,"n":"Strength Charm","p":{"Unlimited":2,"1st Edition":3}}],
+"066/068":[{"i":611507,"n":"Strength Charm","p":{"Unlimited":2,"1st Edition":1}}],
 "067/068":[{"i":611508,"n":"Holon Legacy","p":{"Unlimited":2.48,"1st Edition":3}}]
 }

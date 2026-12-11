@@ -45,9 +45,9 @@
 "055/092":[{"i":576336,"n":"Tyrogue","p":{"Unlimited":15}}],
 "056/092":[{"i":576284,"n":"Hitmontop","p":{"Unlimited":25}}],
 "057/092":[{"i":576263,"n":"Chansey","p":{"1st Edition":15,"Unlimited":9.99}}],
-"058/092":[{"i":576269,"n":"Eevee","p":{"Unlimited":31.5,"1st Edition":25}}],
+"058/092":[{"i":576269,"n":"Eevee","p":{"1st Edition":25}}],
 "059/092":[{"i":576315,"n":"Porygon","p":{"1st Edition":14.31}}],
-"060/092":[{"i":576332,"n":"Togepi","p":{"1st Edition":40}}],
+"060/092":[{"i":576332,"n":"Togepi","p":{"1st Edition":39.44}}],
 "061/092":[{"i":576334,"n":"Togetic - 061/092","p":{"Unlimited":22.5,"1st Edition":22.17}}],
 "063/092":[{"i":576316,"n":"Porygon2","p":{"Unlimited":18,"1st Edition":20}}],
 "064/092":[{"i":576325,"n":"Smeargle","p":{"1st Edition":9.99,"Unlimited":15}}],
@@ -69,7 +69,7 @@
 "087/092":[{"i":576303,"n":"Metal Cube 01","p":{"1st Edition":5}}],
 "088/092":[{"i":576314,"n":"Pokemon Park","p":{"Unlimited":74.99,"1st Edition":59.99}}],
 "089/092":[{"i":576317,"n":"Power Plant","p":{"Unlimited":3,"1st Edition":5}}],
-"090/092":[{"i":576266,"n":"Darkness Energy","p":{"Unlimited":20}}],
+"090/092":[{"i":576266,"n":"Darkness Energy","p":{"Unlimited":19.88}}],
 "091/092":[{"i":576304,"n":"Metal Energy","p":{"1st Edition":29.95}}],
 "092/092":[{"i":576321,"n":"Rainbow Energy","p":{"Unlimited":9.99}}]
 }

@@ -1,7 +1,7 @@
 {
 "001/040":[{"i":608620,"n":"Venonat","p":{"Normal":1.99}}],
 "002/040":[{"i":608621,"n":"Venomoth","p":{"Holofoil":5.36}}],
-"003/040":[{"i":608622,"n":"Tangela","p":{"Normal":2.99}}],
+"003/040":[{"i":608622,"n":"Tangela","p":{"Normal":2.46}}],
 "004/040":[{"i":608623,"n":"Tangrowth","p":{"Normal":3}}],
 "005/040":[{"i":608624,"n":"Volbeat","p":{"Normal":1.99}}],
 "006/040":[{"i":608625,"n":"Illumise","p":{"Normal":1.99}}],
@@ -31,6 +31,7 @@
 "035/040":[{"i":608654,"n":"Darkrai & Cresselia Legend - 035/040","p":{"Holofoil":161}}],
 "036/040":[{"i":608655,"n":"Darkrai & Cresselia Legend - 036/040","p":{"Holofoil":139}}],
 "037/040":[{"i":608656,"n":"Research Record","p":{"Normal":1.99}}],
+"038/040":[{"i":608657,"n":"Lost Remover","p":{"Normal":1.99}}],
 "039/040":[{"i":608658,"n":"Seeker","p":{"Normal":4.11}}],
 "040/040":[{"i":608659,"n":"Lost World","p":{"Normal":1.99}}]
 }

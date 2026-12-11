@@ -3,7 +3,7 @@
 "002/024":[{"i":611289,"n":"Smoochum (Delta Species)","p":{"Unlimited":7,"1st Edition":5}}],
 "003/024":[{"i":611283,"n":"Ralts (Delta Species)","p":{"Unlimited":2,"1st Edition":6}}],
 "004/024":[{"i":611284,"n":"Kirlia (Delta Species)","p":{"1st Edition":4,"Unlimited":2}}],
-"005/024":[{"i":611285,"n":"Gardevoir ex (Delta Species)","p":{"1st Edition Holofoil":69.95,"Unlimited Holofoil":35}}],
+"005/024":[{"i":611285,"n":"Gardevoir ex (Delta Species)","p":{"1st Edition Holofoil":68.73,"Unlimited Holofoil":35}}],
 "006/024":[{"i":611290,"n":"Smeargle (Delta Species)","p":{"1st Edition":3,"Unlimited":2}}],
 "007/024":[{"i":611280,"n":"Ralts","p":{"1st Edition":5}}],
 "008/024":[{"i":611279,"n":"Kirlia","p":{"1st Edition":5.5}}],
@@ -11,7 +11,7 @@
 "010/024":[{"i":611292,"n":"Vibrava (Delta Species)","p":{"Unlimited":3,"1st Edition":2}}],
 "011/024":[{"i":611271,"n":"Potion","p":{"1st Edition":4.99}}],
 "012/024":[{"i":611272,"n":"Dual Ball","p":{"Unlimited":2,"1st Edition":4.99}}],
-"013/024":[{"i":611293,"n":"Old Rod","p":{"1st Edition":4,"Unlimited":2.99}}],
+"013/024":[{"i":611293,"n":"Old Rod","p":{"1st Edition":4}}],
 "014/024":[{"i":611276,"n":"Professor Elm's Training Method","p":{"Unlimited":2.95,"1st Edition":7}}],
 "015/024":[{"i":611275,"n":"Scott","p":{"1st Edition":1}}],
 "016/024":[{"i":611277,"n":"Professor Oak's Research","p":{"Unlimited":3,"1st Edition":9}}],
@@ -20,6 +20,6 @@
 "020/024":[{"i":611274,"n":"Celio's Network","p":{"1st Edition":4.5}}],
 "021/024":[{"i":611286,"n":"Fieldworker","p":{"1st Edition":8}}],
 "022/024":[{"i":611273,"n":"Bill's Maintenance","p":{"1st Edition":9,"Unlimited":9}}],
-"023/024":[{"i":611281,"n":"Buffer Piece","p":{"1st Edition":2,"Unlimited":1.99}}],
+"023/024":[{"i":611281,"n":"Buffer Piece","p":{"1st Edition":2}}],
 "024/024":[{"i":611270,"n":"Rainbow Energy","p":{"1st Edition":2}}]
 }

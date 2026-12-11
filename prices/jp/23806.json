@@ -8,8 +8,8 @@
 "007/028":[{"i":654633,"n":"Professor's Research","p":{"Normal":2}}],
 "008/028":[{"i":588662,"n":"Lumineon V","p":{"Holofoil":2}}],
 "009/028":[{"i":588657,"n":"Mareep","p":{"Normal":0.51}}],
-"010/028":[{"i":588656,"n":"Flaaffy","p":{"Normal":1.88}}],
-"011/028":[{"i":588659,"n":"Mew","p":{"Normal":12.75}}],
+"010/028":[{"i":588656,"n":"Flaaffy","p":{"Normal":1.94}}],
+"011/028":[{"i":588659,"n":"Mew","p":{"Normal":13.73}}],
 "012/028":[{"i":588665,"n":"Gutsy Pickaxe","p":{"Normal":0.3}}],
 "013/028":[{"i":588654,"n":"Fog Crystal","p":{"Normal":0.15}}],
 "014/028":[{"i":588667,"n":"Hisuian Heavy Ball","p":{"Normal":2}}],
@@ -25,6 +25,6 @@
 "024/028":[{"i":588650,"n":"Boss's Orders","p":{"Normal":2}}],
 "025/028":[{"i":588651,"n":"Cheryl","p":{"Normal":0.3}}],
 "026/028":[{"i":588653,"n":"Path to the Peak","p":{"Normal":2}}],
-"027/028":[{"i":588660,"n":"Magma Basin","p":{"Normal":2}}],
+"027/028":[{"i":588660,"n":"Magma Basin","p":{"Normal":1.4}}],
 "028/028":[{"i":588661,"n":"Double Turbo Energy","p":{"Normal":2}}]
 }

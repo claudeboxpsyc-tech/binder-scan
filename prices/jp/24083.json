@@ -9,8 +9,5 @@
 "009/016":[{"i":611200,"n":"Energy Search","p":{"Unlimited":1}}],
 "010/016":[{"i":611198,"n":"Potion","p":{"Unlimited":3,"1st Edition":3}}],
 "011/016":[{"i":611204,"n":"PokeNav","p":{"1st Edition":0.5}}],
-"012/016":[{"i":611199,"n":"Poke Ball","p":{"1st Edition":2.99}}],
-"014/016":[{"i":611202,"n":"Celio's Network","p":{"Unlimited":2.99}}],
-"015/016":[{"i":611201,"n":"Bill's Maintenance","p":{"Unlimited":2.99}}],
 "016/016":[{"i":611197,"n":"Multi Energy","p":{"1st Edition":1}}]
 }

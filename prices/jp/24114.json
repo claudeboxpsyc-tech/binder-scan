@@ -19,7 +19,7 @@
 "020/082":[{"i":612319,"n":"Seaking","p":{"1st Edition":3.99,"Unlimited":1.5}}],
 "021/082":[{"i":612332,"n":"Staryu","p":{"1st Edition":3.25,"Unlimited":4}}],
 "022/082":[{"i":612331,"n":"Starmie","p":{"1st Edition":5.5}}],
-"023/082":[{"i":612297,"n":"Magikarp","p":{"1st Edition":15.5,"Unlimited":9.03}}],
+"023/082":[{"i":612297,"n":"Magikarp","p":{"1st Edition":19,"Unlimited":9.03}}],
 "024/082":[{"i":612285,"n":"Gyarados","p":{"Unlimited Holofoil":50}}],
 "025/082":[{"i":612293,"n":"Lotad","p":{"Unlimited":4.99,"1st Edition":3}}],
 "026/082":[{"i":612292,"n":"Lombre","p":{"1st Edition":2}}],
@@ -35,7 +35,7 @@
 "039/082":[{"i":612329,"n":"Solrock","p":{"Unlimited":1.95,"1st Edition":1}}],
 "040/082":[{"i":612281,"n":"Duskull","p":{"1st Edition":3.99,"Unlimited":1.25}}],
 "041/082":[{"i":612280,"n":"Dusclops","p":{"1st Edition Holofoil":9}}],
-"042/082":[{"i":612268,"n":"Beldum","p":{"Unlimited":2.5,"1st Edition":45.59}}],
+"042/082":[{"i":612268,"n":"Beldum","p":{"Unlimited":2.5,"1st Edition":25.7}}],
 "043/082":[{"i":612302,"n":"Metang","p":{"1st Edition":1}}],
 "044/082":[{"i":612301,"n":"Metagross","p":{"1st Edition Holofoil":28.97,"Unlimited Holofoil":6.99}}],
 "045/082":[{"i":612278,"n":"Deoxys ex - 045/082","p":{"Unlimited Holofoil":59.99}}],
@@ -64,10 +64,10 @@
 "074/082":[{"i":612325,"n":"Skarmory","p":{"1st Edition Holofoil":13.03,"Unlimited Holofoil":14}}],
 "075/082":[{"i":612288,"n":"Jirachi","p":{"Unlimited Holofoil":368.33}}],
 "076/082":[{"i":612314,"n":"Professor Cozmo's Discovery","p":{"1st Edition":0.75,"Unlimited":2.5}}],
-"077/082":[{"i":612277,"n":"Crystal Shard","p":{"Unlimited":1.7,"1st Edition":3.49}}],
+"077/082":[{"i":612277,"n":"Crystal Shard","p":{"Unlimited":1.7,"1st Edition":4.99}}],
 "078/082":[{"i":612330,"n":"Space Center","p":{"1st Edition":1.99}}],
 "079/082":[{"i":612303,"n":"Meteor Falls","p":{"1st Edition":3,"Unlimited":1.38}}],
 "080/082":[{"i":612318,"n":"Scramble Energy","p":{"Unlimited":2,"1st Edition":5.49}}],
 "081/082":[{"i":612287,"n":"Heal Energy","p":{"1st Edition":2,"Unlimited":5}}],
-"082/082":[{"i":612269,"n":"Boost Energy","p":{"1st Edition":13,"Unlimited":4}}]
+"082/082":[{"i":612269,"n":"Boost Energy","p":{"1st Edition":10.5,"Unlimited":4}}]
 }

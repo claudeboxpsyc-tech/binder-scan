@@ -8,7 +8,7 @@
 "007/052":[{"i":611347,"n":"Seadra (Delta Species)","p":{"1st Edition":5,"Unlimited":7}}],
 "009/052":[{"i":611300,"n":"Aerodactyl (Delta Species)","p":{"1st Edition":25.17,"Unlimited":9.99}}],
 "010/052":[{"i":611327,"n":"Latias (Delta Species)","p":{"1st Edition Holofoil":20,"Unlimited Holofoil":40}}],
-"011/052":[{"i":611326,"n":"Kingdra (Delta Species)","p":{"1st Edition Holofoil":30.99,"Unlimited Holofoil":48}}],
+"011/052":[{"i":611326,"n":"Kingdra (Delta Species)","p":{"1st Edition Holofoil":30.99}}],
 "013/052":[{"i":611303,"n":"Bellossom (Delta Species)","p":{"1st Edition":3}}],
 "014/052":[{"i":611328,"n":"Latios (Delta Species)","p":{"1st Edition Holofoil":247.25,"Unlimited Holofoil":51.22}}],
 "016/052":[{"i":611340,"n":"Pidgey (Delta Species)","p":{"1st Edition":2.5}}],
@@ -40,7 +40,7 @@
 "045/052":[{"i":611301,"n":"Anorith (Delta Species)","p":{"Unlimited":4,"1st Edition":4}}],
 "046/052":[{"i":611305,"n":"Chimecho (Delta Species)","p":{"1st Edition":4.99}}],
 "047/052":[{"i":611311,"n":"Deoxys (Delta Species) - 047/052","p":{"1st Edition Holofoil":115}}],
-"049/052":[{"i":611320,"n":"Holon Fossil","p":{"Unlimited":0.75,"1st Edition":4}}],
-"051/052":[{"i":611321,"n":"Holon Lake","p":{"Unlimited":9.95,"1st Edition":5}}],
+"049/052":[{"i":611320,"n":"Holon Fossil","p":{"1st Edition":4}}],
+"051/052":[{"i":611321,"n":"Holon Lake","p":{"1st Edition":5}}],
 "052/052":[{"i":611307,"n":"Delta Rainbow Energy","p":{"1st Edition":10,"Unlimited":20}}]
 }
