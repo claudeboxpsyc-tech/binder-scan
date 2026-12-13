@@ -1,8 +1,4 @@
 {
-"105":[{"i":125151,"n":"Fighting Energy","p":{"Normal":0.4}}],
-"106":[{"i":125125,"n":"Water Energy","p":{"Normal":0.28}}],
-"107":[{"i":125150,"n":"Psychic Energy","p":{"Normal":0.1}}],
-"108":[{"i":125124,"n":"Fire Energy","p":{"Normal":0.26}}],
 "16":[{"i":125145,"n":"Espeon","p":{"Normal":9.86}}],
 "21":[{"i":125117,"n":"Seaking","p":{"Normal":0.86}}],
 "24":[{"i":125115,"n":"Camerupt","p":{"Normal":1.41}}],
@@ -18,7 +14,7 @@
 "55":[{"i":125116,"n":"Goldeen","p":{"Normal":0.86}},{"i":125153,"n":"Xatu","p":{"Normal":1.07}}],
 "57":[{"i":125142,"n":"Makuhita","p":{"Normal":0.28}}],
 "58":[{"i":125118,"n":"Horsea","p":{"Normal":0.77}}],
-"59":[{"i":125130,"n":"Cyndaquil","p":{"Normal":5.14}}],
+"59":[{"i":125130,"n":"Cyndaquil","p":{"Normal":5.32}}],
 "60":[{"i":125154,"n":"Dunsparce","p":{"Normal":1.67}}],
 "61":[{"i":125126,"n":"Numel (61)","p":{"Normal":0.26}}],
 "63":[{"i":125127,"n":"Jigglypuff","p":{"Normal":10.36}},{"i":125144,"n":"Eevee","p":{"Normal":10.54}}],
