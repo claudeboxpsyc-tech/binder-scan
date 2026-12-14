@@ -5,7 +5,6 @@
 "005/072":[{"i":605196,"n":"Butterfree","p":{"Normal":100}}],
 "010/072":[{"i":605199,"n":"Charizard EX","p":{"Holofoil":34}}],
 "014/072":[{"i":605231,"n":"Magmar","p":{"Normal":8}}],
-"016/072":[{"i":605218,"n":"Gyarados","p":{"Normal":19.01}}],
 "017/072":[{"i":605193,"n":"Articuno","p":{"Normal":80}}],
 "020/072":[{"i":605268,"n":"Zapdos","p":{"Normal":99.79}}],
 "021/072":[{"i":605269,"n":"Zubat","p":{"Normal":2}}],
@@ -34,6 +33,7 @@
 "064/072":[{"i":605255,"n":"Shauna","p":{"Normal":0.91}}],
 "066/072":[{"i":605264,"n":"Tierno","p":{"Normal":1.75}}],
 "067/072":[{"i":605248,"n":"Professor Sycamore","p":{"Normal":0.5}}],
+"071/072":[{"i":605245,"n":"Pokemon Fan Club","p":{"Normal":0.25}}],
 "072/072":[{"i":605207,"n":"Double Colorless Energy","p":{"Normal":0.38}}],
 "073/072":[{"i":605195,"n":"Blastoise EX","p":{"Holofoil":26}}]
 }
