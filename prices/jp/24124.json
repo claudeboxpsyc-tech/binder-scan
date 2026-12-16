@@ -30,7 +30,7 @@
 "036/080":[{"i":612842,"n":"Team Aqua's Crawdaunt","p":{"Unlimited Holofoil":2.89,"1st Edition Holofoil":8}}],
 "037/080":[{"i":612845,"n":"Jolteon","p":{"Unlimited Holofoil":99.99,"1st Edition Holofoil":80}}],
 "038/080":[{"i":612898,"n":"Team Aqua's Electrike","p":{"Unlimited":3,"1st Edition":3.75}}],
-"039/080":[{"i":612841,"n":"Team Aqua's Manectric","p":{"1st Edition Holofoil":19.5}}],
+"039/080":[{"i":612841,"n":"Team Aqua's Manectric","p":{"1st Edition Holofoil":29}}],
 "041/080":[{"i":612821,"n":"Ralts","p":{"Unlimited":3,"1st Edition":3.33}}],
 "042/080":[{"i":612852,"n":"Kirlia","p":{"Unlimited":5}}],
 "043/080":[{"i":612828,"n":"Duskull","p":{"Unlimited":4,"1st Edition":5.04}}],
@@ -67,6 +67,6 @@
 "076/080":[{"i":612890,"n":"Team Magma Technical Machine 01","p":{"1st Edition":2,"Unlimited":1.5}}],
 "077/080":[{"i":612889,"n":"Team Aqua Technical Machine 01","p":{"Unlimited":3,"1st Edition":1}}],
 "078/080":[{"i":612876,"n":"Double Rainbow Energy","p":{"Unlimited":2}}],
-"079/080":[{"i":612877,"n":"Magma Energy","p":{"1st Edition":3,"Unlimited":2}}],
+"079/080":[{"i":612877,"n":"Magma Energy","p":{"1st Edition":3,"Unlimited":2.99}}],
 "080/080":[{"i":612878,"n":"Aqua Energy","p":{"Unlimited":19.99,"1st Edition":4}}]
 }

@@ -1,7 +1,7 @@
 {
-"001/020":[{"i":594058,"n":"Lumineon V","p":{"Holofoil":0.51}}],
+"001/020":[{"i":594058,"n":"Lumineon V","p":{"Holofoil":0.47}}],
 "002/020":[{"i":594054,"n":"Mareep","p":{"Holofoil":1.71}}],
-"003/020":[{"i":594056,"n":"Flaaffy","p":{"Holofoil":1.33}}],
+"003/020":[{"i":594056,"n":"Flaaffy","p":{"Holofoil":1.25}}],
 "004/020":[{"i":594052,"n":"Thundurus","p":{"Holofoil":1}}],
 "005/020":[{"i":594061,"n":"Zeraora V","p":{"Holofoil":1.17}}],
 "006/020":[{"i":594062,"n":"Zeraora VMAX","p":{"Holofoil":2.7}}],
@@ -18,5 +18,5 @@
 "017/020":[{"i":594059,"n":"Cynthia's Ambition","p":{"Holofoil":2}}],
 "018/020":[{"i":594050,"n":"Professor's Research","p":{"Holofoil":1}}],
 "019/020":[{"i":594055,"n":"Adventurer's Discovery","p":{"Holofoil":0.76}}],
-"020/020":[{"i":594051,"n":"Boss's Orders","p":{"Holofoil":0.87}}]
+"020/020":[{"i":594051,"n":"Boss's Orders","p":{"Holofoil":0.84}}]
 }
