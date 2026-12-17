@@ -1,7 +1,7 @@
 {
 "001/059":[{"i":604104,"n":"Paras","p":{"1st Edition":0.97}}],
 "002/059":[{"i":604105,"n":"Parasect","p":{"1st Edition":1.92}}],
-"003/059":[{"i":604069,"n":"Chespin","p":{"1st Edition":3.5}}],
+"003/059":[{"i":604069,"n":"Chespin","p":{"1st Edition":3.33}}],
 "004/059":[{"i":604109,"n":"Quilladin","p":{"1st Edition":1.5}}],
 "005/059":[{"i":604067,"n":"Chesnaught","p":{"1st Edition Holofoil":3}}],
 "006/059":[{"i":604068,"n":"Chesnaught BREAK","p":{"1st Edition Holofoil":3.82}}],
@@ -47,7 +47,7 @@
 "046/059":[{"i":604117,"n":"Spritzee","p":{"1st Edition":1.25}}],
 "047/059":[{"i":604061,"n":"Aromatisse","p":{"1st Edition":1}}],
 "048/059":[{"i":604063,"n":"Axew","p":{"1st Edition":3}}],
-"049/059":[{"i":604073,"n":"Doduo","p":{"Unlimited":0.2,"1st Edition":1.23}}],
+"049/059":[{"i":604073,"n":"Doduo","p":{"1st Edition":1.23}}],
 "050/059":[{"i":604072,"n":"Dodrio","p":{"1st Edition":1.99}}],
 "051/059":[{"i":604120,"n":"Starly","p":{"1st Edition":0.9}}],
 "052/059":[{"i":604119,"n":"Staravia","p":{"1st Edition":0.42}}],

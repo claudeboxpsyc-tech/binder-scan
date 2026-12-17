@@ -1,5 +1,5 @@
 {
-"001/053":[{"i":600887,"n":"Snivy","p":{"1st Edition":3.5,"Unlimited":3.84}}],
+"001/053":[{"i":600887,"n":"Snivy","p":{"1st Edition":3.5,"Unlimited":4}}],
 "002/053":[{"i":600883,"n":"Servine","p":{"1st Edition":2.6,"Unlimited":1.99}}],
 "003/053":[{"i":600882,"n":"Serperior","p":{"1st Edition Holofoil":6.99,"Unlimited Holofoil":3.03}}],
 "004/053":[{"i":600869,"n":"Pansage","p":{"1st Edition":1,"Unlimited":3.82}}],
@@ -38,7 +38,7 @@
 "037/053":[{"i":600899,"n":"Zoroark","p":{"1st Edition Holofoil":6.73,"Unlimited Holofoil":3}}],
 "038/053":[{"i":600853,"n":"Ferroseed","p":{"1st Edition":1.49,"Unlimited":4}}],
 "039/053":[{"i":600854,"n":"Ferrothorn","p":{"1st Edition":4,"Unlimited":3.75}}],
-"040/053":[{"i":600870,"n":"Patrat","p":{"1st Edition":1.5,"Unlimited":1}}],
+"040/053":[{"i":600870,"n":"Patrat","p":{"1st Edition":0.25,"Unlimited":1}}],
 "041/053":[{"i":600895,"n":"Watchog","p":{"1st Edition":3.88,"Unlimited":1.98}}],
 "042/053":[{"i":600865,"n":"Lillipup","p":{"1st Edition":1.45,"Unlimited":2}}],
 "043/053":[{"i":600859,"n":"Herdier","p":{"Unlimited":1.75,"1st Edition":2.99}}],
