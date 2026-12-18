@@ -73,10 +73,10 @@
 "077/131":[{"i":605574,"n":"Absol","p":{"Normal":13.97}}],
 "078/131":[{"i":605575,"n":"Yveltal","p":{"Normal":6}}],
 "079/131":[{"i":605576,"n":"Yveltal EX","p":{"Holofoil":13.49}}],
-"080/131":[{"i":605577,"n":"Bronzor","p":{"Normal":4.99}}],
+"080/131":[{"i":605577,"n":"Bronzor","p":{"Normal":5}}],
 "081/131":[{"i":605578,"n":"Bronzong","p":{"Normal":2.98}}],
 "082/131":[{"i":605579,"n":"Heatran","p":{"Normal":4.49}}],
-"083/131":[{"i":605580,"n":"Togepi","p":{"Normal":4.95}}],
+"083/131":[{"i":605580,"n":"Togepi","p":{"Normal":8.45}}],
 "084/131":[{"i":605581,"n":"Togetic","p":{"Normal":5.5}}],
 "085/131":[{"i":605582,"n":"Togekiss","p":{"Normal":7.07}}],
 "086/131":[{"i":605583,"n":"Florges EX","p":{"Holofoil":9.99}}],
@@ -110,7 +110,6 @@
 "126/131":[{"i":605623,"n":"Team Flare Grunt","p":{"Normal":3.99}}],
 "127/131":[{"i":605624,"n":"Forest of Giant Plants","p":{"Normal":3.4}}],
 "128/131":[{"i":605625,"n":"Dimension Valley","p":{"Normal":2}}],
-"129/131":[{"i":605626,"n":"Sky Field","p":{"Normal":5}}],
 "130/131":[{"i":605627,"n":"Fighting Stadium","p":{"Normal":2.49}}],
 "131/131":[{"i":605628,"n":"Double Colorless Energy","p":{"Normal":3.99}}]
 }

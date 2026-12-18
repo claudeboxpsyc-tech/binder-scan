@@ -3,6 +3,7 @@
 "002/033":[{"i":612810,"n":"Team Magma's Houndour - 002/033","p":{"1st Edition":20,"Unlimited":9.99}}],
 "003/033":[{"i":612809,"n":"Team Magma's Houndour - 003/033","p":{"Unlimited":3}}],
 "004/033":[{"i":612808,"n":"Team Magma's Houndoom","p":{"1st Edition":5.5,"Unlimited":5}}],
+"005/033":[{"i":612815,"n":"Team Magma's Numel","p":{"Unlimited":4.5}}],
 "006/033":[{"i":612805,"n":"Team Magma's Camerupt","p":{"Unlimited":4}}],
 "007/033":[{"i":612819,"n":"Team Magma's Rhyhorn - 007/033","p":{"Unlimited":0.55,"1st Edition":4.97}}],
 "008/033":[{"i":612820,"n":"Team Magma's Rhyhorn - 008/033","p":{"1st Edition":3.75,"Unlimited":3}}],
@@ -22,9 +23,7 @@
 "024/033":[{"i":612792,"n":"Potion","p":{"1st Edition":3.5,"Unlimited":3}}],
 "025/033":[{"i":612788,"n":"Double Full Heal","p":{"1st Edition":1.29}}],
 "027/033":[{"i":612797,"n":"Team Magma Schemer","p":{"1st Edition":4.25}}],
-"028/033":[{"i":612795,"n":"Team Magma Conspirator","p":{"1st Edition":2,"Unlimited":5}}],
+"028/033":[{"i":612795,"n":"Team Magma Conspirator","p":{"1st Edition":2,"Unlimited":5.99}}],
 "030/033":[{"i":612794,"n":"Team Magma Belt","p":{"1st Edition":18}}],
-"031/033":[{"i":612798,"n":"Team Magma Technical Machine 01","p":{"Unlimited":1,"1st Edition":1.29}}],
-"032/033":[{"i":612796,"n":"Team Magma Hideout","p":{"Unlimited":3.5}}],
-"033/033":[{"i":612790,"n":"Magma Energy","p":{"1st Edition":1.5}}]
+"031/033":[{"i":612798,"n":"Team Magma Technical Machine 01","p":{"Unlimited":1,"1st Edition":1.29}}]
 }

@@ -4,6 +4,7 @@
 "003/086":[{"i":611372,"n":"Zubat","p":{"Unlimited":1,"1st Edition":5.69}}],
 "004/086":[{"i":611357,"n":"Golbat","p":{"1st Edition":2.99,"Unlimited":3}}],
 "006/086":[{"i":611414,"n":"Weezing","p":{"1st Edition":1.5}}],
+"008/086":[{"i":611413,"n":"Volbeat","p":{"Unlimited":5}}],
 "009/086":[{"i":611405,"n":"Illumise","p":{"Unlimited":3}}],
 "010/086":[{"i":611373,"n":"Beedrill (Delta Species)","p":{"Unlimited Holofoil":19.99,"1st Edition Holofoil":37.69}}],
 "011/086":[{"i":611374,"n":"Crobat (Delta Species)","p":{"1st Edition Holofoil":45,"Unlimited Holofoil":29.99}}],
@@ -49,7 +50,7 @@
 "059/086":[{"i":611363,"n":"Meowth","p":{"1st Edition":15}}],
 "061/086":[{"i":611396,"n":"Ditto - 061/086","p":{"Unlimited":160}}],
 "062/086":[{"i":611365,"n":"Porygon","p":{"1st Edition":4.75}}],
-"063/086":[{"i":611407,"n":"Porygon2","p":{"1st Edition":5}}],
+"063/086":[{"i":611407,"n":"Porygon2","p":{"1st Edition":4.25}}],
 "064/086":[{"i":611370,"n":"Taillow","p":{"1st Edition":7}}],
 "065/086":[{"i":611412,"n":"Swellow","p":{"1st Edition":11.99}}],
 "066/086":[{"i":611418,"n":"Azurill","p":{"1st Edition":8.44}}],
@@ -63,7 +64,7 @@
 "077/086":[{"i":611430,"n":"Holon Scientist","p":{"1st Edition":3.47,"Unlimited":1}}],
 "078/086":[{"i":611428,"n":"Holon Researcher","p":{"1st Edition":2}}],
 "080/086":[{"i":611424,"n":"Holon Farmer","p":{"1st Edition":1.5,"Unlimited":4}}],
-"081/086":[{"i":611425,"n":"Holon Lass","p":{"1st Edition":4}}],
+"081/086":[{"i":611425,"n":"Holon Lass","p":{"1st Edition":4,"Unlimited":3}}],
 "082/086":[{"i":611427,"n":"Holon Research Tower","p":{"1st Edition":2.5,"Unlimited":6.48}}],
 "083/086":[{"i":611429,"n":"Holon Ruins","p":{"1st Edition":4.25}}]
 }
