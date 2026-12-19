@@ -13,7 +13,7 @@
 "012/059":[{"i":601575,"n":"Charizard","p":{"Unlimited Holofoil":28,"1st Edition Holofoil":23.58}}],
 "013/059":[{"i":601553,"n":"Darumaka","p":{"Unlimited":2,"1st Edition":4}}],
 "014/059":[{"i":601595,"n":"Darmanitan","p":{"1st Edition":2,"Unlimited":1}}],
-"015/059":[{"i":601560,"n":"Marill","p":{"1st Edition":7,"Unlimited":2.5}}],
+"015/059":[{"i":601560,"n":"Marill","p":{"1st Edition":4.5,"Unlimited":2.5}}],
 "016/059":[{"i":601546,"n":"Azumarill","p":{"Unlimited":4,"1st Edition":2}}],
 "017/059":[{"i":601569,"n":"Swinub","p":{"Unlimited":1,"1st Edition":2}}],
 "018/059":[{"i":601603,"n":"Piloswine","p":{"Unlimited":1,"1st Edition":2}}],
@@ -60,7 +60,7 @@
 "060/059":[{"i":601589,"n":"Cresselia EX - 060/059","p":{"1st Edition Holofoil":40,"Unlimited Holofoil":49.99}}],
 "061/059":[{"i":601590,"n":"Landorus EX - 061/059","p":{"1st Edition Holofoil":15}}],
 "062/059":[{"i":601587,"n":"Black Kyurem EX - 062/059","p":{"1st Edition Holofoil":155}}],
-"063/059":[{"i":601588,"n":"Cheren","p":{"1st Edition Holofoil":144.85}}],
+"063/059":[{"i":601588,"n":"Cheren","p":{"1st Edition Holofoil":150}}],
 "064/059":[{"i":601591,"n":"Golurk","p":{"1st Edition Holofoil":49.99}}],
 "065/059":[{"i":601592,"n":"Rocky Helmet","p":{"Unlimited Holofoil":19.99}}]
 }

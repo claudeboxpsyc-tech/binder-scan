@@ -1,6 +1,6 @@
 {
 "001/075":[{"i":611551,"n":"Bulbasaur","p":{"1st Edition":10,"Unlimited":20}}],
-"002/075":[{"i":611610,"n":"Ivysaur","p":{"1st Edition":2.8,"Unlimited":5}}],
+"002/075":[{"i":611610,"n":"Ivysaur","p":{"1st Edition":10,"Unlimited":5}}],
 "003/075":[{"i":611569,"n":"Venusaur","p":{"1st Edition Holofoil":19.99}}],
 "005/075":[{"i":611543,"n":"Treecko","p":{"1st Edition":6.49}}],
 "006/075":[{"i":611572,"n":"Grovyle","p":{"1st Edition":3.38}}],
@@ -14,7 +14,7 @@
 "016/075":[{"i":611559,"n":"Camerupt","p":{"1st Edition Holofoil":6.99,"Unlimited Holofoil":4.99}}],
 "017/075":[{"i":611580,"n":"Kingler (Delta Species)","p":{"1st Edition":27.5}}],
 "018/075":[{"i":611538,"n":"Squirtle","p":{"Unlimited":7.99}}],
-"019/075":[{"i":611606,"n":"Wartortle","p":{"Unlimited":4.99,"1st Edition":11.66}}],
+"019/075":[{"i":611606,"n":"Wartortle","p":{"Unlimited":10,"1st Edition":11.66}}],
 "020/075":[{"i":611608,"n":"Krabby","p":{"Unlimited":4}}],
 "021/075":[{"i":611547,"n":"Mudkip","p":{"1st Edition":20}}],
 "023/075":[{"i":611590,"n":"Swampert ex","p":{"1st Edition Holofoil":41.99}}],
