@@ -1,10 +1,10 @@
 {
-"001/SM-P":[{"i":598078,"n":"Snorlax GX - 001/SM-P","p":{"Holofoil":10.08}}],
+"001/SM-P":[{"i":598078,"n":"Snorlax GX - 001/SM-P","p":{"Holofoil":10}}],
 "002/SM-P":[{"i":598079,"n":"Togedemaru - 002/SM-P","p":{"Holofoil":9.99}}],
 "003/SM-P":[{"i":598080,"n":"Pikachu - 003/SM-P","p":{"Holofoil":10}}],
 "004/SM-P":[{"i":598081,"n":"Yungoos - 004/SM-P","p":{"Holofoil":7}}],
 "006/SM-P":[{"i":598083,"n":"Tsareena - 006/SM-P","p":{"Holofoil":20}}],
-"007/SM-P":[{"i":598084,"n":"Vikavolt - 007/SM-P","p":{"Holofoil":17.99}}],
+"007/SM-P":[{"i":598084,"n":"Vikavolt - 007/SM-P","p":{"Holofoil":20}}],
 "010/SM-P":[{"i":598087,"n":"Alolan Meowth - 010/SM-P","p":{"Holofoil":40}}],
 "012/SM-P":[{"i":598089,"n":"Turtonator - 012/SM-P","p":{"Normal":25}}],
 "013/SM-P":[{"i":598090,"n":"Pretend Team Skull Pikachu - 013/SM-P","p":{"Holofoil":9999}}],
@@ -31,7 +31,6 @@
 "073/SM-P":[{"i":598150,"n":"Ash's Pikachu - 073/SM-P","p":{"Normal":435}}],
 "080/SM-P":[{"i":598157,"n":"Lillie - 080/SM-P","p":{"Normal":471.98}}],
 "081/SM-P":[{"i":598158,"n":"Cosmog - 081/SM-P","p":{"Normal":34755.34}}],
-"083/SM-P":[{"i":598160,"n":"Shining Ho-Oh - 083/SM-P","p":{"Holofoil":148.33}}],
 "084/SM-P":[{"i":598161,"n":"The Masked Royal - 084/SM-P","p":{"Normal":15}}],
 "087/SM-P":[{"i":598164,"n":"Bewear - 087/SM-P","p":{"Holofoil":20}}],
 "097/SM-P":[{"i":598174,"n":"Hau - 097/SM-P","p":{"Normal":8}}],
@@ -52,7 +51,7 @@
 "117/SM-P":[{"i":598194,"n":"Regigigas - 117/SM-P","p":{"Holofoil":10}}],
 "118/SM-P":[{"i":598195,"n":"Hydreigon - 118/SM-P","p":{"Holofoil":12}}],
 "119/SM-P":[{"i":598196,"n":"Sneasel - 119/SM-P","p":{"Normal":5}}],
-"122/SM-P":[{"i":598199,"n":"Silvally GX - 122/SM-P","p":{"Holofoil":99}}],
+"122/SM-P":[{"i":598199,"n":"Silvally GX - 122/SM-P","p":{"Holofoil":62}}],
 "130/SM-P":[{"i":598207,"n":"Basic Water Energy - 130/SM-P","p":{"Holofoil":49.99}}],
 "142/SM-P":[{"i":598219,"n":"Poncho-wearing Eevee - 142/SM-P","p":{"Holofoil":750}}],
 "144/SM-P":[{"i":598221,"n":"Poncho-wearing Eevee - 144/SM-P","p":{"Holofoil":863.33}}],
@@ -78,7 +77,7 @@
 "196/SM-P":[{"i":598273,"n":"Pretend Boss Pikachu - 196/SM-P","p":{"Holofoil":2999.99}}],
 "197/SM-P":[{"i":598274,"n":"Pretend Boss Pikachu - 197/SM-P","p":{"Holofoil":2999.99}}],
 "200/SM-P":[{"i":598277,"n":"Pikachu - 200/SM-P","p":{"Holofoil":235}}],
-"202/SM-P":[{"i":598279,"n":"Poipole - 202/SM-P","p":{"Holofoil":29.02}}],
+"202/SM-P":[{"i":598279,"n":"Poipole - 202/SM-P","p":{"Holofoil":29.23}}],
 "203/SM-P":[{"i":598280,"n":"Poipole - 203/SM-P","p":{"Normal":9.99}}],
 "205/SM-P":[{"i":598282,"n":"Torracat - 205/SM-P","p":{"Normal":9.99}}],
 "206/SM-P":[{"i":598283,"n":"Alolan Vulpix - 206/SM-P","p":{"Normal":30}}],
@@ -117,7 +116,6 @@
 "284/SM-P":[{"i":598361,"n":"Meltan - 284/SM-P","p":{"Holofoil":4.38}}],
 "285/SM-P":[{"i":598362,"n":"Melmetal GX - 285/SM-P","p":{"Holofoil":5.49}}],
 "287/SM-P":[{"i":598364,"n":"Eevee - 287/SM-P","p":{"Holofoil":1700}}],
-"289/SM-P":[{"i":598366,"n":"Mimikyu - 289/SM-P","p":{"Holofoil":5999}}],
 "290/SM-P":[{"i":598367,"n":"Rowlet - 290/SM-P","p":{"Holofoil":1100}}],
 "291/SM-P":[{"i":598368,"n":"Pikachu - 291/SM-P","p":{"Holofoil":89.99}}],
 "292/SM-P":[{"i":598369,"n":"Rowlet - 292/SM-P","p":{"Normal":19.85}}],
@@ -188,5 +186,5 @@
 "394/SM-P":[{"i":598471,"n":"Hau - 394/SM-P","p":{"Normal":38.5}}],
 "404/SM-P":[{"i":598481,"n":"Volcanion - 404/SM-P","p":{"Holofoil":27.99}}],
 "407/SM-P":[{"i":598484,"n":"Pretend Comedian Pikachu - 407/SM-P","p":{"Holofoil":274.99}}],
-"408/SM-P":[{"i":647563,"n":"Gardevoir - 408/SM-P (JP Illustration Grand Prix Winner 2019)","p":{"Normal":49.63}}]
+"408/SM-P":[{"i":647563,"n":"Gardevoir - 408/SM-P (JP Illustration Grand Prix Winner 2019)","p":{"Normal":49.88}}]
 }

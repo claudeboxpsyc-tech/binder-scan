@@ -61,7 +61,7 @@
 "060/070":[{"i":601848,"n":"Patrat","p":{"Unlimited":1,"1st Edition":0.8}}],
 "061/070":[{"i":601860,"n":"Watchog (Team Plasma)","p":{"1st Edition":2,"Unlimited":6.5}}],
 "062/070":[{"i":601891,"n":"Colress Machine","p":{"1st Edition":2.99,"Unlimited":0.88}}],
-"063/070":[{"i":601896,"n":"Hypnotoxic Laser","p":{"1st Edition":2.98,"Unlimited":1}}],
+"063/070":[{"i":601896,"n":"Hypnotoxic Laser","p":{"1st Edition":2.95,"Unlimited":1}}],
 "064/070":[{"i":601890,"n":"Colress - 064/070","p":{"Unlimited":3.79,"1st Edition":4}}],
 "065/070":[{"i":601904,"n":"Team Plasma Grunt","p":{"Unlimited":2,"1st Edition":5}}],
 "066/070":[{"i":601901,"n":"Plasma Frigate","p":{"1st Edition":5,"Unlimited":1.65}}],
@@ -72,7 +72,7 @@
 "071/070":[{"i":601883,"n":"Victini EX - 071/070","p":{"Unlimited Holofoil":99.99}}],
 "072/070":[{"i":601878,"n":"Articuno EX (Team Plasma) - 072/070","p":{"1st Edition Holofoil":1625,"Unlimited Holofoil":250}}],
 "073/070":[{"i":601879,"n":"Cobalion EX - 073/070","p":{"Unlimited Holofoil":99,"1st Edition Holofoil":50}}],
-"075/070":[{"i":601880,"n":"Colress - 075/070","p":{"Unlimited Holofoil":45.99}}],
+"075/070":[{"i":601880,"n":"Colress - 075/070","p":{"1st Edition Holofoil":110,"Unlimited Holofoil":45.99}}],
 "078/070":[{"i":601884,"n":"Blastoise","p":{"Unlimited Holofoil":300}}],
 "079/070":[{"i":601886,"n":"Random Receiver","p":{"Unlimited Holofoil":59.99}}]
 }

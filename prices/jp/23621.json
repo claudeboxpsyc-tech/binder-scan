@@ -34,7 +34,7 @@
 "033/070":[{"i":568982,"n":"Carkol","p":{"Normal":0.2}}],
 "034/070":[{"i":568983,"n":"Coalossal","p":{"Holofoil":0.42}}],
 "035/070":[{"i":568984,"n":"Stonjourner","p":{"Normal":0.23}}],
-"036/070":[{"i":568985,"n":"Single Strike Urshifu V - 036/070","p":{"Holofoil":0.4}}],
+"036/070":[{"i":568985,"n":"Single Strike Urshifu V - 036/070","p":{"Holofoil":0.39}}],
 "037/070":[{"i":568986,"n":"Single Strike Urshifu VMAX - 037/070","p":{"Holofoil":1.04}}],
 "038/070":[{"i":568987,"n":"Zubat","p":{"Normal":2.21}}],
 "039/070":[{"i":568988,"n":"Golbat","p":{"Normal":0.3}}],
@@ -74,7 +74,7 @@
 "074/070":[{"i":569023,"n":"Single Strike Urshifu V - 074/070","p":{"Holofoil":6.92}}],
 "075/070":[{"i":569024,"n":"Single Strike Urshifu V - 075/070","p":{"Holofoil":32}}],
 "077/070":[{"i":569026,"n":"Tyranitar V - 077/070","p":{"Holofoil":299.98}}],
-"078/070":[{"i":569027,"n":"Stoutland V - 078/070","p":{"Holofoil":2.43}}],
+"078/070":[{"i":569027,"n":"Stoutland V - 078/070","p":{"Holofoil":2.59}}],
 "079/070":[{"i":569028,"n":"Bruno - 079/070","p":{"Holofoil":5.66}}],
 "080/070":[{"i":569029,"n":"Phoebe - 080/070","p":{"Holofoil":23.02}}],
 "081/070":[{"i":569030,"n":"Single Strike Style Mustard - 081/070","p":{"Holofoil":5}}],
@@ -85,6 +85,7 @@
 "086/070":[{"i":569035,"n":"Bruno - 086/070","p":{"Holofoil":4.85}}],
 "087/070":[{"i":569036,"n":"Phoebe - 087/070","p":{"Holofoil":10.99}}],
 "088/070":[{"i":569037,"n":"Single Strike Style Mustard - 088/070","p":{"Holofoil":5.51}}],
+"089/070":[{"i":569038,"n":"Houndoom - 089/070","p":{"Holofoil":41.33}}],
 "090/070":[{"i":569039,"n":"Exp. Share - 090/070","p":{"Holofoil":0.3}}],
 "091/070":[{"i":569040,"n":"Single Strike Energy - 091/070","p":{"Holofoil":3}}]
 }

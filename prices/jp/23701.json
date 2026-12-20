@@ -22,7 +22,7 @@
 "022/055":[{"i":574393,"n":"Quagsire","p":{"Normal":2.05}}],
 "023/055":[{"i":574394,"n":"Gligar","p":{"Normal":0.43}}],
 "024/055":[{"i":574395,"n":"Gliscor","p":{"Normal":0.61}}],
-"025/055":[{"i":574396,"n":"Greninja & Zoroark GX - 025/055","p":{"Holofoil":16.39}}],
+"025/055":[{"i":574396,"n":"Greninja & Zoroark GX - 025/055","p":{"Holofoil":16.19}}],
 "026/055":[{"i":574397,"n":"Carvanha","p":{"Normal":0.68}}],
 "027/055":[{"i":574398,"n":"Sharpedo","p":{"Normal":6.92}}],
 "028/055":[{"i":574399,"n":"Greninja","p":{"Holofoil":10.27}}],
@@ -36,7 +36,7 @@
 "036/055":[{"i":574407,"n":"Togekiss","p":{"Holofoil":1.97}}],
 "037/055":[{"i":574408,"n":"Spritzee","p":{"Normal":1.09}}],
 "038/055":[{"i":574409,"n":"Aromatisse","p":{"Normal":1.69}}],
-"039/055":[{"i":574410,"n":"Rattata","p":{"Normal":0.62}}],
+"039/055":[{"i":574410,"n":"Rattata","p":{"Normal":0.68}}],
 "040/055":[{"i":574411,"n":"Raticate","p":{"Normal":0.46}}],
 "041/055":[{"i":574412,"n":"Lickitung","p":{"Normal":0.42}}],
 "042/055":[{"i":574413,"n":"Lickilicky","p":{"Normal":0.51}}],
@@ -63,5 +63,6 @@
 "064/055":[{"i":574435,"n":"Venomoth GX - 064/055","p":{"Holofoil":30.02}}],
 "066/055":[{"i":574437,"n":"Greninja & Zoroark GX - 066/055","p":{"Holofoil":65.34}}],
 "067/055":[{"i":574438,"n":"Gardevoir & Sylveon GX - 067/055","p":{"Holofoil":130}}],
+"068/055":[{"i":574439,"n":"Electromagnetic Radar - 068/055","p":{"Holofoil":6.5}}],
 "070/055":[{"i":574442,"n":"Aether Paradise Conservation Area","p":{"Holofoil":10.5}}]
 }

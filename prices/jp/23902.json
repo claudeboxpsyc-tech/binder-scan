@@ -26,7 +26,7 @@
 "026/059":[{"i":601645,"n":"Dusknoir","p":{"Unlimited Holofoil":4.84,"1st Edition Holofoil":3.99}}],
 "027/059":[{"i":601611,"n":"Croagunk","p":{"1st Edition":2,"Unlimited":2}}],
 "028/059":[{"i":601675,"n":"Toxicroak","p":{"1st Edition":2.05,"Unlimited":2.28}}],
-"029/059":[{"i":601638,"n":"Woobat","p":{"Unlimited":2.03,"1st Edition":1.35}}],
+"029/059":[{"i":601638,"n":"Woobat","p":{"Unlimited":1,"1st Edition":1.35}}],
 "030/059":[{"i":601674,"n":"Swoobat","p":{"Unlimited":1,"1st Edition":4.99}}],
 "031/059":[{"i":601625,"n":"Sandshrew","p":{"1st Edition":1.4,"Unlimited":3}}],
 "032/059":[{"i":601626,"n":"Sandslash","p":{"1st Edition":6.99,"Unlimited":3.4}}],
@@ -34,7 +34,7 @@
 "034/059":[{"i":601634,"n":"Timburr","p":{"1st Edition":2.27}}],
 "035/059":[{"i":601668,"n":"Gurdurr","p":{"1st Edition":0.9,"Unlimited":0.88}}],
 "036/059":[{"i":601661,"n":"Conkeldurr","p":{"1st Edition":3.25,"Unlimited":3.5}}],
-"037/059":[{"i":601615,"n":"Dwebble","p":{"Unlimited":2.23,"1st Edition":1.39}}],
+"037/059":[{"i":601615,"n":"Dwebble","p":{"Unlimited":2.23,"1st Edition":0.75}}],
 "038/059":[{"i":601642,"n":"Crustle","p":{"Unlimited Holofoil":1.5,"1st Edition Holofoil":6.51}}],
 "039/059":[{"i":601648,"n":"Scizor","p":{"Unlimited Holofoil":2,"1st Edition Holofoil":4.63}}],
 "040/059":[{"i":601629,"n":"Skarmory","p":{"1st Edition":7.99,"Unlimited":2.5}}],
@@ -56,5 +56,5 @@
 "058/059":[{"i":601641,"n":"Computer Search","p":{"Unlimited Holofoil":9.5,"1st Edition Holofoil":36.41}}],
 "059/059":[{"i":601643,"n":"Crystal Edge","p":{"Unlimited Holofoil":5,"1st Edition Holofoil":4.99}}],
 "060/059":[{"i":601653,"n":"Celebi EX - 060/059","p":{"1st Edition Holofoil":62,"Unlimited Holofoil":80}}],
-"063/059":[{"i":601652,"n":"Bianca","p":{"Unlimited Holofoil":250,"1st Edition Holofoil":375}}]
+"063/059":[{"i":601652,"n":"Bianca","p":{"1st Edition Holofoil":375}}]
 }
