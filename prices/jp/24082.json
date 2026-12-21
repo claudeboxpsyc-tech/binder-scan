@@ -1,8 +1,8 @@
 {
 "001/016":[{"i":611196,"n":"Bulbasaur","p":{"1st Edition":12.5}}],
 "003/016":[{"i":611192,"n":"Mudkip","p":{"Unlimited":5.5}}],
-"004/016":[{"i":611186,"n":"Charmander (Delta Species)","p":{"Unlimited":19}}],
-"005/016":[{"i":611187,"n":"Charmeleon (Delta Species)","p":{"1st Edition":19}}],
+"004/016":[{"i":611186,"n":"Charmander (Delta Species)","p":{"1st Edition":24.14,"Unlimited":19}}],
+"005/016":[{"i":611187,"n":"Charmeleon (Delta Species)","p":{"1st Edition":19,"Unlimited":12.64}}],
 "006/016":[{"i":611193,"n":"Marshtomp","p":{"1st Edition":2}}],
 "010/016":[{"i":611182,"n":"Potion","p":{"Unlimited":3}}],
 "011/016":[{"i":611184,"n":"Dual Ball","p":{"1st Edition":15.5}}],

@@ -24,7 +24,7 @@
 "026/100":[{"i":607428,"n":"Seaking","p":{"1st Edition":1.65}}],
 "027/100":[{"i":607384,"n":"Mudkip","p":{"1st Edition":7.42}}],
 "028/100":[{"i":607454,"n":"Marshtomp","p":{"Unlimited":1.5,"1st Edition":12.49}}],
-"029/100":[{"i":607410,"n":"Swampert","p":{"1st Edition Holofoil":19.96}}],
+"029/100":[{"i":607410,"n":"Swampert","p":{"1st Edition Holofoil":19.95}}],
 "030/100":[{"i":607396,"n":"Wailmer","p":{"1st Edition":1.99,"Unlimited":2}}],
 "031/100":[{"i":607432,"n":"Wailord","p":{"1st Edition":7.43}}],
 "032/100":[{"i":607398,"n":"Feebas","p":{"1st Edition":1.95}}],
@@ -47,7 +47,7 @@
 "051/100":[{"i":607418,"n":"Dusknoir FB","p":{"1st Edition":1.87,"Unlimited":2.99}}],
 "052/100":[{"i":607391,"n":"Sandshrew","p":{"1st Edition":2.91}}],
 "053/100":[{"i":607427,"n":"Sandslash","p":{"1st Edition":3.23}}],
-"054/100":[{"i":607381,"n":"Mankey","p":{"1st Edition":3}}],
+"054/100":[{"i":607381,"n":"Mankey","p":{"1st Edition":4}}],
 "055/100":[{"i":607426,"n":"Primeape","p":{"1st Edition":10}}],
 "056/100":[{"i":607390,"n":"Rhyhorn","p":{"Unlimited":4,"1st Edition":5.1}}],
 "057/100":[{"i":607462,"n":"Rhydon","p":{"Unlimited":2,"1st Edition":2.93}}],
@@ -62,8 +62,9 @@
 "067/100":[{"i":607422,"n":"Mawile","p":{"1st Edition":5}}],
 "068/100":[{"i":607372,"n":"Beldum","p":{"Unlimited":2.5,"1st Edition":2.62}}],
 "069/100":[{"i":607456,"n":"Metang","p":{"Unlimited":1.35,"1st Edition":1.25}}],
+"070/100":[{"i":607405,"n":"Metagross","p":{"1st Edition Holofoil":15.5}}],
 "071/100":[{"i":607376,"n":"Doduo","p":{"Unlimited":3.55,"1st Edition":2.38}}],
-"072/100":[{"i":607417,"n":"Dodrio","p":{"Unlimited":0.48,"1st Edition":1}}],
+"072/100":[{"i":607417,"n":"Dodrio","p":{"Unlimited":0.2,"1st Edition":1}}],
 "073/100":[{"i":607449,"n":"Dragonite FB","p":{"Unlimited":19,"1st Edition":39.2}}],
 "074/100":[{"i":607397,"n":"Whismur","p":{"1st Edition":6.67}}],
 "075/100":[{"i":607452,"n":"Loudred","p":{"1st Edition":1.85}}],
@@ -87,6 +88,5 @@
 "094/100":[{"i":607442,"n":"Battle Tower","p":{"1st Edition":4}}],
 "096/100":[{"i":607448,"n":"Darkness Energy","p":{"1st Edition":3}}],
 "097/100":[{"i":607470,"n":"Metal Energy","p":{"1st Edition":3}}],
-"098/100":[{"i":607440,"n":"Moltres","p":{"1st Edition Holofoil":100}}],
-"099/100":[{"i":607439,"n":"Articuno","p":{"1st Edition Holofoil":89.99}}]
+"098/100":[{"i":607440,"n":"Moltres","p":{"1st Edition Holofoil":100}}]
 }
