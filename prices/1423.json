@@ -20,7 +20,7 @@
 "021":[{"i":86326,"n":"Jirachi - 021 (Jirachi: Wish Maker DVD Release)","p":{"Normal":100.04}}],
 "022":[{"i":83784,"n":"Beldum - 022 (e-League)","p":{"Normal":7.29}}],
 "024":[{"i":84293,"n":"Chimecho - 024 (e-League)","p":{"Normal":12.42}},{"i":228153,"n":"Chimecho - 024 (e-League) [Winner]","p":{"Normal":46.4}}],
-"025":[{"i":85523,"n":"Flygon - 025 (e-League)","p":{"Normal":61.59}},{"i":228158,"n":"Flygon - 025 (e-League) [Winner]","p":{"Normal":899.14}}],
+"025":[{"i":85523,"n":"Flygon - 025 (e-League)","p":{"Normal":61.59}},{"i":228158,"n":"Flygon - 025 (e-League) [Winner]","p":{"Normal":899.57}}],
 "026":[{"i":90053,"n":"Tropical Wind - 026 (2004 World Championships) [Participation]","p":{"Normal":242.91}}],
 "029":[{"i":84145,"n":"Celebi - 029 (EX Collector's Carry Tin)","p":{"Holofoil":116.9}}],
 "030":[{"i":89603,"n":"Suicune - 030 (EX Collector's Carry Tin)","p":{"Holofoil":53.06}}],
@@ -45,15 +45,15 @@
 "35/115":[{"i":232876,"n":"Bayleef - 35/115 (Prerelease)","p":{"Normal":37.75}}],
 "37/109":[{"i":245913,"n":"Dark Houndoom - 37/109 (Prerelease)","p":{"Holofoil":322.62}}],
 "38/107":[{"i":153078,"n":"Manectric - 38/107 (Prerelease)","p":{"Normal":99.99}}],
-"41/110":[{"i":286614,"n":"Exeggutor (Delta Species) - 41/110 (Prerelease)","p":{"Normal":60.35}}],
+"41/110":[{"i":286614,"n":"Exeggutor (Delta Species) - 41/110 (Prerelease)","p":{"Normal":62.14}}],
 "45/92":[{"i":186572,"n":"Tentacruel - 45/92 (Prerelease)","p":{"Normal":37.64}}],
 "46/100":[{"i":213015,"n":"Piloswine - 46/100 (Prerelease)","p":{"Normal":16.74}},{"i":213016,"n":"Piloswine - 46/100 (Prerelease) [Staff]","p":{"Normal":148.51}}],
 "49/113":[{"i":232882,"n":"Metang (Delta Species) - 49/113 (Prerelease)","p":{"Normal":65.54}}],
 "50/101":[{"i":220757,"n":"Swalot - 50/101 (Prerelease)","p":{"Normal":163.23}}],
-"50/97":[{"i":253400,"n":"Bagon - 50/97 (Black Star)","p":{"Normal":23.41}},{"i":281958,"n":"Bagon - 50/97 (Scrye Magazine)","p":{"Normal":88.99}},{"i":281960,"n":"Bagon - 50/97 (InQuest Gamer)","p":{"Normal":116.23}},{"i":281964,"n":"Bagon - 50/97 (Gen Con 2004 Promo)","p":{"Normal":460.99}}],
+"50/97":[{"i":253400,"n":"Bagon - 50/97 (Black Star)","p":{"Normal":23.41}},{"i":281958,"n":"Bagon - 50/97 (Scrye Magazine)","p":{"Normal":88.99}},{"i":281960,"n":"Bagon - 50/97 (InQuest Gamer)","p":{"Normal":116.23}}],
 "52/111":[{"i":213009,"n":"Tropius - 52/111 (Prerelease)","p":{"Normal":19.62}},{"i":228597,"n":"Tropius - 52/111 (Prerelease) [Staff]","p":{"Normal":199}}],
 "52/130":[{"i":220758,"n":"Luxio - 52/130 (Prerelease)","p":{"Normal":31.18}},{"i":242915,"n":"Luxio - 52/130 (Prerelease) [Staff]","p":{"Normal":143.33}}],
 "61/113":[{"i":236461,"n":"Ditto - 61/113 (Origins International Game Expo 2007)","p":{"Normal":407.14}}],
 "70/147":[{"i":164213,"n":"Milotic - 70/147 (Prerelease)","p":{"Normal":49}},{"i":164214,"n":"Milotic - 70/147 (Prerelease) [Staff]","p":{"Normal":275.11}}],
-"98/130":[{"i":213022,"n":"Shinx - 98/130 (City Championships)","p":{"Normal":14.82}},{"i":233307,"n":"Shinx - 98/130 (City Championships) [Staff]","p":{"Normal":285}}]
+"98/130":[{"i":213022,"n":"Shinx - 98/130 (City Championships)","p":{"Normal":14.82}}]
 }
