@@ -25,7 +25,7 @@
 "027/053":[{"i":613581,"n":"Wobbuffet","p":{"1st Edition":15}}],
 "028/053":[{"i":613547,"n":"Gardevoir ex","p":{"1st Edition Holofoil":70}}],
 "029/053":[{"i":613556,"n":"Lunatone","p":{"1st Edition Holofoil":29.07,"Unlimited Holofoil":15}}],
-"030/053":[{"i":613546,"n":"Duskull","p":{"Unlimited":3,"1st Edition":4.4}}],
+"030/053":[{"i":613546,"n":"Duskull","p":{"Unlimited":3,"1st Edition":5.1}}],
 "031/053":[{"i":613545,"n":"Dusclops","p":{"1st Edition Holofoil":9.25,"Unlimited Holofoil":4.97}}],
 "032/053":[{"i":613582,"n":"Wynaut","p":{"Unlimited":5,"1st Edition":4.99}}],
 "033/053":[{"i":613570,"n":"Sandshrew","p":{"Unlimited":3,"1st Edition":5}}],
@@ -35,8 +35,8 @@
 "037/053":[{"i":613538,"n":"Baltoy","p":{"Unlimited":2.75,"1st Edition":0.5}}],
 "038/053":[{"i":613534,"n":"Anorith","p":{"1st Edition":3,"Unlimited":1}}],
 "039/053":[{"i":613535,"n":"Armaldo","p":{"Unlimited Holofoil":20,"1st Edition Holofoil":45}}],
-"040/053":[{"i":613585,"n":"Zigzagoon","p":{"1st Edition":4.85,"Unlimited":10}}],
-"041/053":[{"i":613537,"n":"Azurill","p":{"Unlimited":7,"1st Edition":9.5}}],
+"040/053":[{"i":613585,"n":"Zigzagoon","p":{"1st Edition":4.69,"Unlimited":10}}],
+"041/053":[{"i":613537,"n":"Azurill","p":{"Unlimited":7,"1st Edition":14.99}}],
 "042/053":[{"i":613584,"n":"Zangoose","p":{"Unlimited Holofoil":16.41,"1st Edition Holofoil":19.23}}],
 "045/053":[{"i":613558,"n":"Mawile","p":{"1st Edition Holofoil":68.68}}],
 "046/053":[{"i":613533,"n":"Aggron ex","p":{"1st Edition Holofoil":48.5}}],
@@ -44,7 +44,7 @@
 "048/053":[{"i":613568,"n":"Root Fossil","p":{"1st Edition":3,"Unlimited":2}}],
 "049/053":[{"i":613544,"n":"Double Full Heal","p":{"1st Edition":6,"Unlimited":3}}],
 "050/053":[{"i":613567,"n":"Rare Candy","p":{"1st Edition":7}}],
-"051/053":[{"i":613551,"n":"Lanette's Net Search","p":{"1st Edition":1,"Unlimited":1}}],
+"051/053":[{"i":613551,"n":"Lanette's Net Search","p":{"1st Edition":2.5,"Unlimited":1}}],
 "052/053":[{"i":613580,"n":"Wally's Training","p":{"Unlimited":2,"1st Edition":1.13}}],
 "053/053":[{"i":613559,"n":"Multi Energy","p":{"1st Edition":4,"Unlimited":4}}]
 }

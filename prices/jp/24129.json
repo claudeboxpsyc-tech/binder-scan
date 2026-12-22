@@ -1,5 +1,4 @@
 {
-"001/055":[{"i":613042,"n":"Koffing","p":{"1st Edition":7.28}}],
 "002/055":[{"i":613078,"n":"Weezing","p":{"Unlimited":1,"1st Edition":2.5}}],
 "004/055":[{"i":613051,"n":"Wurmple","p":{"Unlimited":4.67,"1st Edition":9}}],
 "005/055":[{"i":613092,"n":"Silcoon","p":{"1st Edition":9,"Unlimited":2.49}}],
@@ -14,7 +13,7 @@
 "014/055":[{"i":613041,"n":"Goldeen","p":{"Unlimited":1.25,"1st Edition":2.49}}],
 "015/055":[{"i":613074,"n":"Seaking","p":{"1st Edition":6,"Unlimited":1}}],
 "016/055":[{"i":613065,"n":"Swampert","p":{"Unlimited Holofoil":13.99,"1st Edition Holofoil":8.99}}],
-"017/055":[{"i":613050,"n":"Wingull","p":{"Unlimited":2.24,"1st Edition":1.18}}],
+"017/055":[{"i":613050,"n":"Wingull","p":{"Unlimited":2.24,"1st Edition":1.75}}],
 "018/055":[{"i":613073,"n":"Pelipper","p":{"Unlimited":0.5,"1st Edition":2.5}}],
 "019/055":[{"i":613085,"n":"Carvanha","p":{"Unlimited":4,"1st Edition":7}}],
 "020/055":[{"i":613075,"n":"Sharpedo","p":{"Unlimited":8.12,"1st Edition":7.5}}],
@@ -51,5 +50,5 @@
 "052/055":[{"i":613090,"n":"PokeNav","p":{"1st Edition":5.5,"Unlimited":1.95}}],
 "053/055":[{"i":613088,"n":"Lady Outing","p":{"1st Edition":5,"Unlimited":4.01}}],
 "054/055":[{"i":613091,"n":"Professor Birch","p":{"Unlimited":5.26}}],
-"055/055":[{"i":613089,"n":"Oran Berry","p":{"Unlimited":0.25,"1st Edition":2.75}}]
+"055/055":[{"i":613089,"n":"Oran Berry","p":{"Unlimited":0.25,"1st Edition":2.82}}]
 }
