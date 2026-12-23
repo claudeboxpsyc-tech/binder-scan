@@ -8,6 +8,6 @@
 "008/023":[{"i":595517,"n":"Rillaboom","p":{"Holofoil":4.25,"Normal":3.5}},{"i":647002,"n":"Rillaboom (Mirror Holofoil)","p":{"Holofoil":5}}],
 "014/023":[{"i":595504,"n":"Great Ball","p":{"Normal":1.11}}],
 "015/023":[{"i":595505,"n":"Pokegear 3.0","p":{"Normal":3}}],
-"020/023":[{"i":595522,"n":"Poke Kid","p":{"Normal":5}},{"i":647007,"n":"Poke Kid  (Mirror Holofoil)","p":{"Holofoil":2}}],
-"022/023":[{"i":595510,"n":"Hop","p":{"Normal":1}}]
+"020/023":[{"i":647007,"n":"Poke Kid  (Mirror Holofoil)","p":{"Holofoil":2}}],
+"022/023":[{"i":595510,"n":"Hop","p":{"Normal":1.24}}]
 }

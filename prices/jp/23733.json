@@ -1,5 +1,5 @@
 {
-"001/088":[{"i":576253,"n":"Zubat - 001/088","p":{"1st Edition":20.5}}],
+"001/088":[{"i":576253,"n":"Zubat - 001/088","p":{"1st Edition":20}}],
 "002/088":[{"i":576254,"n":"Zubat - 002/088","p":{"1st Edition":30}}],
 "004/088":[{"i":576198,"n":"Ledyba - 004/088","p":{"1st Edition":7.6}}],
 "005/088":[{"i":576199,"n":"Ledyba - 005/088","p":{"1st Edition":17.99,"Unlimited":10}}],
@@ -38,7 +38,6 @@
 "048/088":[{"i":576182,"n":"Girafarig","p":{"Unlimited":4,"1st Edition":6.92}}],
 "049/088":[{"i":576233,"n":"Sandshrew+A78","p":{"1st Edition":33.83}}],
 "051/088":[{"i":576223,"n":"Poliwrath - 051/088","p":{"1st Edition":47.24}}],
-"052/088":[{"i":576222,"n":"Poliwrath - 052/088","p":{"Unlimited Holofoil":193}}],
 "053/088":[{"i":576232,"n":"Rhyhorn","p":{"1st Edition":7.94}}],
 "054/088":[{"i":576231,"n":"Rhydon - 054/088","p":{"1st Edition":17}}],
 "055/088":[{"i":576230,"n":"Rhydon - 055/088","p":{"1st Edition Holofoil":152.48}}],
@@ -55,7 +54,7 @@
 "074/088":[{"i":576180,"n":"Forretress - 074/088","p":{"Unlimited":12.47,"1st Edition":22}}],
 "075/088":[{"i":576179,"n":"Forretress - 075/088","p":{"Unlimited Holofoil":49.99,"1st Edition Holofoil":99.95}}],
 "076/088":[{"i":576236,"n":"Skarmory","p":{"Unlimited":20}}],
-"077/088":[{"i":576188,"n":"Hyper Potion","p":{"1st Edition":6.05,"Unlimited":10.72}}],
+"077/088":[{"i":576188,"n":"Hyper Potion","p":{"1st Edition":6.36,"Unlimited":10.72}}],
 "078/088":[{"i":576173,"n":"Desert Shaman","p":{"1st Edition":18.4}}],
 "079/088":[{"i":576213,"n":"Oracle","p":{"1st Edition":36}}],
 "080/088":[{"i":576247,"n":"Underground Expedition","p":{"1st Edition":22.5}}],

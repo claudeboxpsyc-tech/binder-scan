@@ -1,5 +1,5 @@
 {
-"001/054":[{"i":612969,"n":"Grimer","p":{"Unlimited":6,"1st Edition":7.21}}],
+"001/054":[{"i":612969,"n":"Grimer","p":{"Unlimited":6,"1st Edition":7.23}}],
 "002/054":[{"i":613005,"n":"Muk ex","p":{"1st Edition Holofoil":60,"Unlimited Holofoil":39.99}}],
 "003/054":[{"i":612975,"n":"Wurmple","p":{"Unlimited":1.23,"1st Edition":4.5}}],
 "004/054":[{"i":612964,"n":"Nincada","p":{"Unlimited":2,"1st Edition":2.5}}],
@@ -9,7 +9,7 @@
 "008/054":[{"i":612968,"n":"Slugma","p":{"Unlimited":1.38,"1st Edition":2}}],
 "009/054":[{"i":613004,"n":"Magcargo ex","p":{"1st Edition Holofoil":47.59,"Unlimited Holofoil":39.99}}],
 "010/054":[{"i":612987,"n":"Torkoal","p":{"1st Edition Holofoil":20,"Unlimited Holofoil":15}}],
-"011/054":[{"i":613012,"n":"Horsea","p":{"Unlimited":3.5,"1st Edition":3.5}}],
+"011/054":[{"i":613012,"n":"Horsea","p":{"Unlimited":3.5,"1st Edition":3.3}}],
 "012/054":[{"i":612993,"n":"Seadra","p":{"Unlimited":2}}],
 "013/054":[{"i":612972,"n":"Magikarp","p":{"1st Edition":12,"Unlimited":8.5}}],
 "014/054":[{"i":612996,"n":"Gyarados","p":{"Unlimited":20,"1st Edition":10}}],
@@ -28,7 +28,6 @@
 "028/054":[{"i":612998,"n":"Girafarig","p":{"Unlimited":4,"1st Edition":3.5}}],
 "029/054":[{"i":612965,"n":"Spoink","p":{"1st Edition":1.75,"Unlimited":1.2}}],
 "030/054":[{"i":612976,"n":"Grumpig","p":{"Unlimited Holofoil":5,"1st Edition Holofoil":19.98}}],
-"031/054":[{"i":613015,"n":"Shuppet","p":{"Unlimited":7.63}}],
 "032/054":[{"i":612967,"n":"Geodude","p":{"Unlimited":4.99,"1st Edition":4.5}}],
 "033/054":[{"i":612992,"n":"Graveler","p":{"1st Edition":5.5,"Unlimited":8}}],
 "034/054":[{"i":612978,"n":"Golem","p":{"Unlimited Holofoil":12.5,"1st Edition Holofoil":20}}],

@@ -1,6 +1,6 @@
 {
 "002/092":[{"i":576311,"n":"Nidorino","p":{"1st Edition":7.67,"Unlimited":12.5}}],
-"003/092":[{"i":576280,"n":"Grimer","p":{"Unlimited":40}}],
+"003/092":[{"i":576280,"n":"Grimer","p":{"Unlimited":40,"1st Edition":17.6}}],
 "004/092":[{"i":576307,"n":"Muk - 004/092","p":{"1st Edition":19.95,"Unlimited":21.19}}],
 "005/092":[{"i":576306,"n":"Muk - 005/092","p":{"Unlimited Holofoil":29,"1st Edition Holofoil":129.99}}],
 "006/092":[{"i":576328,"n":"Spinarak - 006/092","p":{"Unlimited":10.99,"1st Edition":7}}],
@@ -26,7 +26,7 @@
 "031/092":[{"i":576329,"n":"Suicune - 031/092","p":{"1st Edition Holofoil":150}}],
 "032/092":[{"i":576298,"n":"Magnemite - 032/092","p":{"Unlimited":8,"1st Edition":7.85}}],
 "033/092":[{"i":576340,"n":"Voltorb - 033/092","p":{"1st Edition":12.99,"Unlimited":5.51}}],
-"034/092":[{"i":576339,"n":"Voltorb - 034/092","p":{"Unlimited":16,"1st Edition":13}}],
+"034/092":[{"i":576339,"n":"Voltorb - 034/092","p":{"Unlimited":16,"1st Edition":11.5}}],
 "035/092":[{"i":576271,"n":"Electrode - 035/092","p":{"Unlimited":24.99,"1st Edition":12.64}}],
 "036/092":[{"i":576270,"n":"Electrode - 036/092","p":{"1st Edition Holofoil":75}}],
 "037/092":[{"i":576346,"n":"Zapdos - 037/092","p":{"1st Edition":40}}],
@@ -43,7 +43,7 @@
 "053/092":[{"i":576312,"n":"Phanpy","p":{"Unlimited":20.99,"1st Edition":13.5}}],
 "054/092":[{"i":576267,"n":"Donphan","p":{"Unlimited":13.75,"1st Edition":8.7}}],
 "055/092":[{"i":576336,"n":"Tyrogue","p":{"Unlimited":15}}],
-"056/092":[{"i":576284,"n":"Hitmontop","p":{"Unlimited":25,"1st Edition":49.95}}],
+"056/092":[{"i":576284,"n":"Hitmontop","p":{"Unlimited":25}}],
 "057/092":[{"i":576263,"n":"Chansey","p":{"1st Edition":15,"Unlimited":9.99}}],
 "058/092":[{"i":576269,"n":"Eevee","p":{"Unlimited":31.5}}],
 "060/092":[{"i":576332,"n":"Togepi","p":{"1st Edition":39.44}}],
@@ -67,9 +67,9 @@
 "085/092":[{"i":576275,"n":"Fighting Cube 01","p":{"1st Edition":5,"Unlimited":0.5}}],
 "086/092":[{"i":576265,"n":"Darkness Cube 01","p":{"1st Edition":5,"Unlimited":9.5}}],
 "087/092":[{"i":576303,"n":"Metal Cube 01","p":{"1st Edition":5}}],
-"088/092":[{"i":576314,"n":"Pokemon Park","p":{"Unlimited":74.99,"1st Edition":59.99}}],
+"088/092":[{"i":576314,"n":"Pokemon Park","p":{"Unlimited":74.99}}],
 "089/092":[{"i":576317,"n":"Power Plant","p":{"Unlimited":3,"1st Edition":5}}],
-"090/092":[{"i":576266,"n":"Darkness Energy","p":{"Unlimited":20}}],
+"090/092":[{"i":576266,"n":"Darkness Energy","p":{"Unlimited":22.49}}],
 "091/092":[{"i":576304,"n":"Metal Energy","p":{"1st Edition":29.95}}],
 "092/092":[{"i":576321,"n":"Rainbow Energy","p":{"Unlimited":9.99}}]
 }

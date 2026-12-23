@@ -4,7 +4,7 @@
 "003/068":[{"i":611444,"n":"Dragonair (Delta Species)","p":{"1st Edition":10}}],
 "005/068":[{"i":611446,"n":"Wooper (Delta Species)","p":{"1st Edition":18.75,"Unlimited":19}}],
 "007/068":[{"i":611448,"n":"Ekans (Delta Species)","p":{"Unlimited":3.63,"1st Edition":5.18}}],
-"008/068":[{"i":611449,"n":"Arbok (Delta Species)","p":{"1st Edition":10}}],
+"008/068":[{"i":611449,"n":"Arbok (Delta Species)","p":{"1st Edition":11.5}}],
 "010/068":[{"i":611451,"n":"Taillow (Delta Species)","p":{"1st Edition":1.33,"Unlimited":1.2}}],
 "011/068":[{"i":611452,"n":"Swellow (Delta Species)","p":{"Unlimited":4,"1st Edition":8}}],
 "012/068":[{"i":611453,"n":"Feebas (Delta Species)","p":{"1st Edition":5,"Unlimited":9}}],
@@ -38,7 +38,7 @@
 "045/068":[{"i":611486,"n":"Meganium (Delta Species)","p":{"Unlimited Holofoil":35,"1st Edition Holofoil":51}}],
 "046/068":[{"i":611487,"n":"Kingdra ex (Delta Species)","p":{"1st Edition Holofoil":59.99}}],
 "047/068":[{"i":611488,"n":"Seel (Delta Species)","p":{"Unlimited":2,"1st Edition":2.08}}],
-"048/068":[{"i":611489,"n":"Dewgong (Delta Species)","p":{"Unlimited":7,"1st Edition":14.97}}],
+"048/068":[{"i":611489,"n":"Dewgong (Delta Species)","p":{"Unlimited":9,"1st Edition":14.97}}],
 "049/068":[{"i":611490,"n":"Mareep (Delta Species)","p":{"Unlimited":3.75,"1st Edition":10.22}}],
 "050/068":[{"i":611491,"n":"Flaaffy (Delta Species)","p":{"Unlimited":9,"1st Edition":2}}],
 "051/068":[{"i":611492,"n":"Ampharos (Delta Species)","p":{"1st Edition Holofoil":100.5}}],
@@ -55,5 +55,5 @@
 "064/068":[{"i":611505,"n":"Old Rod","p":{"1st Edition":9.98}}],
 "065/068":[{"i":611506,"n":"Island Hermit","p":{"1st Edition":6}}],
 "066/068":[{"i":611507,"n":"Strength Charm","p":{"Unlimited":2,"1st Edition":1}}],
-"067/068":[{"i":611508,"n":"Holon Legacy","p":{"Unlimited":2.48,"1st Edition":3}}]
+"067/068":[{"i":611508,"n":"Holon Legacy","p":{"1st Edition":3}}]
 }
