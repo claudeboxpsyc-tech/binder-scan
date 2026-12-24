@@ -30,7 +30,7 @@
 "029/080":[{"i":608823,"n":"Drifblim","p":{"1st Edition":4.25}}],
 "030/080":[{"i":608824,"n":"Onix","p":{"1st Edition":3.99,"Unlimited":1.5}},{"i":608905,"n":"Onix (Mirror Holo)","p":{"1st Edition Holofoil":17}}],
 "031/080":[{"i":608825,"n":"Gligar","p":{"1st Edition":5.99}},{"i":608906,"n":"Gligar (Mirror Holo)","p":{"1st Edition Holofoil":13}}],
-"032/080":[{"i":608826,"n":"Gliscor","p":{"1st Edition Holofoil":7.99}}],
+"032/080":[{"i":608826,"n":"Gliscor","p":{"1st Edition Holofoil":16.5}}],
 "033/080":[{"i":608827,"n":"Larvitar","p":{"1st Edition":2}}],
 "034/080":[{"i":608828,"n":"Pupitar","p":{"1st Edition":3.99}}],
 "035/080":[{"i":608829,"n":"Makuhita","p":{"1st Edition":5.5}}],
@@ -64,7 +64,7 @@
 "064/080":[{"i":608858,"n":"Entei & Raikou Legend - 064/080","p":{"1st Edition Holofoil":70.99}}],
 "065/080":[{"i":608859,"n":"Suicune & Entei Legend - 065/080","p":{"Unlimited Holofoil":200,"1st Edition Holofoil":135}}],
 "067/080":[{"i":608861,"n":"Raikou & Suicune Legend - 067/080","p":{"Unlimited Holofoil":85.99,"1st Edition Holofoil":70}}],
-"068/080":[{"i":608862,"n":"Raikou & Suicune Legend - 068/080","p":{"Unlimited Holofoil":85.99,"1st Edition Holofoil":100.6}}],
+"068/080":[{"i":608862,"n":"Raikou & Suicune Legend - 068/080","p":{"Unlimited Holofoil":85.99,"1st Edition Holofoil":100.5}}],
 "069/080":[{"i":608863,"n":"Energy Exchanger","p":{"1st Edition":0.5}}],
 "070/080":[{"i":608864,"n":"Defender","p":{"1st Edition":2}}],
 "072/080":[{"i":608866,"n":"PlusPower","p":{"1st Edition":2.75}},{"i":608947,"n":"PlusPower (Mirror Holo)","p":{"1st Edition Holofoil":5.5}}],
@@ -74,6 +74,6 @@
 "077/080":[{"i":608871,"n":"Ruins of Alph","p":{"1st Edition":6}}],
 "078/080":[{"i":608872,"n":"Burned Tower","p":{"1st Edition":14,"Unlimited":29.99}}],
 "079/080":[{"i":608873,"n":"Darkness Energy","p":{"1st Edition":1.75}}],
-"080/080":[{"i":608874,"n":"Metal Energy","p":{"1st Edition":1.47}}],
+"080/080":[{"i":608874,"n":"Metal Energy","p":{"1st Edition":2.99}}],
 "081/080":[{"i":608875,"n":"Alph Lithograph","p":{"1st Edition Holofoil":60}}]
 }

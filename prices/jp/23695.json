@@ -9,8 +9,8 @@
 "008/050":[{"i":572341,"n":"Piplup","p":{"Holofoil":6.58}}],
 "009/050":[{"i":572342,"n":"Prinplup","p":{"Holofoil":1.54}}],
 "010/050":[{"i":572343,"n":"Palkia GX - 010/050","p":{"Holofoil":4.76}}],
-"011/050":[{"i":572344,"n":"Dewpider","p":{"Holofoil":0.35}}],
-"012/050":[{"i":572345,"n":"Araquanid","p":{"Holofoil":0.42}}],
+"011/050":[{"i":572344,"n":"Dewpider","p":{"Holofoil":0.36}}],
+"012/050":[{"i":572345,"n":"Araquanid","p":{"Holofoil":0.43}}],
 "013/050":[{"i":572346,"n":"Magnemite","p":{"Holofoil":1.72}}],
 "014/050":[{"i":572347,"n":"Magneton","p":{"Holofoil":0.51}}],
 "015/050":[{"i":572348,"n":"Magnezone","p":{"Holofoil":2.49}}],
@@ -59,6 +59,6 @@
 "FIG":[{"i":617883,"n":"Basic Fighting Energy - FIG","p":{"Holofoil":2}}],
 "LIG":[{"i":617884,"n":"Basic Lightning Energy - LIG","p":{"Holofoil":2}}],
 "MET":[{"i":617891,"n":"Basic Metal Energy - MET","p":{"Holofoil":1.5}}],
-"PSY":[{"i":617885,"n":"Basic Psychic Energy - PSY","p":{"Holofoil":1.67}}],
+"PSY":[{"i":617885,"n":"Basic Psychic Energy - PSY","p":{"Holofoil":1.5}}],
 "WAT":[{"i":617886,"n":"Basic Water Energy - WAT","p":{"Holofoil":2.08}}]
 }
