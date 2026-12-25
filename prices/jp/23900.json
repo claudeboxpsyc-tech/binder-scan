@@ -6,6 +6,7 @@
 "005/050":[{"i":601540,"n":"Ninjask","p":{"1st Edition":2}}],
 "006/050":[{"i":601501,"n":"Maractus","p":{"1st Edition":1}}],
 "007/050":[{"i":601500,"n":"Magmar","p":{"1st Edition":1.5}}],
+"008/050":[{"i":601537,"n":"Magmortar","p":{"1st Edition":82.58}}],
 "009/050":[{"i":601520,"n":"Ho-Oh EX - 009/050","p":{"1st Edition Holofoil":0.5}}],
 "010/050":[{"i":601495,"n":"Feebas","p":{"1st Edition":1}}],
 "011/050":[{"i":601521,"n":"Milotic","p":{"1st Edition Holofoil":5.32}}],
@@ -23,13 +24,13 @@
 "023/050":[{"i":601519,"n":"Golurk","p":{"1st Edition Holofoil":5}}],
 "024/050":[{"i":601492,"n":"Cubone","p":{"1st Edition":9.63}}],
 "025/050":[{"i":601539,"n":"Marowak","p":{"1st Edition":1.88}}],
-"026/050":[{"i":601503,"n":"Nosepass","p":{"Unlimited":4.72,"1st Edition":1.75}}],
+"026/050":[{"i":601503,"n":"Nosepass","p":{"Unlimited":4.82,"1st Edition":1.75}}],
 "027/050":[{"i":601504,"n":"Roggenrola","p":{"1st Edition":1}}],
 "028/050":[{"i":601491,"n":"Boldore","p":{"1st Edition":0.99}}],
 "029/050":[{"i":601518,"n":"Gigalith","p":{"1st Edition Holofoil":3.99}}],
 "030/050":[{"i":601513,"n":"Throh","p":{"1st Edition":2}}],
 "031/050":[{"i":601506,"n":"Sawk","p":{"1st Edition":1.42}}],
-"032/050":[{"i":601511,"n":"Stunky","p":{"1st Edition":1,"Unlimited":3.95}}],
+"032/050":[{"i":601511,"n":"Stunky","p":{"1st Edition":1.57,"Unlimited":3.95}}],
 "033/050":[{"i":601543,"n":"Skuntank","p":{"1st Edition":1.29,"Unlimited":2}}],
 "034/050":[{"i":601523,"n":"Registeel EX - 034/050","p":{"1st Edition Holofoil":10}}],
 "035/050":[{"i":601541,"n":"Probopass","p":{"1st Edition":3}}],
@@ -49,5 +50,5 @@
 "050/050":[{"i":601530,"n":"Blend Energy WLFM","p":{"1st Edition":3}}],
 "051/050":[{"i":601525,"n":"Ho-Oh EX - 051/050","p":{"1st Edition Holofoil":212.65}}],
 "052/050":[{"i":601527,"n":"Registeel EX - 052/050","p":{"1st Edition Holofoil":79.99}}],
-"054/050":[{"i":601529,"n":"Serperior","p":{"1st Edition Holofoil":159.99}}]
+"053/050":[{"i":601526,"n":"Rayquaza EX - 053/050","p":{"1st Edition Holofoil":224}}]
 }

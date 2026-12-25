@@ -2,7 +2,7 @@
 "003/L-P":[{"i":608550,"n":"Typhlosion","p":{"Normal":75}}],
 "005/L-P":[{"i":608552,"n":"Chikorita - 005/L-P","p":{"Holofoil":29.99}}],
 "006/L-P":[{"i":608553,"n":"Cyndaquil - 006/L-P","p":{"Holofoil":50}}],
-"007/L-P":[{"i":608554,"n":"Totodile - 007/L-P","p":{"Holofoil":90}}],
+"007/L-P":[{"i":608554,"n":"Totodile - 007/L-P","p":{"Holofoil":99.99}}],
 "008/L-P":[{"i":608555,"n":"Mareep - 008/L-P","p":{"Holofoil":25.74}}],
 "010/L-P":[{"i":608557,"n":"Teddiursa - 010/L-P","p":{"Holofoil":32.09}}],
 "025/L-P":[{"i":608564,"n":"Hoothoot","p":{"Normal":50}}],
@@ -10,8 +10,6 @@
 "046/L-P":[{"i":608585,"n":"Latios","p":{"Holofoil":99.99}}],
 "048/L-P":[{"i":608587,"n":"Ho-Oh - 048/L-P","p":{"Holofoil":80}}],
 "059/L-P":[{"i":608598,"n":"Entei - 059/L-P","p":{"Holofoil":39.99}}],
-"060/L-P":[{"i":608599,"n":"Suicune - 060/L-P","p":{"Holofoil":80}}],
-"061/L-P":[{"i":608600,"n":"Raikou - 061/L-P","p":{"Holofoil":54.99}}],
 "071/L-P":[{"i":608610,"n":"Kyogre","p":{"Holofoil":362.5}}],
 "079/L-P":[{"i":608618,"n":"Shopping Pikachu","p":{"Normal":800}}]
 }
