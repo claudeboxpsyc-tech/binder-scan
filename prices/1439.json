@@ -1,9 +1,9 @@
 {
-"001/017":[{"i":86123,"n":"Ho-Oh","p":{"Normal":41.66,"Holofoil":79.08}}],
+"001/017":[{"i":86123,"n":"Ho-Oh","p":{"Normal":41.66,"Holofoil":75.55}}],
 "002/017":[{"i":86907,"n":"Lugia","p":{"Normal":394.75,"Holofoil":119.5}}],
 "003/017":[{"i":87407,"n":"Mew (Delta Species)","p":{"Normal":430.56,"Holofoil":585.97}}],
 "004/017":[{"i":84894,"n":"Double Rainbow Energy","p":{"Normal":44.99}}],
-"005/017":[{"i":84237,"n":"Charmeleon (Delta Species)","p":{"Normal":89.99}}],
+"005/017":[{"i":84237,"n":"Charmeleon (Delta Species)","p":{"Normal":89.98}}],
 "006/017":[{"i":83840,"n":"Bill's Maintenance","p":{"Normal":17.18}}],
 "007/017":[{"i":88592,"n":"Rare Candy","p":{"Normal":25.66}}],
 "008/017":[{"i":83941,"n":"Boost Energy","p":{"Normal":6.64}}],
@@ -13,5 +13,5 @@
 "012/017":[{"i":88085,"n":"Pikachu","p":{"Normal":113.6,"Holofoil":155}}],
 "013/017":[{"i":88110,"n":"Pikachu (Delta Species)","p":{"Normal":71.92}}],
 "014/017":[{"i":87981,"n":"Pelipper (Delta Species)","p":{"Normal":5.05,"Holofoil":13.19}}],
-"015/017":[{"i":90709,"n":"Zangoose (Delta Species)","p":{"Normal":5.96,"Holofoil":16.4}}]
+"015/017":[{"i":90709,"n":"Zangoose (Delta Species)","p":{"Normal":6.15,"Holofoil":16.4}}]
 }
