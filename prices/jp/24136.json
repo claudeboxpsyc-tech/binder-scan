@@ -3,6 +3,7 @@
 "002/DPt-P":[{"i":613229,"n":"Manaphy - 002/DPt-P","p":{"Normal":10}}],
 "003/DPt-P":[{"i":613241,"n":"Rotom - 003/DPt-P","p":{"Normal":9}}],
 "004/DPt-P":[{"i":613239,"n":"Probopass G - 004/DPt-P","p":{"Normal":9.99}}],
+"005/DPt-P":[{"i":613221,"n":"Darkrai G - 005/DPt-P","p":{"Normal":17.99}}],
 "008/DPt-P":[{"i":613246,"n":"Toxicroak G - 008/DPt-P","p":{"Holofoil":125}}],
 "009/DPt-P":[{"i":613244,"n":"Squirtle - 009/DPt-P","p":{"Normal":50}}],
 "010/DPt-P":[{"i":613224,"n":"Electrode G - 010/DPt-P","p":{"Holofoil":8.99}}],
@@ -13,7 +14,7 @@
 "030/DPt-P":[{"i":613215,"n":"Bulbasaur - 030/DPt-P","p":{"Normal":500}}],
 "036/DPt-P":[{"i":613249,"n":"Victory Medal - 036/DPt-P","p":{"Holofoil":200}}],
 "040/DPt-P":[{"i":613210,"n":"Arceus - 040/DPt-P","p":{"Holofoil":37.5}}],
-"041/DPt-P":[{"i":613211,"n":"Arceus - 041/DPt-P","p":{"Normal":14.23}}],
+"041/DPt-P":[{"i":613211,"n":"Arceus - 041/DPt-P","p":{"Normal":14.29}}],
 "043/DPt-P":[{"i":613236,"n":"Pikachu M - 043/DPt-P","p":{"Holofoil":350}}],
 "044/DPt-P":[{"i":613231,"n":"Michina Temple - 044/DPt-P","p":{"Holofoil":125}}],
 "048/DPt-P":[{"i":613247,"n":"Ultimate Zone - 048/DPt-P","p":{"Normal":9.99}}]

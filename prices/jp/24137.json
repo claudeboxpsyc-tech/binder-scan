@@ -4,6 +4,7 @@
 "005/DP-P":[{"i":613320,"n":"Turtwig - 005/DP-P","p":{"Normal":15}}],
 "006/DP-P":[{"i":613263,"n":"Cherubi - 006/DP-P","p":{"Normal":9.99}}],
 "007/DP-P":[{"i":613264,"n":"Chimchar - 007/DP-P","p":{"Normal":9.99}}],
+"008/DP-P":[{"i":613305,"n":"Piplup - 008/DP-P","p":{"Normal":13}}],
 "009/DP-P":[{"i":613254,"n":"Buizel - 009/DP-P","p":{"Normal":15}}],
 "010/DP-P":[{"i":613315,"n":"Shinx - 010/DP-P","p":{"Normal":8}}],
 "013/DP-P":[{"i":613318,"n":"Starly - 013/DP-P","p":{"Normal":2.89}}],
@@ -32,9 +33,9 @@
 "043/DP-P":[{"i":613281,"n":"Happiny - 043/DP-P","p":{"Normal":9.99}}],
 "044/DP-P":[{"i":613252,"n":"Aipom - 044/DP-P","p":{"Normal":12.99}}],
 "045/DP-P":[{"i":613317,"n":"Staravia - 045/DP-P","p":{"Normal":4.99}}],
-"046/DP-P":[{"i":613337,"n":"Darkrai - 046/DP-P","p":{"Holofoil":35}}],
+"046/DP-P":[{"i":613337,"n":"Darkrai - 046/DP-P","p":{"Holofoil":36.95}}],
 "048/DP-P":[{"i":613366,"n":"Pikachu - 048/DP-P","p":{"Holofoil":750}}],
-"049/DP-P":[{"i":613356,"n":"Luxio - 049/DP-P","p":{"Holofoil":19.49}}],
+"049/DP-P":[{"i":613356,"n":"Luxio - 049/DP-P","p":{"Holofoil":29.99}}],
 "050/DP-P":[{"i":613329,"n":"Toxicroak - 050/DP-P","p":{"Holofoil":14}}],
 "051/DP-P":[{"i":613353,"n":"Lopunny - 051/DP-P","p":{"Holofoil":37.5}}],
 "058/DP-P":[{"i":613347,"n":"Garchomp LV.X - 058/DP-P","p":{"Holofoil":325}}],
@@ -57,7 +58,7 @@
 "089/DP-P":[{"i":613319,"n":"Stunky - 089/DP-P","p":{"Normal":4.25}}],
 "090/DP-P":[{"i":613310,"n":"Probopass - 090/DP-P","p":{"Normal":5.5}}],
 "091/DP-P":[{"i":613292,"n":"Munchlax - 091/DP-P","p":{"Normal":13}}],
-"092/DP-P":[{"i":613351,"n":"Heatran LV.X - 092/DP-P","p":{"Holofoil":50}}],
+"092/DP-P":[{"i":613351,"n":"Heatran LV.X - 092/DP-P","p":{"Holofoil":75}}],
 "093/DP-P":[{"i":613288,"n":"Magnezone - 093/DP-P","p":{"Normal":4.35}}],
 "094/DP-P":[{"i":613340,"n":"Dusknoir - 094/DP-P","p":{"Holofoil":10}}],
 "095/DP-P":[{"i":613368,"n":"Pikachu - 095/DP-P","p":{"Holofoil":85.3}}],
@@ -75,5 +76,6 @@
 "118/DP-P":[{"i":613267,"n":"Chimchar - 118/DP-P","p":{"Normal":7.99}}],
 "120/DP-P":[{"i":613255,"n":"Buizel - 120/DP-P","p":{"Normal":8.85}}],
 "121/DP-P":[{"i":613295,"n":"Pachirisu - 121/DP-P","p":{"Normal":7.99}}],
-"122/DP-P":[{"i":613272,"n":"Croagunk - 122/DP-P","p":{"Normal":3}}]
+"122/DP-P":[{"i":613272,"n":"Croagunk - 122/DP-P","p":{"Normal":3}}],
+"123/DP-P":[{"i":613339,"n":"Drapion LV.X - 123/DP-P","p":{"Holofoil":150.49}}]
 }

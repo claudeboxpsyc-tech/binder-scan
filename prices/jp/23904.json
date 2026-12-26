@@ -6,7 +6,7 @@
 "005/051":[{"i":602236,"n":"Sceptile","p":{"1st Edition Holofoil":14.42}}],
 "006/051":[{"i":602232,"n":"Heatran EX (Team Plasma) - 006/051","p":{"1st Edition Holofoil":5.33}}],
 "007/051":[{"i":602212,"n":"Litwick","p":{"1st Edition":3}}],
-"008/051":[{"i":602210,"n":"Lampent","p":{"1st Edition":1.13}}],
+"008/051":[{"i":602210,"n":"Lampent","p":{"1st Edition":1.1}}],
 "010/051":[{"i":602208,"n":"Horsea","p":{"1st Edition":2.5}}],
 "011/051":[{"i":602222,"n":"Seadra","p":{"1st Edition":1.25}}],
 "012/051":[{"i":602231,"n":"Glaceon (Team Plasma)","p":{"1st Edition Holofoil":34.99}}],
@@ -48,5 +48,6 @@
 "049/051":[{"i":602247,"n":"Frozen City","p":{"1st Edition":3.99}}],
 "050/051":[{"i":602235,"n":"Rock Guard","p":{"1st Edition Holofoil":10.99}}],
 "051/051":[{"i":602255,"n":"Plasma Energy","p":{"1st Edition":4}}],
-"054/051":[{"i":602241,"n":"Latios EX - 054/051","p":{"1st Edition Holofoil":60}}]
+"054/051":[{"i":602241,"n":"Latios EX - 054/051","p":{"1st Edition Holofoil":60}}],
+"055/051":[{"i":602239,"n":"Ghetsis - 055/051","p":{"Unlimited Holofoil":94.99}}]
 }

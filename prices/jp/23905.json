@@ -27,8 +27,8 @@
 "026/051":[{"i":602272,"n":"Metang","p":{"Unlimited":1.6,"1st Edition":4}}],
 "027/051":[{"i":602291,"n":"Metagross (Team Plasma)","p":{"1st Edition Holofoil":7.26}}],
 "028/051":[{"i":602311,"n":"Nidoking","p":{"1st Edition":6.5,"Unlimited":2}}],
-"029/051":[{"i":602270,"n":"Makuhita","p":{"1st Edition":1.75,"Unlimited":3.02}}],
-"030/051":[{"i":602268,"n":"Hariyama","p":{"1st Edition":1,"Unlimited":1}}],
+"029/051":[{"i":602270,"n":"Makuhita","p":{"1st Edition":1.75,"Unlimited":3.27}}],
+"030/051":[{"i":602268,"n":"Hariyama","p":{"1st Edition":1}}],
 "031/051":[{"i":602295,"n":"Umbreon (Team Plasma)","p":{"Unlimited Holofoil":79.73,"1st Edition Holofoil":35}}],
 "032/051":[{"i":602276,"n":"Pawniard","p":{"1st Edition":3.33}}],
 "033/051":[{"i":602304,"n":"Bisharp (Team Plasma)","p":{"1st Edition":1.92,"Unlimited":0.5}}],
@@ -49,5 +49,5 @@
 "050/051":[{"i":602290,"n":"Life Dew","p":{"1st Edition Holofoil":6}}],
 "051/051":[{"i":602312,"n":"Plasma Energy","p":{"1st Edition":2,"Unlimited":1}}],
 "052/051":[{"i":602298,"n":"Thundurus EX (Team Plasma) - 052/051","p":{"1st Edition Holofoil":124.99}}],
-"053/051":[{"i":602296,"n":"Latias EX - 053/051","p":{"1st Edition Holofoil":321}}]
+"053/051":[{"i":602296,"n":"Latias EX - 053/051","p":{"1st Edition Holofoil":321,"Unlimited Holofoil":149.99}}]
 }
