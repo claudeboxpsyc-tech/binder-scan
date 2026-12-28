@@ -5,7 +5,7 @@
 "004/078":[{"i":602888,"n":"Mothim","p":{"1st Edition":0.99}}],
 "005/078":[{"i":602889,"n":"Snivy","p":{"1st Edition":1.43}}],
 "006/078":[{"i":602890,"n":"Servine","p":{"1st Edition":1.99}}],
-"007/078":[{"i":602891,"n":"Serperior","p":{"1st Edition":1.76}}],
+"007/078":[{"i":602891,"n":"Serperior","p":{"1st Edition":2.1}}],
 "008/078":[{"i":602892,"n":"Moltres","p":{"1st Edition":7}}],
 "009/078":[{"i":602893,"n":"Fennekin","p":{"1st Edition":3.53}}],
 "010/078":[{"i":602894,"n":"Braixen","p":{"1st Edition":1.92}}],
@@ -44,7 +44,6 @@
 "046/078":[{"i":602930,"n":"Wormadam - 046/078","p":{"1st Edition":1.5}}],
 "047/078":[{"i":602931,"n":"Bronzor","p":{"1st Edition":0.5}}],
 "048/078":[{"i":602932,"n":"Bronzong","p":{"1st Edition":2.99}}],
-"050/078":[{"i":602934,"n":"Lucario","p":{"1st Edition Holofoil":8}}],
 "051/078":[{"i":602935,"n":"Genesect EX - 051/078","p":{"1st Edition Holofoil":3.98}}],
 "052/078":[{"i":602936,"n":"Jigglypuff","p":{"1st Edition":4.28}}],
 "053/078":[{"i":602937,"n":"Wigglytuff","p":{"1st Edition":1.5}}],
@@ -70,7 +69,7 @@
 "077/078":[{"i":602961,"n":"Team Rocket's Handiwork - 077/078","p":{"Unlimited":5}}],
 "078/078":[{"i":602962,"n":"Chaos Tower","p":{"1st Edition":2}}],
 "080/078":[{"i":602964,"n":"Alakazam EX - 080/078","p":{"1st Edition Holofoil":57.99}}],
-"081/078":[{"i":602965,"n":"Mega Alakazam EX - 081/078","p":{"1st Edition Holofoil":599.99}}],
+"081/078":[{"i":602965,"n":"Mega Alakazam EX - 081/078","p":{"1st Edition Holofoil":449.5}}],
 "083/078":[{"i":602967,"n":"Genesect EX - 083/078","p":{"1st Edition Holofoil":79.99}}],
 "084/078":[{"i":602968,"n":"Mega Altaria EX - 084/078","p":{"1st Edition Holofoil":399.99}}]
 }

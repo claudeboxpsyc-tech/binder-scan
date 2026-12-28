@@ -1,10 +1,9 @@
 {
-"002/088":[{"i":576254,"n":"Zubat - 002/088","p":{"1st Edition":35}}],
+"002/088":[{"i":576254,"n":"Zubat - 002/088","p":{"1st Edition":30}}],
 "005/088":[{"i":576199,"n":"Ledyba - 005/088","p":{"1st Edition":17.5,"Unlimited":13.48}}],
 "007/088":[{"i":576196,"n":"Ledian - 007/088","p":{"Unlimited Holofoil":100,"1st Edition Holofoil":119.99}}],
-"008/088":[{"i":576171,"n":"Crobat - 008/088","p":{"1st Edition":51.37}}],
+"008/088":[{"i":576171,"n":"Crobat - 008/088","p":{"1st Edition":54.99}}],
 "011/088":[{"i":576216,"n":"Pineco - 011/088","p":{"Unlimited":4.99}}],
-"012/088":[{"i":576217,"n":"Pineco - 012/088","p":{"Unlimited":4}}],
 "013/088":[{"i":576181,"n":"Forretress - 013/088","p":{"1st Edition":5.99,"Unlimited":4.5}}],
 "014/088":[{"i":576235,"n":"Shuckle","p":{"1st Edition":65}}],
 "016/088":[{"i":576178,"n":"Flareon - 016/088","p":{"Unlimited":100,"1st Edition":275}}],
@@ -38,7 +37,6 @@
 "059/088":[{"i":576165,"n":"Aerodactyl","p":{"1st Edition":40}}],
 "060/088":[{"i":576229,"n":"Rattata","p":{"1st Edition":7}}],
 "061/088":[{"i":576228,"n":"Raticate","p":{"Unlimited":7.5}}],
-"062/088":[{"i":576203,"n":"Meowth","p":{"1st Edition":49.99}}],
 "065/088":[{"i":576176,"n":"Eevee","p":{"1st Edition":120.99,"Unlimited":120}}],
 "066/088":[{"i":576169,"n":"Cleffa","p":{"Unlimited":29.99}}],
 "067/088":[{"i":576175,"n":"Dunsparce","p":{"1st Edition":40}}],
@@ -55,5 +53,5 @@
 "084/088":[{"i":576208,"n":"Mystery Plate B","p":{"1st Edition":15}}],
 "085/088":[{"i":576209,"n":"Mystery Plate Y","p":{"1st Edition":11.62}}],
 "086/088":[{"i":576210,"n":"Mystery Plate o","p":{"Unlimited":11.02,"1st Edition":15}}],
-"088/088":[{"i":576204,"n":"Mirage Stadium","p":{"1st Edition":7.46}}]
+"088/088":[{"i":576204,"n":"Mirage Stadium","p":{"1st Edition":7.62}}]
 }

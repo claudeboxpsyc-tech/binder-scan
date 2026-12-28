@@ -19,7 +19,7 @@
 "018/032":[{"i":591926,"n":"Super Scoop Up","p":{"Holofoil":0.87}}],
 "019/032":[{"i":591927,"n":"Super Rod (CLL)","p":{"Holofoil":1.16}}],
 "020/032":[{"i":591928,"n":"Ultra Ball (CLL)","p":{"Holofoil":0.85}}],
-"021/032":[{"i":591929,"n":"Computer Search (CLL)","p":{"Holofoil":0.82}}],
+"021/032":[{"i":591929,"n":"Computer Search (CLL)","p":{"Holofoil":0.81}}],
 "022/032":[{"i":591930,"n":"VS Seeker (CLL)","p":{"Holofoil":1.27}}],
 "024/032":[{"i":591932,"n":"Switch (CLL)","p":{"Holofoil":0.79}}],
 "025/032":[{"i":591933,"n":"Poke Ball (CLL)","p":{"Holofoil":0.56}}],
@@ -30,6 +30,6 @@
 "030/032":[{"i":591938,"n":"Bill (CLL)","p":{"Holofoil":0.51}}],
 "031/032":[{"i":591939,"n":"Rocket's Admin. (CLL)","p":{"Holofoil":0.88}}],
 "032/032":[{"i":591940,"n":"Double Colorless Energy (CLL)","p":{"Holofoil":1.54}}],
-"033":[{"i":591941,"n":"Basic Fire Energy","p":{"Holofoil":2.93}}],
-"034":[{"i":591942,"n":"Basic Lightning Energy","p":{"Holofoil":1.75}}]
+"033":[{"i":591941,"n":"Basic Fire Energy","p":{"Holofoil":2.97}}],
+"034":[{"i":591942,"n":"Basic Lightning Energy","p":{"Holofoil":1.77}}]
 }

@@ -3,7 +3,7 @@
 "002/032":[{"i":605474,"n":"Shroomish","p":{"1st Edition":15.99}}],
 "003/032":[{"i":605454,"n":"Charmander","p":{"1st Edition":53.86}}],
 "004/032":[{"i":605455,"n":"Charmeleon","p":{"1st Edition":26.71}}],
-"005/032":[{"i":605453,"n":"Charizard","p":{"1st Edition":103.2}}],
+"005/032":[{"i":605453,"n":"Charizard","p":{"1st Edition":104.76}}],
 "006/032":[{"i":605461,"n":"Flareon EX - 006/032","p":{"1st Edition Holofoil":220}}],
 "007/032":[{"i":605462,"n":"Flareon EX - 007/032","p":{"1st Edition Holofoil":800}}],
 "008/032":[{"i":605476,"n":"Snorunt","p":{"1st Edition":19.82}}],
@@ -12,7 +12,7 @@
 "012/032":[{"i":605457,"n":"Dedenne","p":{"1st Edition":63.32}}],
 "013/032":[{"i":605482,"n":"Wobbuffet","p":{"1st Edition":21.97}}],
 "014/032":[{"i":605469,"n":"Gulpin","p":{"1st Edition":34.59}}],
-"015/032":[{"i":605470,"n":"Jirachi","p":{"1st Edition":64.67}}],
+"015/032":[{"i":605470,"n":"Jirachi","p":{"1st Edition":65.01}}],
 "016/032":[{"i":605459,"n":"Espurr","p":{"1st Edition":65.85}}],
 "017/032":[{"i":605471,"n":"Meowstic","p":{"1st Edition":30.96}}],
 "018/032":[{"i":605483,"n":"Yveltal","p":{"1st Edition":26.79}}],
@@ -28,5 +28,5 @@
 "029/032":[{"i":605452,"n":"Altaria","p":{"1st Edition":56.73}}],
 "030/032":[{"i":605463,"n":"Fletchling","p":{"1st Edition":22.36}}],
 "031/032":[{"i":605465,"n":"Floral Crown","p":{"1st Edition":8.93}}],
-"032/032":[{"i":605481,"n":"Wally","p":{"1st Edition":24.76}}]
+"032/032":[{"i":605481,"n":"Wally","p":{"1st Edition":23.56}}]
 }

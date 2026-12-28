@@ -1,8 +1,9 @@
 {
 "001/016":[{"i":611196,"n":"Bulbasaur","p":{"Unlimited":21.88,"1st Edition":12.5}}],
+"002/016":[{"i":611194,"n":"Ivysaur","p":{"Unlimited":12.37}}],
 "004/016":[{"i":611186,"n":"Charmander (Delta Species)","p":{"1st Edition":24.14,"Unlimited":19}}],
 "005/016":[{"i":611187,"n":"Charmeleon (Delta Species)","p":{"1st Edition":19,"Unlimited":12.64}}],
-"006/016":[{"i":611193,"n":"Marshtomp","p":{"1st Edition":2}}],
+"006/016":[{"i":611193,"n":"Marshtomp","p":{"1st Edition":9}}],
 "010/016":[{"i":611182,"n":"Potion","p":{"Unlimited":3}}],
 "011/016":[{"i":611184,"n":"Dual Ball","p":{"1st Edition":15.5}}],
 "012/016":[{"i":611188,"n":"Double Full Heal","p":{"1st Edition":6,"Unlimited":3}}],
