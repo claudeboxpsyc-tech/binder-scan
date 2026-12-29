@@ -1,6 +1,6 @@
 {
 "001/017":[{"i":83542,"n":"Ampharos","p":{"Normal":24.67,"Holofoil":39.93}}],
-"002/017":[{"i":85605,"n":"Gallade","p":{"Normal":13.36,"Holofoil":33.15}}],
+"002/017":[{"i":85605,"n":"Gallade","p":{"Normal":10.24,"Holofoil":33.15}}],
 "003/017":[{"i":86652,"n":"Latias","p":{"Normal":36.64,"Holofoil":66.09}}],
 "004/017":[{"i":86666,"n":"Latios","p":{"Normal":30.9,"Holofoil":33.3}}],
 "005/017":[{"i":87581,"n":"Mothim","p":{"Normal":2.25,"Holofoil":8.24}}],
@@ -9,8 +9,8 @@
 "008/017":[{"i":86467,"n":"Kirlia","p":{"Normal":7.59,"Holofoil":19.99}}],
 "009/017":[{"i":89505,"n":"Stantler","p":{"Normal":15.3}}],
 "010/017":[{"i":90643,"n":"Wormadam Sandy Cloak","p":{"Normal":19.21}}],
-"011/017":[{"i":84050,"n":"Burmy Plant Cloak","p":{"Normal":1.48}}],
-"012/017":[{"i":84053,"n":"Burmy Sandy Cloak","p":{"Normal":1.91}}],
+"011/017":[{"i":84050,"n":"Burmy Plant Cloak","p":{"Normal":1.68}}],
+"012/017":[{"i":84053,"n":"Burmy Sandy Cloak","p":{"Normal":1.92}}],
 "013/017":[{"i":84442,"n":"Corsola","p":{"Normal":2.54}}],
 "014/017":[{"i":87202,"n":"Mareep","p":{"Normal":8.27}}],
 "015/017":[{"i":88562,"n":"Ralts","p":{"Normal":7.06}}],
