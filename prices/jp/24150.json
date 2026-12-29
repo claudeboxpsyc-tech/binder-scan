@@ -2,7 +2,7 @@
 "001/018":[{"i":613848,"n":"Oakley's Ariados","p":{"Normal":35}}],
 "002/018":[{"i":613849,"n":"Brock's Crobat","p":{"Normal":79.99}}],
 "004/018":[{"i":613854,"n":"Misty's Corsola","p":{"Normal":75}}],
-"005/018":[{"i":613852,"n":"Ross's Wailmer","p":{"Normal":54.47}}],
+"005/018":[{"i":613852,"n":"Ross's Wailmer","p":{"Normal":59.99}}],
 "006/018":[{"i":613855,"n":"Alto Mare's Xatu","p":{"Normal":20}}],
 "007/018":[{"i":613856,"n":"Annie's Espeon","p":{"Normal":149.01}}],
 "008/018":[{"i":613857,"n":"Alto Mare's Kabutops","p":{"Normal":45}}],
@@ -12,7 +12,7 @@
 "013/018":[{"i":613847,"n":"Energy Restore","p":{"Normal":5}}],
 "014/018":[{"i":613846,"n":"Energy Search","p":{"Normal":4}}],
 "015/018":[{"i":613844,"n":"Potion","p":{"Normal":4.5}}],
-"016/018":[{"i":613860,"n":"Soul Dew","p":{"Normal":17.74}}],
+"016/018":[{"i":613860,"n":"Soul Dew","p":{"Normal":16.35}}],
 "017/018":[{"i":613845,"n":"Switch","p":{"Normal":17.95}}],
 "018/018":[{"i":613861,"n":"Alto Mare Cube","p":{"Normal":4}}]
 }

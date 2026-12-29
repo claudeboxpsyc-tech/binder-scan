@@ -44,7 +44,7 @@
 "043/054":[{"i":603219,"n":"Druddigon","p":{"1st Edition":1.5}}],
 "044/054":[{"i":603205,"n":"Aipom","p":{"1st Edition":1.99}}],
 "045/054":[{"i":603206,"n":"Ambipom","p":{"1st Edition":2.5}}],
-"046/054":[{"i":603221,"n":"Fletchling","p":{"Unlimited":0.25,"1st Edition":1.34}}],
+"046/054":[{"i":603221,"n":"Fletchling","p":{"Unlimited":2,"1st Edition":1.34}}],
 "047/054":[{"i":603220,"n":"Fletchinder","p":{"1st Edition":1.99}}],
 "048/054":[{"i":603256,"n":"Talonflame","p":{"1st Edition":1.97}}],
 "049/054":[{"i":603208,"n":"Armor Fossil Shieldon","p":{"1st Edition":0.99}}],
@@ -54,6 +54,6 @@
 "053/054":[{"i":603234,"n":"Ninja Boy","p":{"1st Edition":5}}],
 "054/054":[{"i":603238,"n":"Pokemon Ranger - 054/054","p":{"1st Edition":1.3,"Unlimited":1.5}}],
 "057/054":[{"i":603252,"n":"Steelix - 057/054","p":{"1st Edition Holofoil":149.99}}],
-"058/054":[{"i":603239,"n":"Pokemon Ranger - 058/054","p":{"1st Edition Holofoil":149.99}}],
+"058/054":[{"i":603239,"n":"Pokemon Ranger - 058/054","p":{"1st Edition Holofoil":140}}],
 "059/054":[{"i":603261,"n":"Volcanion EX - 059/054","p":{"1st Edition Holofoil":129.99}}]
 }
