@@ -1,8 +1,8 @@
 {
 "001/141":[{"i":618723,"n":"Falkner's Pidgeot","p":{"1st Edition":39.49}}],
-"002/141":[{"i":618726,"n":"Falkner's Fearow","p":{"1st Edition":10.91}}],
+"002/141":[{"i":618726,"n":"Falkner's Fearow","p":{"1st Edition":11.04}}],
 "003/141":[{"i":618728,"n":"Falkner's Farfetch'd","p":{"1st Edition":32.5}}],
-"004/141":[{"i":618731,"n":"Falkner's Dodrio","p":{"1st Edition":14.22}}],
+"004/141":[{"i":618731,"n":"Falkner's Dodrio","p":{"1st Edition":14.25}}],
 "005/141":[{"i":618734,"n":"Falkner's Togetic","p":{"1st Edition":26.05}}],
 "006/141":[{"i":618736,"n":"Falkner's Delibird","p":{"1st Edition":35.77}}],
 "007/141":[{"i":618738,"n":"Falkner's Skarmory","p":{"1st Edition Holofoil":149.99}}],
@@ -113,7 +113,6 @@
 "121/141":[{"i":615343,"n":"Will's Technical Machine 01","p":{"Normal":13.62}}],
 "122/141":[{"i":615344,"n":"Will's Technical Machine 02","p":{"Normal":8.53}}],
 "123/141":[{"i":615345,"n":"Bruno's Technical Machine 01","p":{"Normal":14}}],
-"124/141":[{"i":615346,"n":"Bruno's Technical Machine 02","p":{"Normal":20}}],
 "125/141":[{"i":615347,"n":"Karen's Technical Machine 01","p":{"Normal":19.73}}],
 "126/141":[{"i":615348,"n":"Karen's Technical Machine 02","p":{"Normal":21.27}}],
 "127/141":[{"i":615349,"n":"Rocket's Technical Machine 01","p":{"Normal":22}}],
@@ -129,7 +128,7 @@
 "137/141":[{"i":615319,"n":"Energy Flow","p":{"Normal":3.99}}],
 "138/141":[{"i":615353,"n":"Energy Charge","p":{"Normal":2.29}}],
 "139/141":[{"i":615317,"n":"Energy Ark","p":{"Normal":2.43}}],
-"140/141":[{"i":615322,"n":"Energy Restore","p":{"Normal":2}}],
+"140/141":[{"i":615322,"n":"Energy Restore","p":{"Normal":2.05}}],
 "141/141":[{"i":615320,"n":"Master Ball","p":{"Normal":8.99}}],
 "142/141":[{"i":647554,"n":"Rocket's Tyranitar","p":{"Holofoil":275}}]
 }

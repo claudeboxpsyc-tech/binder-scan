@@ -1,4 +1,5 @@
 {
+"001/092":[{"i":576310,"n":"Nidoran M","p":{"1st Edition":64.99}}],
 "002/092":[{"i":576311,"n":"Nidorino","p":{"1st Edition":7.64}}],
 "004/092":[{"i":576307,"n":"Muk - 004/092","p":{"1st Edition":19.95,"Unlimited":21.19}}],
 "005/092":[{"i":576306,"n":"Muk - 005/092","p":{"Unlimited Holofoil":29,"1st Edition Holofoil":129.99}}],
@@ -21,7 +22,7 @@
 "026/092":[{"i":576259,"n":"Azumarill - 026/092","p":{"1st Edition Holofoil":142.5}}],
 "031/092":[{"i":576329,"n":"Suicune - 031/092","p":{"1st Edition Holofoil":209.99}}],
 "032/092":[{"i":576298,"n":"Magnemite - 032/092","p":{"Unlimited":8,"1st Edition":7.93}}],
-"033/092":[{"i":576340,"n":"Voltorb - 033/092","p":{"1st Edition":12.38,"Unlimited":8.6}}],
+"033/092":[{"i":576340,"n":"Voltorb - 033/092","p":{"1st Edition":12.38}}],
 "034/092":[{"i":576339,"n":"Voltorb - 034/092","p":{"Unlimited":12,"1st Edition":11}}],
 "035/092":[{"i":576271,"n":"Electrode - 035/092","p":{"Unlimited":24.99}}],
 "037/092":[{"i":576346,"n":"Zapdos - 037/092","p":{"1st Edition":40}}],
@@ -34,7 +35,6 @@
 "053/092":[{"i":576312,"n":"Phanpy","p":{"Unlimited":20.5,"1st Edition":27.99}}],
 "054/092":[{"i":576267,"n":"Donphan","p":{"Unlimited":13.75,"1st Edition":8.51}}],
 "058/092":[{"i":576269,"n":"Eevee","p":{"1st Edition":25}}],
-"060/092":[{"i":576332,"n":"Togepi","p":{"1st Edition":39.55}}],
 "061/092":[{"i":576334,"n":"Togetic - 061/092","p":{"Unlimited":30,"1st Edition":22.17}}],
 "063/092":[{"i":576316,"n":"Porygon2","p":{"Unlimited":18}}],
 "064/092":[{"i":576325,"n":"Smeargle","p":{"1st Edition":20,"Unlimited":19.75}}],
@@ -56,5 +56,5 @@
 "087/092":[{"i":576303,"n":"Metal Cube 01","p":{"Unlimited":3}}],
 "088/092":[{"i":576314,"n":"Pokemon Park","p":{"Unlimited":74.99}}],
 "089/092":[{"i":576317,"n":"Power Plant","p":{"Unlimited":3,"1st Edition":4.58}}],
-"090/092":[{"i":576266,"n":"Darkness Energy","p":{"Unlimited":19.88}}]
+"090/092":[{"i":576266,"n":"Darkness Energy","p":{"Unlimited":20}}]
 }
