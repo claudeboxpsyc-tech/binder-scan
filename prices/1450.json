@@ -5,7 +5,7 @@
 "004/017":[{"i":88376,"n":"Probopass","p":{"Normal":4.55,"Holofoil":6.54}}],
 "005/017":[{"i":90691,"n":"Yanmega","p":{"Normal":4.64,"Holofoil":5.61}}],
 "006/017":[{"i":84253,"n":"Cherrim","p":{"Normal":14.18,"Reverse Holofoil":14.09}}],
-"007/017":[{"i":84100,"n":"Carnivine","p":{"Normal":5.6,"Reverse Holofoil":3.34}}],
+"007/017":[{"i":84100,"n":"Carnivine","p":{"Normal":5.6,"Reverse Holofoil":3.71}}],
 "008/017":[{"i":86941,"n":"Luxio","p":{"Normal":10.25,"Holofoil":15.75}}],
 "009/017":[{"i":87752,"n":"Night Maintenance","p":{"Normal":3.05}}],
 "010/017":[{"i":88594,"n":"Rare Candy","p":{"Normal":7.43}}],
@@ -14,6 +14,6 @@
 "014/017":[{"i":86007,"n":"Happiny","p":{"Normal":14.74,"Holofoil":23.75}}],
 "015/017":[{"i":88148,"n":"Piplup","p":{"Normal":18.08}}],
 "016/017":[{"i":88755,"n":"Riolu","p":{"Normal":5.82,"Reverse Holofoil":45.99}}],
-"017/017":[{"i":90076,"n":"Turtwig","p":{"Normal":4.53}}],
+"017/017":[{"i":90076,"n":"Turtwig","p":{"Normal":4.6}}],
 "13/17":[{"i":84475,"n":"Croagunk","p":{"Normal":0.69,"Holofoil":31.97}}]
 }
