@@ -1,5 +1,5 @@
 {
-"001/SM-P":[{"i":598078,"n":"Snorlax GX - 001/SM-P","p":{"Holofoil":9.89}}],
+"001/SM-P":[{"i":598078,"n":"Snorlax GX - 001/SM-P","p":{"Holofoil":9.81}}],
 "002/SM-P":[{"i":598079,"n":"Togedemaru - 002/SM-P","p":{"Holofoil":9.99}}],
 "003/SM-P":[{"i":598080,"n":"Pikachu - 003/SM-P","p":{"Holofoil":10}}],
 "004/SM-P":[{"i":598081,"n":"Yungoos - 004/SM-P","p":{"Holofoil":7}}],
@@ -29,6 +29,7 @@
 "058/SM-P":[{"i":598135,"n":"Bewear - 058/SM-P","p":{"Normal":8.95}}],
 "061/SM-P":[{"i":598138,"n":"Pikachu - 061/SM-P","p":{"Holofoil":1050}}],
 "063/SM-P":[{"i":598140,"n":"Litten - 063/SM-P","p":{"Normal":45}}],
+"064/SM-P":[{"i":598141,"n":"Popplio - 064/SM-P","p":{"Normal":500}}],
 "065/SM-P":[{"i":598142,"n":"Tsareena GX - 065/SM-P","p":{"Holofoil":19.99}}],
 "073/SM-P":[{"i":598150,"n":"Ash's Pikachu - 073/SM-P","p":{"Normal":435}}],
 "080/SM-P":[{"i":598157,"n":"Lillie - 080/SM-P","p":{"Normal":471.98}}],
@@ -56,7 +57,7 @@
 "146/SM-P":[{"i":598223,"n":"Vulpix - 146/SM-P","p":{"Normal":350}}],
 "151/SM-P":[{"i":598228,"n":"Lycanroc - 151/SM-P","p":{"Holofoil":30}}],
 "156/SM-P":[{"i":598233,"n":"Phione - 156/SM-P","p":{"Normal":15}}],
-"157/SM-P":[{"i":598234,"n":"Alolan Raichu - 157/SM-P","p":{"Normal":19.99}}],
+"157/SM-P":[{"i":598234,"n":"Alolan Raichu - 157/SM-P","p":{"Normal":20.14}}],
 "160/SM-P":[{"i":598237,"n":"Alolan Rattata - 160/SM-P","p":{"Normal":9.99}}],
 "161/SM-P":[{"i":598238,"n":"Alolan Raticate GX - 161/SM-P","p":{"Holofoil":10.56}}],
 "162/SM-P":[{"i":598239,"n":"Zoroark - 162/SM-P","p":{"Normal":4.99}}],
@@ -141,7 +142,6 @@
 "324/SM-P":[{"i":598401,"n":"Erika's Hospitality - 324/SM-P","p":{"Normal":16.49}}],
 "325/SM-P":[{"i":598402,"n":"Pretend Tea Ceremony Pikachu - 325/SM-P","p":{"Holofoil":262.5}}],
 "326/SM-P":[{"i":598403,"n":"Eevee - 326/SM-P","p":{"Holofoil":48.99}}],
-"327/SM-P":[{"i":598404,"n":"Chandelure - 327/SM-P","p":{"Holofoil":25}}],
 "328/SM-P":[{"i":598405,"n":"Order Pad - 328/SM-P","p":{"Normal":3.99}}],
 "333/SM-P":[{"i":598410,"n":"Kahili - 333/SM-P","p":{"Normal":9.99}}],
 "335/SM-P":[{"i":598412,"n":"Cynthia - 335/SM-P","p":{"Normal":44.99}}],
@@ -156,7 +156,7 @@
 "359/SM-P":[{"i":598436,"n":"Dragonium Z - 359/SM-P","p":{"Normal":2.99}}],
 "360/SM-P":[{"i":598437,"n":"Terrakion - 360/SM-P","p":{"Holofoil":4.99}}],
 "361/SM-P":[{"i":598438,"n":"Celebi - 361/SM-P","p":{"Holofoil":45}}],
-"365/SM-P":[{"i":598442,"n":"Armored Mewtwo - 365/SM-P","p":{"Holofoil":84.74}}],
+"365/SM-P":[{"i":598442,"n":"Armored Mewtwo - 365/SM-P","p":{"Holofoil":84.24}}],
 "366/SM-P":[{"i":598443,"n":"Charizard - 366/SM-P","p":{"Holofoil":99.95}}],
 "367/SM-P":[{"i":598444,"n":"Pikachu - 367/SM-P","p":{"Normal":46.09}}],
 "369/SM-P":[{"i":598446,"n":"Pikachu - 369/SM-P","p":{"Holofoil":400}}],
@@ -180,5 +180,5 @@
 "394/SM-P":[{"i":598471,"n":"Hau - 394/SM-P","p":{"Normal":17}}],
 "399/SM-P":[{"i":598476,"n":"Eevee - 399/SM-P","p":{"Holofoil":88.79}}],
 "407/SM-P":[{"i":598484,"n":"Pretend Comedian Pikachu - 407/SM-P","p":{"Holofoil":274.99}}],
-"408/SM-P":[{"i":647563,"n":"Gardevoir - 408/SM-P (JP Illustration Grand Prix Winner 2019)","p":{"Normal":50.47}}]
+"408/SM-P":[{"i":647563,"n":"Gardevoir - 408/SM-P (JP Illustration Grand Prix Winner 2019)","p":{"Normal":50.69}}]
 }

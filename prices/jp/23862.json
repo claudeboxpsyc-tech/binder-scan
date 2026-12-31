@@ -4,8 +4,8 @@
 "004/023":[{"i":596080,"n":"Goldeen","p":{"Normal":4.48}}],
 "005/023":[{"i":647046,"n":"Lapras (Mirror Holofoil)","p":{"Holofoil":20}}],
 "006/023":[{"i":596082,"n":"Keldeo V","p":{"Holofoil":4.95}}],
-"007/023":[{"i":596074,"n":"Sobble","p":{"Normal":9.31,"Holofoil":6}}],
-"008/023":[{"i":596083,"n":"Drizzile","p":{"Normal":5.94,"Holofoil":3.25}}],
+"007/023":[{"i":596074,"n":"Sobble","p":{"Normal":9.39,"Holofoil":6}}],
+"008/023":[{"i":596083,"n":"Drizzile","p":{"Normal":5.89,"Holofoil":3.25}}],
 "009/023":[{"i":596084,"n":"Inteleon","p":{"Holofoil":14.22,"Normal":9.38}}],
 "011/023":[{"i":647034,"n":"Energy Switch (Mirror Holofoil)","p":{"Holofoil":6}}],
 "012/023":[{"i":596068,"n":"Energy Search","p":{"Normal":6}}],
@@ -13,7 +13,7 @@
 "017/023":[{"i":596067,"n":"Switch","p":{"Normal":3.89}}],
 "018/023":[{"i":596072,"n":"Pokemon Catcher","p":{"Normal":3}},{"i":647037,"n":"Pokemon Catcher (Mirror Holofoil)","p":{"Holofoil":5}}],
 "020/023":[{"i":596087,"n":"Professor's Research","p":{"Normal":6}}],
-"021/023":[{"i":596088,"n":"Poke Kid","p":{"Normal":5.5}}],
-"022/023":[{"i":596076,"n":"Hop","p":{"Normal":0.9}}],
+"021/023":[{"i":596088,"n":"Poke Kid","p":{"Normal":5}}],
+"022/023":[{"i":596076,"n":"Hop","p":{"Normal":0.7}}],
 "023/023":[{"i":596075,"n":"Marnie","p":{"Normal":6}}]
 }

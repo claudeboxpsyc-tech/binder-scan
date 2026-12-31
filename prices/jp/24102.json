@@ -8,8 +8,9 @@
 "009/016":[{"i":611819,"n":"Furret","p":{"1st Edition":24}}],
 "010/016":[{"i":649164,"n":"Energy Removal","p":{"1st Edition":3}}],
 "011/016":[{"i":611820,"n":"Potion","p":{"1st Edition":2.5}}],
-"012/016":[{"i":611821,"n":"Switch","p":{"1st Edition":2.5,"Unlimited":3.95}}],
+"012/016":[{"i":611821,"n":"Switch","p":{"1st Edition":2.25,"Unlimited":3.95}}],
 "013/016":[{"i":649166,"n":"Master Ball","p":{"1st Edition":4.5}}],
 "014/016":[{"i":611822,"n":"Scott","p":{"1st Edition":4}}],
+"015/017":[{"i":611823,"n":"Fieldworker","p":{"1st Edition":15}}],
 "016/016":[{"i":611824,"n":"Battle Frontier","p":{"1st Edition":3}}]
 }
