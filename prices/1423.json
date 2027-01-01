@@ -1,6 +1,6 @@
 {
 "001":[{"i":86555,"n":"Kyogre ex - 001 (Nintendo Power Magazine)","p":{"Normal":71.73,"Holofoil":372.5}}],
-"002":[{"i":85928,"n":"Groudon ex - 002 (Nintendo Power Magazine)","p":{"Normal":31.48,"Holofoil":190.4}}],
+"002":[{"i":85928,"n":"Groudon ex - 002 (Nintendo Power Magazine)","p":{"Normal":31.48,"Holofoil":196.67}}],
 "003":[{"i":90031,"n":"Treecko - 003 (e-League)","p":{"Reverse Holofoil":128.36}}],
 "004":[{"i":85934,"n":"Grovyle - 004 (e-League) [Winner]","p":{"Normal":149.5}}],
 "007":[{"i":90036,"n":"Treecko - 007 (POP Tournament)","p":{"Holofoil":3250}}],
@@ -11,9 +11,9 @@
 "013":[{"i":87310,"n":"Meowth - 013 (EX Series Collector's Tin)","p":{"Holofoil":48.13}}],
 "014":[{"i":86649,"n":"Latias - 014 (Pokemon Heroes: Latios & Latias DVD Release)","p":{"Normal":31.02}}],
 "015":[{"i":86663,"n":"Latios - 015 (Pokemon Heroes: Latios & Latias DVD Release)","p":{"Normal":32.74}}],
-"016":[{"i":90035,"n":"Treecko - 016 (EX Deck Tin)","p":{"Holofoil":43.23}},{"i":153316,"n":"Treecko - 016 (Target Promo)","p":{"Normal":84.36}}],
-"017":[{"i":89953,"n":"Torchic - 017 (EX Deck Tin)","p":{"Holofoil":77.75}},{"i":153317,"n":"Torchic - 017 (Target Promo)","p":{"Normal":40.28}}],
-"018":[{"i":87609,"n":"Mudkip - 018 (EX Deck Tin)","p":{"Holofoil":45}},{"i":153319,"n":"Mudkip - 018 (Target Promo)","p":{"Normal":139.98}}],
+"016":[{"i":90035,"n":"Treecko - 016 (EX Deck Tin)","p":{"Holofoil":40.66}},{"i":153316,"n":"Treecko - 016 (Target Promo)","p":{"Normal":84.36}}],
+"017":[{"i":89953,"n":"Torchic - 017 (EX Deck Tin)","p":{"Holofoil":95.33}},{"i":153317,"n":"Torchic - 017 (Target Promo)","p":{"Normal":40.28}}],
+"018":[{"i":87609,"n":"Mudkip - 018 (EX Deck Tin)","p":{"Holofoil":55}},{"i":153319,"n":"Mudkip - 018 (Target Promo)","p":{"Normal":139.98}}],
 "019":[{"i":90579,"n":"Whismur - 019 (EX Deck Tin)","p":{"Holofoil":17.02}},{"i":145343,"n":"Whismur - 019 (Target Promo)","p":{"Normal":46.32}}],
 "020":[{"i":86896,"n":"Ludicolo - 020 (EX Series Value Pack)","p":{"Holofoil":21.59}}],
 "021":[{"i":86326,"n":"Jirachi - 021 (Jirachi: Wish Maker DVD Release)","p":{"Normal":103.66}}],
@@ -31,7 +31,7 @@
 "036":[{"i":224556,"n":"Tropical Tidal Wave - 036 (2006 World Championships) [Staff]","p":{"Normal":6499.99}}],
 "037":[{"i":86558,"n":"Kyogre ex - 037 (EX Collector's Tins)","p":{"Holofoil":317.82}}],
 "038":[{"i":85931,"n":"Groudon ex - 038 (EX Collector's Tins)","p":{"Holofoil":422.92}}],
-"039":[{"i":88644,"n":"Rayquaza ex - 039 (EX Collector's Tin)","p":{"Holofoil":896.61}}],
+"039":[{"i":88644,"n":"Rayquaza ex - 039 (EX Collector's Tin)","p":{"Holofoil":952.44}}],
 "040":[{"i":87402,"n":"Mew - 040 (Trainer's Challenge Set)","p":{"Holofoil":351.31}}],
 "106/132":[{"i":213026,"n":"Shellos East Sea - 106/132 (Origins Game Fair 2008)","p":{"Normal":30.62}}],
 "19/97":[{"i":213023,"n":"Salamence - 19/97 (e-League)","p":{"Holofoil":104.28}},{"i":213024,"n":"Salamence - 19/97 (e-League) [Winner]","p":{"Holofoil":222.19}}],
@@ -53,6 +53,6 @@
 "52/111":[{"i":213009,"n":"Tropius - 52/111 (Prerelease)","p":{"Normal":19.1}},{"i":228597,"n":"Tropius - 52/111 (Prerelease) [Staff]","p":{"Normal":199}}],
 "52/130":[{"i":220758,"n":"Luxio - 52/130 (Prerelease)","p":{"Normal":31.18}},{"i":242915,"n":"Luxio - 52/130 (Prerelease) [Staff]","p":{"Normal":143.33}}],
 "61/113":[{"i":236461,"n":"Ditto - 61/113 (Origins International Game Expo 2007)","p":{"Normal":430}}],
-"70/147":[{"i":164213,"n":"Milotic - 70/147 (Prerelease)","p":{"Normal":49}},{"i":164214,"n":"Milotic - 70/147 (Prerelease) [Staff]","p":{"Normal":275.11}}],
+"70/147":[{"i":164213,"n":"Milotic - 70/147 (Prerelease)","p":{"Normal":49}},{"i":164214,"n":"Milotic - 70/147 (Prerelease) [Staff]","p":{"Normal":283.48}}],
 "98/130":[{"i":213022,"n":"Shinx - 98/130 (City Championships)","p":{"Normal":14.82}},{"i":233307,"n":"Shinx - 98/130 (City Championships) [Staff]","p":{"Normal":285}}]
 }

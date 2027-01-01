@@ -1,5 +1,5 @@
 {
-"001/017":[{"i":83905,"n":"Blaziken","p":{"Normal":36.4,"Holofoil":34.02}}],
+"001/017":[{"i":83905,"n":"Blaziken","p":{"Normal":33.37,"Holofoil":34.02}}],
 "002/017":[{"i":87336,"n":"Metagross","p":{"Normal":15.52,"Holofoil":16.82}}],
 "003/017":[{"i":88624,"n":"Rayquaza","p":{"Normal":435.42,"Holofoil":345.35}}],
 "004/017":[{"i":88946,"n":"Sceptile","p":{"Normal":26.26,"Holofoil":37.69}}],
@@ -13,7 +13,7 @@
 "012/017":[{"i":87483,"n":"Minun","p":{"Normal":6.27}}],
 "013/017":[{"i":88163,"n":"Plusle","p":{"Normal":5.76}}],
 "014/017":[{"i":89647,"n":"Surskit","p":{"Normal":1.57}}],
-"015/017":[{"i":89690,"n":"Swellow","p":{"Normal":2.09}}],
+"015/017":[{"i":89690,"n":"Swellow","p":{"Normal":2.01}}],
 "016/017":[{"i":83623,"n":"Armaldo ex (Non-Holo)","p":{"Normal":39.94}},{"i":97806,"n":"Armaldo ex (Holo)","p":{"Holofoil":150}}],
 "017/017":[{"i":90124,"n":"Tyranitar ex (Holo)","p":{"Holofoil":209.04}},{"i":97807,"n":"Tyranitar ex (Non-Holo)","p":{"Normal":126.62}}]
 }
