@@ -9,7 +9,7 @@
 "009/082":[{"i":612425,"n":"NidoranM","p":{"1st Edition":1.51,"Unlimited":1}}],
 "010/082":[{"i":612427,"n":"Nidorino","p":{"1st Edition":0.99,"Unlimited":2.5}}],
 "011/082":[{"i":612429,"n":"Paras","p":{"1st Edition":4.45,"Unlimited":3}}],
-"013/082":[{"i":612452,"n":"Venonat","p":{"1st Edition":1.5,"Unlimited":1.58}}],
+"013/082":[{"i":612452,"n":"Venonat","p":{"1st Edition":1.5,"Unlimited":2}}],
 "014/082":[{"i":612451,"n":"Venomoth","p":{"Unlimited":3,"1st Edition":15}}],
 "015/082":[{"i":612380,"n":"Bellsprout","p":{"Unlimited":3.15,"1st Edition":7.25}}],
 "016/082":[{"i":612457,"n":"Weepinbell","p":{"1st Edition":10}}],
@@ -28,7 +28,6 @@
 "031/082":[{"i":612388,"n":"Cloyster","p":{"Unlimited Holofoil":63.24,"1st Edition Holofoil":32.08}}],
 "032/082":[{"i":612410,"n":"Krabby","p":{"Unlimited":4.5,"1st Edition":3.35}}],
 "033/082":[{"i":612409,"n":"Kingler","p":{"1st Edition":9.95,"Unlimited":1}}],
-"034/082":[{"i":612412,"n":"Magikarp","p":{"1st Edition":9.3}}],
 "035/082":[{"i":612404,"n":"Gyarados ex","p":{"1st Edition Holofoil":70}}],
 "037/082":[{"i":612432,"n":"Pikachu","p":{"Unlimited":170,"1st Edition":39}}],
 "038/082":[{"i":612441,"n":"Raichu","p":{"1st Edition Holofoil":23.15,"Unlimited Holofoil":24.99}}],
@@ -67,7 +66,7 @@
 "077/082":[{"i":612433,"n":"PokeDex HANDY909","p":{"Unlimited":4.5,"1st Edition":0.75}}],
 "078/082":[{"i":612440,"n":"Professor Oak's Research","p":{"1st Edition":5.99,"Unlimited":3.99}}],
 "079/082":[{"i":612384,"n":"Celio's Network","p":{"1st Edition":1,"Unlimited":1}}],
-"080/082":[{"i":612381,"n":"Bill's Maintenance","p":{"1st Edition":3,"Unlimited":1.5}}],
+"080/082":[{"i":612381,"n":"Bill's Maintenance","p":{"1st Edition":3,"Unlimited":1}}],
 "081/082":[{"i":612398,"n":"Exp. Share","p":{"Unlimited":9.97,"1st Edition":1}}],
 "082/082":[{"i":612421,"n":"Mt. Moon","p":{"Unlimited":5.97}}]
 }

@@ -1,6 +1,6 @@
 {
-"001/021":[{"i":595404,"n":"Charizard V","p":{"Holofoil":7.7}}],
-"002/021":[{"i":595405,"n":"Charizard VMAX","p":{"Holofoil":30.85}}],
+"001/021":[{"i":595404,"n":"Charizard V","p":{"Holofoil":7.73}}],
+"002/021":[{"i":595405,"n":"Charizard VMAX","p":{"Holofoil":30.81}}],
 "003/021":[{"i":595407,"n":"Victini","p":{"Normal":1.99}}],
 "004/021":[{"i":595408,"n":"Zygarde","p":{"Normal":1}}],
 "005/021":[{"i":595401,"n":"Rolycoly","p":{"Normal":1}}],
@@ -15,7 +15,7 @@
 "015/021":[{"i":595393,"n":"Pokemon Catcher","p":{"Normal":0.99}}],
 "016/021":[{"i":595395,"n":"Reset Stamp","p":{"Normal":1}}],
 "017/021":[{"i":595394,"n":"Cynthia","p":{"Normal":2}}],
-"018/021":[{"i":595398,"n":"Professor's Research","p":{"Normal":0.19}}],
+"018/021":[{"i":595398,"n":"Professor's Research","p":{"Normal":0.2}}],
 "019/021":[{"i":595399,"n":"Poke Kid","p":{"Normal":1}}],
 "020/021":[{"i":595396,"n":"Hop","p":{"Normal":1}}],
 "021/021":[{"i":595400,"n":"Milo","p":{"Normal":1}}]
