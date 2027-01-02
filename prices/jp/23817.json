@@ -1,12 +1,12 @@
 {
-"001/032":[{"i":591875,"n":"Squirtle","p":{"Holofoil":21.69}}],
+"001/032":[{"i":591875,"n":"Squirtle","p":{"Holofoil":21.65}}],
 "002/032":[{"i":591876,"n":"Wartortle","p":{"Holofoil":12.14}}],
 "003/032":[{"i":591877,"n":"Blastoise","p":{"Holofoil":62.05}}],
 "004/032":[{"i":591878,"n":"Staryu","p":{"Holofoil":2.72}}],
 "005/032":[{"i":591879,"n":"Starmie","p":{"Holofoil":3.62}}],
 "006/032":[{"i":591880,"n":"Magikarp","p":{"Holofoil":15.19}}],
 "007/032":[{"i":591881,"n":"Gyarados","p":{"Holofoil":23.8}}],
-"008/032":[{"i":591882,"n":"Lapras","p":{"Holofoil":11.08}}],
+"008/032":[{"i":591882,"n":"Lapras","p":{"Holofoil":10.8}}],
 "009/032":[{"i":591883,"n":"Articuno","p":{"Holofoil":14.44}}],
 "010/032":[{"i":591884,"n":"Suicune ex","p":{"Holofoil":1.76}}],
 "011/032":[{"i":591885,"n":"Drowzee","p":{"Holofoil":1.43}}],
@@ -30,7 +30,7 @@
 "029/032":[{"i":591903,"n":"Boss's Orders (CLB)","p":{"Holofoil":0.94}}],
 "030/032":[{"i":591904,"n":"Bill (CLB)","p":{"Holofoil":0.48}}],
 "031/032":[{"i":591905,"n":"Rocket's Admin. (CLB)","p":{"Holofoil":0.81}}],
-"032/032":[{"i":591906,"n":"Double Colorless Energy (CLB)","p":{"Holofoil":1.54}}],
+"032/032":[{"i":591906,"n":"Double Colorless Energy (CLB)","p":{"Holofoil":1.53}}],
 "033":[{"i":591907,"n":"Basic Water Energy","p":{"Holofoil":2.8}}],
 "034":[{"i":591908,"n":"Basic Psychic Energy","p":{"Holofoil":2.1}}]
 }

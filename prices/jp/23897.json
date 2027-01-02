@@ -19,11 +19,11 @@
 "018/052":[{"i":601106,"n":"Vanilluxe","p":{"Unlimited Holofoil":25,"1st Edition Holofoil":1.96}}],
 "019/052":[{"i":601064,"n":"Cubchoo","p":{"1st Edition":2.16}}],
 "020/052":[{"i":601055,"n":"Beartic","p":{"1st Edition":2,"Unlimited":3}}],
-"021/052":[{"i":601063,"n":"Cryogonal","p":{"Unlimited":2,"1st Edition":0.75}}],
+"021/052":[{"i":601063,"n":"Cryogonal","p":{"Unlimited":2,"1st Edition":0.35}}],
 "022/052":[{"i":601081,"n":"Kyurem EX - 022/052","p":{"1st Edition Holofoil":3.72,"Unlimited Holofoil":4.5}}],
 "023/052":[{"i":601092,"n":"Pikachu","p":{"1st Edition":9.99,"Unlimited":4.09}}],
 "024/052":[{"i":601094,"n":"Raichu","p":{"1st Edition":19.4}}],
-"025/052":[{"i":601109,"n":"Zapdos","p":{"Unlimited Holofoil":16.65,"1st Edition Holofoil":14.75}}],
+"025/052":[{"i":601109,"n":"Zapdos","p":{"1st Edition Holofoil":14.75}}],
 "026/052":[{"i":601095,"n":"Ralts","p":{"Unlimited":2,"1st Edition":3.67}}],
 "027/052":[{"i":601080,"n":"Kirlia","p":{"1st Edition":1.61,"Unlimited":3.99}}],
 "028/052":[{"i":601072,"n":"Gardevoir","p":{"1st Edition Holofoil":8.55}}],
@@ -52,5 +52,5 @@
 "051/052":[{"i":601093,"n":"Pokemon Center","p":{"Unlimited":2,"1st Edition":1.99}}],
 "052/052":[{"i":601068,"n":"Double Colorless Energy","p":{"1st Edition":2}}],
 "054/052":[{"i":601074,"n":"Groudon EX - 054/052","p":{"1st Edition Holofoil":150}}],
-"055/052":[{"i":601097,"n":"Regigigas EX - 055/052","p":{"1st Edition Holofoil":72.5}}]
+"055/052":[{"i":601097,"n":"Regigigas EX - 055/052","p":{"1st Edition Holofoil":60}}]
 }

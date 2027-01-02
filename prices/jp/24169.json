@@ -20,7 +20,7 @@
 "26":[{"i":614657,"n":"Growlithe - 26","p":{"Normal":100}}],
 "27":[{"i":614646,"n":"Basic Water Energy - 27","p":{"Normal":3}}],
 "28":[{"i":614638,"n":"Basic Fire Energy - 28","p":{"Normal":5.99}}],
-"29":[{"i":614668,"n":"Super Scoop Up","p":{"Normal":10.5}}],
+"29":[{"i":614668,"n":"Super Scoop Up","p":{"Normal":10}}],
 "3":[{"i":614669,"n":"Wartortle - 3","p":{"Normal":70}}],
 "30":[{"i":614647,"n":"Basic Water Energy - 30","p":{"Normal":5}}],
 "31":[{"i":614639,"n":"Basic Fire Energy - 31","p":{"Normal":3.99}}],
@@ -36,7 +36,7 @@
 "40":[{"i":614667,"n":"Squirtle - 40","p":{"Normal":96.99}}],
 "5":[{"i":614641,"n":"Basic Water Energy - 5","p":{"Normal":5}}],
 "6":[{"i":614642,"n":"Basic Water Energy - 6","p":{"Normal":3}}],
-"7":[{"i":614655,"n":"Full Heal","p":{"Normal":2.49}}],
+"7":[{"i":614655,"n":"Full Heal","p":{"Normal":2.74}}],
 "8":[{"i":614636,"n":"Basic Fire Energy - 8","p":{"Normal":4}}],
 "9":[{"i":614661,"n":"Poliwag","p":{"Normal":9.99}}]
 }
